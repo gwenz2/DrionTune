@@ -166,15 +166,15 @@
       </div>
 
       <p class="note">
-        Windows tip: If connection fails with "device busy" or "unable to claim interface", close any running <code>adb.exe</code> or Android emulator on your PC and try again.
+        Windows tip: Works best on Android OTG + Chrome, Mac, or Linux. On Windows with Samsung/OEM USB drivers (or if it hangs at "Authenticating"), use the Windows <strong>DrionTune Activator (.exe)</strong> or <strong>DrionTune PC</strong> instead.
       </p>
     </div>
   </div>
 
   <script type="module">
-    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.4.1';
-    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.4.1?deps=@yume-chan/adb@2.4.1';
-    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.4.1?deps=@yume-chan/adb@2.4.1';
+    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.6.4';
+    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.1.0?deps=@yume-chan/adb@2.6.4';
+    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.3.2?deps=@yume-chan/adb@2.6.4';
 
     const btn = document.getElementById('activateBtn');
     const logEl = document.getElementById('console');
