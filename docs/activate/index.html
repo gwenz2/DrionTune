@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DrionTune â€” 1-Click USB Activator</title>
-  <meta name="description" content="Activate DrionTune on Android 8â€“16 in one click via WebUSB from a PC or another Android phone (OTG). No download required." />
+  <title>DrionTune — 1-Click USB Activator</title>
+  <meta name="description" content="Activate DrionTune on Android 8–16 in one click via WebUSB from a PC or another Android phone (OTG). No download required." />
   <link rel="icon" href="/assets/icon.png" />
   <style>
     :root {
@@ -145,7 +145,7 @@
     <div class="card">
       <h1>1-Click USB Activator</h1>
       <p class="sub">
-        Works on Android 8â€“16 from a PC (Chrome/Edge) or another Android phone via OTG + Chrome. No download needed.
+        Works on Android 8-16 from a PC (Chrome/Edge) or another Android phone via OTG + Chrome. No download needed.
       </p>
 
       <div id="unsupported" class="banner">
@@ -172,9 +172,9 @@
   </div>
 
   <script type="module">
-    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.1.0';
-    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.1.0';
-    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.1.0';
+    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.4.1';
+    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.4.1?deps=@yume-chan/adb@2.4.1';
+    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.4.1?deps=@yume-chan/adb@2.4.1';
 
     const btn = document.getElementById('activateBtn');
     const logEl = document.getElementById('console');
@@ -260,4 +260,3 @@
   </script>
 </body>
 </html>
-
