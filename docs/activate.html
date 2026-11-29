@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DrionTune — 1-Click USB Activator</title>
+  <meta name="description" content="Activate DrionTune on Android 8–16 in one click via WebUSB from a PC or another Android phone (OTG). No download required." />
+  <link rel="icon" href="assets/icon.png" />
+  <style>
+    :root {
+      --bg: #080d16;
+      --card: #0f1726;
+      --row: #141e30;
+      --border: #23324d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --blue: #2563eb;
+      --blue-hover: #1d4ed8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 48px;
+    }
+    .wrap { width: 100%; max-width: 560px; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; }
+    .back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 18px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+    .sub { color: var(--muted); font-size: 13px; line-height: 1.5; }
+    .banner {
+      border: 1px solid var(--amber);
+      background: rgba(245, 158, 11, 0.12);
+      color: var(--amber);
+      padding: 10px 12px;
+      font-size: 12px;
+      line-height: 1.45;
+      margin-top: 12px;
+      display: none;
+    }
+    .steps {
+      list-style: none;
+      margin: 14px 0 16px;
+      display: grid;
+      gap: 8px;
+    }
+    .steps li {
+      background: var(--row);
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+    .steps strong { color: var(--text); }
+    .btn {
+      width: 100%;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      padding: 13px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .btn:hover:not(:disabled) { background: var(--blue-hover); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .console-wrap {
+      background: var(--row);
+      border: 1px solid var(--border);
+      padding: 12px;
+      margin-top: 12px;
+    }
+    .console-head {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #cbd5e1;
+      white-space: pre-wrap;
+      word-break: break-word;
+      min-height: 64px;
+    }
+    .ok { color: var(--green); }
+    .err { color: var(--red); }
+    .note {
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="./">
+        <img src="assets/icon.png" alt="DrionTune" />
+        <span>DrionTune Activator</span>
+      </a>
+      <a class="back" href="./">Home</a>
+    </div>
+
+    <div class="card">
+      <h1>1-Click USB Activator</h1>
+      <p class="sub">
+        Works on Android 8–16 from a PC (Chrome/Edge) or another Android phone via OTG + Chrome. No download needed.
+      </p>
+
+      <div id="unsupported" class="banner">
+        WebUSB is not available in this browser. Open <strong>https://driontune.com/activate</strong> in <strong>Chrome</strong> or <strong>Edge</strong> (not Firefox, Safari, or an in-app browser).
+      </div>
+
+      <ul class="steps">
+        <li><strong>1.</strong> On your target phone, enable <strong>Developer Options &gt; USB Debugging</strong>.</li>
+        <li><strong>2.</strong> Connect it via USB cable to this PC or phone (OTG).</li>
+        <li><strong>3.</strong> Click <strong>Activate DrionTune</strong> below and tap <strong>Allow USB debugging</strong> on your target phone.</li>
+      </ul>
+
+      <button id="activateBtn" class="btn">Activate DrionTune</button>
+
+      <div class="console-wrap">
+        <div class="console-head">ACTIVATOR CONSOLE</div>
+        <pre id="console">Idle. Plug in your phone via USB and click Activate DrionTune.</pre>
+      </div>
+
+      <p class="note">
+        Windows tip: If connection fails with "device busy" or "unable to claim interface", close any running <code>adb.exe</code> or Android emulator on your PC and try again.
+      </p>
+    </div>
+  </div>
+
+  <script type="module">
+    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.1.0';
+    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.1.0';
+    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.1.0';
+
+    const btn = document.getElementById('activateBtn');
+    const logEl = document.getElementById('console');
+    const unsupportedEl = document.getElementById('unsupported');
+
+    const manager = AdbDaemonWebUsbDeviceManager.BROWSER;
+    if (!manager) {
+      unsupportedEl.style.display = 'block';
+      btn.disabled = true;
+    }
+
+    function setLog(line, cls = '') {
+      logEl.className = cls;
+      logEl.textContent = line;
+    }
+    function appendLog(line, cls = '') {
+      if (cls) logEl.className = cls;
+      logEl.textContent += '\n' + line;
+    }
+
+    async function runSocket(adb, service) {
+      const socket = await adb.createSocket(service);
+      const reader = socket.readable.getReader();
+      let out = '';
+      const decoder = new TextDecoder();
+      try {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          if (value) out += decoder.decode(value, { stream: true });
+        }
+      } finally {
+        reader.releaseLock();
+        try { await socket.close(); } catch (_) {}
+      }
+      return out.trim();
+    }
+
+    btn.addEventListener('click', async () => {
+      if (!manager) return;
+      btn.disabled = true;
+      setLog('Requesting USB device...');
+      let adb = null;
+      try {
+        const device = await manager.requestDevice();
+        if (!device) {
+          setLog('No device selected.');
+          btn.disabled = false;
+          return;
+        }
+        appendLog('Connecting to ' + (device.name || device.serial) + '...');
+        const connection = await device.connect();
+        appendLog('Authenticating (tap "Allow USB debugging" on your phone)...');
+        const credentialStore = new AdbWebCredentialStore('DrionTune Activator');
+        const transport = await AdbDaemonTransport.authenticate({
+          serial: device.serial,
+          connection,
+          credentialStore,
+        });
+        adb = new Adb(transport);
+
+        const model = (await runSocket(adb, 'shell:getprop ro.product.model')) || 'Android device';
+        const ver = (await runSocket(adb, 'shell:getprop ro.build.version.release')) || '';
+        appendLog('Connected: ' + model + (ver ? ' (Android ' + ver + ')' : ''));
+
+        appendLog('Granting WRITE_SECURE_SETTINGS to DrionTune...');
+        await runSocket(adb, 'shell:pm grant com.lagfixer.android android.permission.WRITE_SECURE_SETTINGS');
+
+        appendLog('Enabling local ADB TCP mode (port 5555)...');
+        await runSocket(adb, 'tcpip:5555');
+
+        appendLog('Done! Unplug the USB cable, open DrionTune, and tap Start.', 'ok');
+      } catch (err) {
+        const msg = (err && err.message) ? err.message : String(err);
+        appendLog('Error: ' + msg, 'err');
+      } finally {
+        if (adb) {
+          try { await adb.close(); } catch (_) {}
+        }
+        btn.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>
