@@ -6,7 +6,7 @@
       "author": "Sheild",
       "role": "DEV",
       "timestamp": "Nov 29, 2026",
-      "tag": "Update",
+      "tag": "Notice",
       "title": "Quick Tip for Competitive Games",
       "body": "Playing strict online games like MLBB, CODM, or PUBG? For the safest experience, turn off Developer Options and Wireless Debugging after applying your tweaks, and avoid global Resolution/DPI changes in-match.\n\nRan into a bug, scaling glitch, or anti-cheat warning? Report it using the form below so I can fix it fast.",
       "linkLabel": "Report an Issue",
