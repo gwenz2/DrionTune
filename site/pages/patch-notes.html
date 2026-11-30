@@ -83,7 +83,6 @@
             <span class="patch-num">Presets &amp; Trials</span>
           </div>
           <ul class="patch-list">
-            <li><span class="tag tag-new">New</span><span><strong>Tweak Presets (<code>Battery</code> | <code>Turbo</code> | <code>Custom</code>):</strong> One-tap preset switching; manually toggling any individual tweak auto-switches the active chip to <code>Custom</code>.</span></li>
             <li><span class="tag tag-buffed">Buffed</span><span><strong>Free Trial Duration:</strong> Rewarded Ad trial increased from <strong>30m → 45m Free Tweaks</strong>, now stackable up to <strong>90m</strong> via the new <code>+45m Ad</code> button.</span></li>
             <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Thermal Bypass Description:</strong> Clarified that it signals Android's <code>ThermalService</code> while kernel/OEM thermal limits still apply.</span></li>
           </ul>
@@ -108,38 +107,12 @@
             <span class="patch-num">Fixes &amp; Updates</span>
           </div>
           <ul class="patch-list">
-            <li><span class="tag tag-changed">Changed</span><span><strong>Support Email:</strong> <code>balajedriondev@gmail.com</code> → <code>{{supportEmail}}</code></span></li>
             <li><span class="tag tag-changed">Changed</span><span><strong>Domain &amp; Payment Links:</strong> Updated privacy/disclaimer copy and links to <code>driontune.com</code> and <code>pay.driontune.com</code>.</span></li>
             <li><span class="tag tag-new">New</span><span><strong>Pro Tagline:</strong> Clarified <code>"One-time lifetime purchase · No monthly subscription · Up to 2 devices per key"</code>.</span></li>
-            <li><span class="tag tag-new">New</span><span><strong>Ad-Blocker Detection:</strong> Added <code>AdBlockerDetector</code> warning banner when DNS/hosts ad blocking interferes with free trial ads.</span></li>
             <li><span class="tag tag-fixed">Fixed</span><span><strong>Interstitial Ad Cooldown:</strong> Cooldown now starts when an ad closes (<code>onUnityAdsShowComplete</code>) and is shared globally across tabs to prevent back-to-back interstitials.</span></li>
             <li><span class="tag tag-fixed">Fixed</span><span><strong>Announcements Force-Popup:</strong> Added <code>?t=</code> cache-buster to <code>announcements.json</code>, accepted both <code>force</code> and <code>forcePopup</code> keys, and fixed unread force-popup triggering.</span></li>
           </ul>
         </article>
-
-        <!-- VII. Security & Under the Hood -->
-        <article id="security" class="card">
-          <div class="patch-card-head">
-            <h2>VII. Security &amp; Under the Hood</h2>
-            <span class="patch-num">Hardening</span>
-          </div>
-          <ul class="patch-list">
-            <li><span class="tag tag-new">New</span><span><strong>Native C++ Anti-Tamper Guard (<code>libdriontune_guard.so</code>):</strong> Verifies release APK signing certificate SHA-256 natively on <code>arm64-v8a</code> and <code>armeabi-v7a</code>.</span></li>
-            <li><span class="tag tag-new">New</span><span><strong>R8 Minification &amp; Resource Shrinking:</strong> Enabled <code>isMinifyEnabled</code> + <code>isShrinkResources</code> for smaller, hardened release builds.</span></li>
-            <li><span class="tag tag-removed">Removed</span><span><strong>Debug ADB Bridge:</strong> Stripped debug-only ADB manifest and bridge from release builds.</span></li>
-          </ul>
-        </article>
-
-        <div class="card checksum-bar">
-          <div>
-            <strong>DrionTune v{{version}} APK SHA-256 Checksum</strong>
-            <div class="code-row">
-              <code>{{sha256}}</code>
-              <button type="button" class="copy-btn" data-copy="{{sha256}}">Copy</button>
-            </div>
-          </div>
-          <a class="btn btn-primary" href="{{apkUrl}}">Download v{{version}} APK</a>
-        </div>
 
       </div>
     </section>
