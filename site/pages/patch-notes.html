@@ -1,0 +1,147 @@
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">Patch v{{version}} · From v1.2.2 → v{{version}} · Build {{versionCode}}</div>
+          <h1>DrionTune v{{version}} Patch Notes</h1>
+          <p class="lead">
+            Full changelog from <strong>v1.2.2</strong> to <strong>v{{version}}</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="{{apkUrl}}">Download v{{version}} APK</a>
+            <a class="btn btn-secondary" href="{{assetPrefix}}guide.html">Open Setup Guide</a>
+          </div>
+          <nav class="patch-jump" aria-label="Patch sections">
+            <a href="#setup">I. Setup</a>
+            <a href="#boost">II. Boost Tab</a>
+            <a href="#games">III. Games Tab</a>
+            <a href="#tweaks">IV. Tweaks Tab</a>
+            <a href="#debloater">V. Debloater</a>
+            <a href="#pro-ads">VI. Pro, Ads &amp; Support</a>
+            <a href="#security">VII. Security &amp; Engine</a>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container patch-stack">
+
+        <!-- I. Setup -->
+        <article id="setup" class="card">
+          <div class="patch-card-head">
+            <h2>I. Setup &amp; Connection</h2>
+            <span class="patch-num">Major Overhaul</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Direct Wireless ADB (No Shizuku App Required):</strong> Pair and connect directly inside DrionTune using Android's built-in Wireless Debugging + mDNS auto-discovery.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Persistent Pairing &amp; Auto-Connect:</strong> Remembers paired state across sessions and auto-reconnects via TCP <code>5555</code> when available.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Live ADB Console Logs:</strong> Real-time step-by-step connection log inside the Setup sheet so you see exact pairing and connect progress.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>First-Start Auto-Retry:</strong> Automatically retries <code>connect()</code> once with an 800ms backoff + fresh mDNS resolve, plus a 350ms settle delay on TCP <code>5555</code> reconnect.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>In-App Beginner Setup Guide:</strong> Added a Guide button next to the Setup title, auto-opened to your active tab (<code>Direct ADB</code>, <code>Shizuku</code>, or <code>USB / PC</code>) with step-by-step instructions and <code>IF SOMETHING FAILS</code> troubleshooting.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Developer Options Quick-Hide:</strong> Added <code>Hide (No Reboot)</code> and <code>Open Dev Options</code> buttons inside Setup.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>USB / PC Companion Activators:</strong> Released <code>DrionTune-Activator.apk</code> and <code>DrionTune-Activator-Win.zip</code> (<code>DrionTune-Activator.exe</code>) with custom DrionTune + Key badge icon, plus <a class="inline-link" href="{{assetPrefix}}activate.html">driontune.com/activate</a> WebUSB.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Connection Error Feedback:</strong> Clearer actionable error messages and <code>"Tap 'Always allow' if an ADB popup appears."</code> prompt.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Multi-Backend Shell Engine:</strong> Unified <code>CompositeShellExecutor</code> seamlessly routes commands between Direct ADB and Shizuku.</span></li>
+          </ul>
+        </article>
+
+        <!-- II. Boost Tab -->
+        <article id="boost" class="card">
+          <div class="patch-card-head">
+            <h2>II. Boost Tab</h2>
+            <span class="patch-num">UI &amp; Telemetry Revamp</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Battery Visual Widget:</strong> Added live <code>BATTERY</code> telemetry card showing percentage, charging/on-battery state, voltage (<code>V</code>), and current (<code>+</code> / <code>- mA</code>).</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>System Flags Card:</strong> Added live <code>SYSTEM</code> status card displaying <code>CLEAN</code> or active kernel throttle / bottleneck flag count.</span></li>
+            <li><span class="tag tag-revamped">Revamped</span><span><strong>Color Theme:</strong> Purple / Indigo on Zinc (<code>#6366F1</code> / <code>#A855F7</code> on <code>#09090B</code>) → <strong>Deep Navy Slate &amp; Electric Blue</strong> (<code>#2563EB</code> / <code>#38BDF8</code> on <code>#070B14</code>).</span></li>
+            <li><span class="tag tag-revamped">Revamped</span><span><strong>Sharper UI Geometry:</strong> Replaced rounded corners (<code>8dp–14dp</code> / circles) with <strong>0dp sharp corners</strong> across cards, buttons, dialogs, badges, avatars, and app icons.</span></li>
+            <li><span class="tag tag-optimized">Optimized</span><span><strong>Telemetry &amp; Concurrency:</strong> Faster battery telemetry parsing and smoother coroutine concurrency to reduce UI jank.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Process List Formatting:</strong> Tighter CPU (<code>%.1f%</code>) and memory (<code>M</code>) alignment with inline <code>Kill</code> action.</span></li>
+          </ul>
+        </article>
+
+        <!-- III. Games Tab -->
+        <article id="games" class="card">
+          <div class="patch-card-head">
+            <h2>III. Games Tab</h2>
+            <span class="patch-num">Launch &amp; Downscale</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Launch Auto-Boost:</strong> Automatically runs a one-shot boost right before launching your selected game.</span></li>
+            <li><span class="tag tag-revamped">Revamped</span><span><strong>Forced <code>wm size</code> Downscale:</strong> Switched downscale back to forced <code>wm size</code> so OEM game services (e.g., Samsung GOS) cannot silently ignore per-app <code>cmd game</code> scaling.</span></li>
+            <li><span class="tag tag-optimized">Improved</span><span><strong>Full Factory Display Restore:</strong> Added <code>wm overscan reset</code> on Android ≤10 in <code>Restore Factory</code>.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Display &amp; Anti-Cheat Warnings:</strong> Added explicit warning on Resolution/DPI overrides and an <code>Anti-Cheat Warning</code> confirmation dialog before running <code>Pre-Compile Shaders</code>.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Card Layout:</strong> Flush full-width Target Game &amp; Launch card with cleaner display badge.</span></li>
+          </ul>
+        </article>
+
+        <!-- IV. Tweaks Tab -->
+        <article id="tweaks" class="card">
+          <div class="patch-card-head">
+            <h2>IV. Tweaks Tab</h2>
+            <span class="patch-num">Presets &amp; Trials</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Tweak Presets (<code>Battery</code> | <code>Turbo</code> | <code>Custom</code>):</strong> One-tap preset switching; manually toggling any individual tweak auto-switches the active chip to <code>Custom</code>.</span></li>
+            <li><span class="tag tag-buffed">Buffed</span><span><strong>Free Trial Duration:</strong> Rewarded Ad trial increased from <strong>30m → 45m Free Tweaks</strong>, now stackable up to <strong>90m</strong> via the new <code>+45m Ad</code> button.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Thermal Bypass Description:</strong> Clarified that it signals Android's <code>ThermalService</code> while kernel/OEM thermal limits still apply.</span></li>
+          </ul>
+        </article>
+
+        <!-- V. Debloater Tab -->
+        <article id="debloater" class="card">
+          <div class="patch-card-head">
+            <h2>V. Debloater Tab</h2>
+            <span class="patch-num">Layout Polish</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-revamped">Revamped</span><span><strong>Action Bar:</strong> Upgraded to a flush full-width 3-button sharp action bar.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>List Density &amp; Skeleton Loader:</strong> Tighter row padding, sharp <code>0dp</code> <code>30dp</code> app icons, blue-tinted selected row highlight, and expanded skeleton loader from <strong>6 → 10 rows</strong>.</span></li>
+          </ul>
+        </article>
+
+        <!-- VI. Pro, Ads & Announcements -->
+        <article id="pro-ads" class="card">
+          <div class="patch-card-head">
+            <h2>VI. Pro, Ads &amp; Support</h2>
+            <span class="patch-num">Fixes &amp; Updates</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-changed">Changed</span><span><strong>Support Email:</strong> <code>balajedriondev@gmail.com</code> → <code>{{supportEmail}}</code></span></li>
+            <li><span class="tag tag-changed">Changed</span><span><strong>Domain &amp; Payment Links:</strong> Updated privacy/disclaimer copy and links to <code>driontune.com</code> and <code>pay.driontune.com</code>.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Pro Tagline:</strong> Clarified <code>"One-time lifetime purchase · No monthly subscription · Up to 2 devices per key"</code>.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Ad-Blocker Detection:</strong> Added <code>AdBlockerDetector</code> warning banner when DNS/hosts ad blocking interferes with free trial ads.</span></li>
+            <li><span class="tag tag-fixed">Fixed</span><span><strong>Interstitial Ad Cooldown:</strong> Cooldown now starts when an ad closes (<code>onUnityAdsShowComplete</code>) and is shared globally across tabs to prevent back-to-back interstitials.</span></li>
+            <li><span class="tag tag-fixed">Fixed</span><span><strong>Announcements Force-Popup:</strong> Added <code>?t=</code> cache-buster to <code>announcements.json</code>, accepted both <code>force</code> and <code>forcePopup</code> keys, and fixed unread force-popup triggering.</span></li>
+          </ul>
+        </article>
+
+        <!-- VII. Security & Under the Hood -->
+        <article id="security" class="card">
+          <div class="patch-card-head">
+            <h2>VII. Security &amp; Under the Hood</h2>
+            <span class="patch-num">Hardening</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Native C++ Anti-Tamper Guard (<code>libdriontune_guard.so</code>):</strong> Verifies release APK signing certificate SHA-256 natively on <code>arm64-v8a</code> and <code>armeabi-v7a</code>.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>R8 Minification &amp; Resource Shrinking:</strong> Enabled <code>isMinifyEnabled</code> + <code>isShrinkResources</code> for smaller, hardened release builds.</span></li>
+            <li><span class="tag tag-removed">Removed</span><span><strong>Debug ADB Bridge:</strong> Stripped debug-only ADB manifest and bridge from release builds.</span></li>
+          </ul>
+        </article>
+
+        <div class="card checksum-bar">
+          <div>
+            <strong>DrionTune v{{version}} APK SHA-256 Checksum</strong>
+            <div class="code-row">
+              <code>{{sha256}}</code>
+              <button type="button" class="copy-btn" data-copy="{{sha256}}">Copy</button>
+            </div>
+          </div>
+          <a class="btn btn-primary" href="{{apkUrl}}">Download v{{version}} APK</a>
+        </div>
+
+      </div>
+    </section>
+
+{{ctaBand}}

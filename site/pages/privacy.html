@@ -1,0 +1,40 @@
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">Last updated: November 25, 2026 · Developer: Gwen Balajediong</div>
+          <h1>DrionTune Privacy Policy</h1>
+          <p class="lead">DrionTune is a utility application developed by Gwen Balajediong. We respect your privacy and collect as little data as possible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="card prose">
+          <h2>1. Data We Do Not Collect</h2>
+          <p>DrionTune does not require an account and does not operate a personal analytics or telemetry server. System telemetry (CPU, RAM, installed app list) is read locally on your device via Shizuku and never uploaded to us.</p>
+
+          <h2>2. Third-Party Services</h2>
+          <ul>
+            <li><strong>Unity Ads SDK (Free version):</strong> Used to display ads and rewarded trials. Unity Ads may collect device identifiers (such as Android Advertising ID), IP address, and ad interaction data according to <a class="inline-link" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</li>
+            <li><strong>Gumroad API (Pro license verification):</strong> When you activate a Pro license key, the key is sent to Gumroad to verify validity. See <a class="inline-link" href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>.</li>
+            <li><strong>GitHub Pages:</strong> Used to check for app updates (<code>version.json</code>) and load developer announcements (<code>announcements.json</code>). Standard GitHub server logs apply.</li>
+            <li><strong>Google Forms (Optional Support / Feedback):</strong> If you submit a bug report or feedback via our Google Form, your submission is processed by Google according to <a class="inline-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          </ul>
+
+          <h2>3. DrionTune Pay (Local GCash / Maya / GoTyme Verification)</h2>
+          <p>If you choose to purchase a Pro license via local PH transfer, your payment ticket is processed by <code>pay.driontune.com</code> (Cloudflare Workers + D1). We store only the name/handle you enter, optional email, payment reference/message, and any uploaded receipt screenshot. Uploaded receipt screenshots are <strong>automatically deleted</strong> from the database once your payment is approved. We also store an anonymous device <code>installId</code> solely to verify and enforce Pro license activations.</p>
+
+          <h2>4. Local Storage</h2>
+          <p>DrionTune stores your app preferences, backup snapshots of modified system settings, cached announcements, active payment ticket token (<code>pay_thread_token</code>), and Pro activation status locally on your device using Android SharedPreferences.</p>
+
+          <h2>5. Contact &amp; Data Requests</h2>
+          <p>For privacy questions or to request deletion of support messages/submissions, contact: <a class="inline-link" href="mailto:{{supportEmail}}">{{supportEmail}}</a>.</p>
+
+          <div class="prose-links">
+            <a class="inline-link" href="{{assetPrefix}}terms.html">Terms of Use</a>
+            <a class="inline-link" href="{{assetPrefix}}index.html">Back to DrionTune</a>
+          </div>
+        </article>
+      </div>
+    </section>

@@ -1,175 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DrionTune — 1-Click USB Activator</title>
   <meta name="description" content="Activate DrionTune on Android 8–16 in one click via WebUSB from a PC or another Android phone (OTG). No download required." />
-  <link rel="icon" href="assets/icon.png" />
-  <style>
-    :root {
-      --bg: #080d16;
-      --card: #0f1726;
-      --row: #141e30;
-      --border: #23324d;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --blue: #2563eb;
-      --blue-hover: #1d4ed8;
-      --green: #22c55e;
-      --amber: #f59e0b;
-      --red: #ef4444;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 20px 14px 48px;
-    }
-    .wrap { width: 100%; max-width: 560px; }
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
-      font-weight: 700;
-      font-size: 16px;
-    }
-    .brand img { width: 28px; height: 28px; }
-    .back {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 13px;
-      border: 1px solid var(--border);
-      padding: 6px 10px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      padding: 18px;
-      margin-bottom: 12px;
-    }
-    h1 { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
-    .sub { color: var(--muted); font-size: 13px; line-height: 1.5; }
-    .banner {
-      border: 1px solid var(--amber);
-      background: rgba(245, 158, 11, 0.12);
-      color: var(--amber);
-      padding: 10px 12px;
-      font-size: 12px;
-      line-height: 1.45;
-      margin-top: 12px;
-      display: none;
-    }
-    .steps {
-      list-style: none;
-      margin: 14px 0 16px;
-      display: grid;
-      gap: 8px;
-    }
-    .steps li {
-      background: var(--row);
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      font-size: 13px;
-      line-height: 1.45;
-      color: var(--muted);
-    }
-    .steps strong { color: var(--text); }
-    .btn {
-      width: 100%;
-      background: var(--blue);
-      color: #fff;
-      border: none;
-      padding: 13px 16px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn:hover:not(:disabled) { background: var(--blue-hover); }
-    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
-    .console-wrap {
-      background: var(--row);
-      border: 1px solid var(--border);
-      padding: 12px;
-      margin-top: 12px;
-    }
-    .console-head {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 6px;
-    }
-    pre {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
-      line-height: 1.5;
-      color: #cbd5e1;
-      white-space: pre-wrap;
-      word-break: break-word;
-      min-height: 64px;
-    }
-    .ok { color: var(--green); }
-    .err { color: var(--red); }
-    .note {
-      color: var(--muted);
-      font-size: 11px;
-      line-height: 1.5;
-      margin-top: 10px;
-    }
-  </style>
+  <link rel="canonical" href="https://driontune.com/activate.html" />
+  <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="assets/site.js" defer></script>
+
 </head>
 <body>
-  <div class="wrap">
-    <div class="topbar">
-      <a class="brand" href="./">
-        <img src="assets/icon.png" alt="DrionTune" />
-        <span>DrionTune Activator</span>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="DrionTune icon" width="28" height="28" />
+        <span>DrionTune</span>
       </a>
-      <a class="back" href="./">Home</a>
-    </div>
-
-    <div class="card">
-      <h1>1-Click USB Activator</h1>
-      <p class="sub">
-        Works on Android 8-16 from a PC (Chrome/Edge) or another Android phone via OTG + Chrome. No download needed.
-      </p>
-
-      <div id="unsupported" class="banner">
-        WebUSB is not available in this browser. Open <strong>https://driontune.com/activate</strong> in <strong>Chrome</strong> or <strong>Edge</strong> (not Firefox, Safari, or an in-app browser).
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="guide.html">Setup Guide</a>
+        <a href="activate.html" aria-current="page">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
       </div>
-
-      <ul class="steps">
-        <li><strong>1.</strong> On your target phone, enable <strong>Developer Options &gt; USB Debugging</strong>.</li>
-        <li><strong>2.</strong> Connect it via USB cable to this PC or phone (OTG).</li>
-        <li><strong>3.</strong> Click <strong>Activate DrionTune</strong> below and tap <strong>Allow USB debugging</strong> on your target phone.</li>
-      </ul>
-
-      <button id="activateBtn" class="btn">Activate DrionTune</button>
-
-      <div class="console-wrap">
-        <div class="console-head">ACTIVATOR CONSOLE</div>
-        <pre id="console">Idle. Plug in your phone via USB and click Activate DrionTune.</pre>
-      </div>
-
-      <p class="note">
-        Windows tip: Works best on Android OTG + Chrome, Mac, or Linux. On Windows with Samsung/OEM USB drivers (or if it hangs at "Authenticating"), use the Windows <strong>DrionTune Activator (.exe)</strong> or <strong>DrionTune PC</strong> instead.
-      </p>
     </div>
-  </div>
+    <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile Primary">
+          <a href="index.html#features">Features</a>
+          <a href="guide.html">Setup Guide</a>
+          <a href="activate.html" aria-current="page">Activator</a>
+          <a href="patch-notes.html">Patch Notes</a>
+          <a href="index.html#pricing">Pricing</a>
+        </nav>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0 APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">WebUSB Tool · Android 8–16 · No Download Required</div>
+          <h1>1-Click USB Activator</h1>
+          <p class="lead">
+            Activate DrionTune on Android 8–16 from a PC (Chrome or Edge) or another Android phone via OTG + Chrome. Grants <code>WRITE_SECURE_SETTINGS</code> and enables local ADB TCP mode (port <code>5555</code>).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container activator-wrap">
+        <div class="card">
+          <span class="mono-label">BROWSER WEBUSB ACTIVATION</span>
+          <h2>Connect &amp; Activate</h2>
+
+          <div id="unsupported" class="alert-banner">
+            WebUSB is not available in this browser. Open <strong>https://driontune.com/activate</strong> in <strong>Chrome</strong> or <strong>Edge</strong> (not Firefox, Safari, or an in-app browser).
+          </div>
+
+          <ul class="activator-steps">
+            <li><strong>1.</strong> On your target phone, enable <strong>Developer Options &gt; USB Debugging</strong>.</li>
+            <li><strong>2.</strong> Connect it via USB cable to this PC or phone (OTG).</li>
+            <li><strong>3.</strong> Click <strong>Activate DrionTune</strong> below and tap <strong>Allow USB debugging</strong> on your target phone.</li>
+          </ul>
+
+          <button id="activateBtn" type="button" class="btn btn-primary full">Activate DrionTune</button>
+
+          <div class="console-wrap">
+            <div class="console-head">ACTIVATOR CONSOLE</div>
+            <pre id="console">Idle. Plug in your phone via USB and click Activate DrionTune.</pre>
+          </div>
+
+          <p class="activator-note">
+            Windows tip: Works best on Android OTG + Chrome, Mac, or Linux. On Windows with Samsung/OEM USB drivers (or if it hangs at "Authenticating"), use the Windows <strong>DrionTune Activator (.exe)</strong> from <a class="inline-link" href="https://github.com/gwenz2/DrionTune/releases" target="_blank" rel="noopener">GitHub Releases</a> or <strong>DrionTune PC</strong> instead.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <a href="index.html" class="brand">
+          <img src="assets/icon.png" alt="DrionTune icon" width="24" height="24" />
+          <span>DrionTune</span>
+        </a>
+        <p class="footer-copy">© 2026 DrionTune · <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="guide.html">Setup Guide</a>
+        <a href="activate.html">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pc">PC Edition</a>
+        <a href="https://github.com/gwenz2/DrionTune" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/gwenz2/DrionTune/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
 
   <script type="module">
     import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.6.4';

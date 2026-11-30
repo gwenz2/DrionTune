@@ -1,0 +1,130 @@
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">WebUSB Tool · Android 8–16 · No Download Required</div>
+          <h1>1-Click USB Activator</h1>
+          <p class="lead">
+            Activate DrionTune on Android 8–16 from a PC (Chrome or Edge) or another Android phone via OTG + Chrome. Grants <code>WRITE_SECURE_SETTINGS</code> and enables local ADB TCP mode (port <code>5555</code>).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container activator-wrap">
+        <div class="card">
+          <span class="mono-label">BROWSER WEBUSB ACTIVATION</span>
+          <h2>Connect &amp; Activate</h2>
+
+          <div id="unsupported" class="alert-banner">
+            WebUSB is not available in this browser. Open <strong>https://driontune.com/activate</strong> in <strong>Chrome</strong> or <strong>Edge</strong> (not Firefox, Safari, or an in-app browser).
+          </div>
+
+          <ul class="activator-steps">
+            <li><strong>1.</strong> On your target phone, enable <strong>Developer Options &gt; USB Debugging</strong>.</li>
+            <li><strong>2.</strong> Connect it via USB cable to this PC or phone (OTG).</li>
+            <li><strong>3.</strong> Click <strong>Activate DrionTune</strong> below and tap <strong>Allow USB debugging</strong> on your target phone.</li>
+          </ul>
+
+          <button id="activateBtn" type="button" class="btn btn-primary full">Activate DrionTune</button>
+
+          <div class="console-wrap">
+            <div class="console-head">ACTIVATOR CONSOLE</div>
+            <pre id="console">Idle. Plug in your phone via USB and click Activate DrionTune.</pre>
+          </div>
+
+          <p class="activator-note">
+            Windows tip: Works best on Android OTG + Chrome, Mac, or Linux. On Windows with Samsung/OEM USB drivers (or if it hangs at "Authenticating"), use the Windows <strong>DrionTune Activator (.exe)</strong> from <a class="inline-link" href="{{releasesUrl}}" target="_blank" rel="noopener">GitHub Releases</a> or <strong>DrionTune PC</strong> instead.
+          </p>
+        </div>
+      </div>
+    </section>
+<!-- EXTRA_SCRIPTS -->
+  <script type="module">
+    import { Adb, AdbDaemonTransport } from 'https://esm.sh/@yume-chan/adb@2.6.4';
+    import AdbWebCredentialStore from 'https://esm.sh/@yume-chan/adb-credential-web@2.1.0?deps=@yume-chan/adb@2.6.4';
+    import { AdbDaemonWebUsbDeviceManager } from 'https://esm.sh/@yume-chan/adb-daemon-webusb@2.3.2?deps=@yume-chan/adb@2.6.4';
+
+    const btn = document.getElementById('activateBtn');
+    const logEl = document.getElementById('console');
+    const unsupportedEl = document.getElementById('unsupported');
+
+    const manager = AdbDaemonWebUsbDeviceManager.BROWSER;
+    if (!manager) {
+      unsupportedEl.style.display = 'block';
+      btn.disabled = true;
+    }
+
+    function setLog(line, cls = '') {
+      logEl.className = cls;
+      logEl.textContent = line;
+    }
+    function appendLog(line, cls = '') {
+      if (cls) logEl.className = cls;
+      logEl.textContent += '\n' + line;
+    }
+
+    async function runSocket(adb, service) {
+      const socket = await adb.createSocket(service);
+      const reader = socket.readable.getReader();
+      let out = '';
+      const decoder = new TextDecoder();
+      try {
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          if (value) out += decoder.decode(value, { stream: true });
+        }
+      } finally {
+        reader.releaseLock();
+        try { await socket.close(); } catch (_) {}
+      }
+      return out.trim();
+    }
+
+    btn.addEventListener('click', async () => {
+      if (!manager) return;
+      btn.disabled = true;
+      setLog('Requesting USB device...');
+      let adb = null;
+      try {
+        const device = await manager.requestDevice();
+        if (!device) {
+          setLog('No device selected.');
+          btn.disabled = false;
+          return;
+        }
+        appendLog('Connecting to ' + (device.name || device.serial) + '...');
+        const connection = await device.connect();
+        appendLog('Authenticating (tap "Allow USB debugging" on your phone)...');
+        const credentialStore = new AdbWebCredentialStore('DrionTune Activator');
+        const transport = await AdbDaemonTransport.authenticate({
+          serial: device.serial,
+          connection,
+          credentialStore,
+        });
+        adb = new Adb(transport);
+
+        const model = (await runSocket(adb, 'shell:getprop ro.product.model')) || 'Android device';
+        const ver = (await runSocket(adb, 'shell:getprop ro.build.version.release')) || '';
+        appendLog('Connected: ' + model + (ver ? ' (Android ' + ver + ')' : ''));
+
+        appendLog('Granting WRITE_SECURE_SETTINGS to DrionTune...');
+        await runSocket(adb, 'shell:pm grant com.lagfixer.android android.permission.WRITE_SECURE_SETTINGS');
+
+        appendLog('Enabling local ADB TCP mode (port 5555)...');
+        await runSocket(adb, 'tcpip:5555');
+
+        appendLog('Done! Unplug the USB cable, open DrionTune, and tap Start.', 'ok');
+      } catch (err) {
+        const msg = (err && err.message) ? err.message : String(err);
+        appendLog('Error: ' + msg, 'err');
+      } finally {
+        if (adb) {
+          try { await adb.close(); } catch (_) {}
+        }
+        btn.disabled = false;
+      }
+    });
+  </script>
+<!-- /EXTRA_SCRIPTS -->

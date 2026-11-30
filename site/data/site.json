@@ -1,0 +1,15 @@
+{
+  "version": "1.3.0",
+  "versionCode": 12,
+  "updatedDate": "2026-11-30",
+  "sha256": "ee5984c4664e6c37b713e3d3e63f0ac958c7bf8bf1dc73b440dcf2344aaea74c",
+  "siteUrl": "https://driontune.com",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk",
+  "releasesUrl": "https://github.com/gwenz2/DrionTune/releases",
+  "repoUrl": "https://github.com/gwenz2/DrionTune",
+  "gumroadProUrl": "https://gwennydev.gumroad.com/l/driontune-pro",
+  "gumroadPcUrl": "https://gwennydev.gumroad.com/l/driontunepc",
+  "shizukuModUrl": "https://github.com/thedjchi/Shizuku/releases",
+  "shizukuPlayUrl": "https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api",
+  "supportEmail": "official@driontune.com"
+}

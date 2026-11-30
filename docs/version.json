@@ -1,6 +1,6 @@
-{
-  "version": "1.2.2",
-  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk",
-  "sha256": "75d1722682b2363e3b13bbbc14d7429b945b1bfe9ffa576c5d0826b7ea41fc58",
-  "notes": "v1.2.2: Fixes DPI/screen size restore on affected devices, adds in-app DrionTune Pay (GCash/Maya/GoTyme ₱150) receipt verification, and polishes DNS/Adblock & Freeze/Restore dialogs."
+﻿{
+  "version": "1.3.0",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk",
+  "sha256": "ee5984c4664e6c37b713e3d3e63f0ac958c7bf8bf1dc73b440dcf2344aaea74c",
+  "notes": "v1.3.0: Built-in Direct Wireless ADB & 1-Click USB/PC Activator, in-app Beginner Setup Guide, Developer Options Hide (No Reboot), first-Start auto-retry, Bell force-popup fix, and updated About/Support email."
 }

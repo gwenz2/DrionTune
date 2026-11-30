@@ -1,0 +1,35 @@
+  <header class="site-header">
+    <div class="container nav">
+      <a href="{{assetPrefix}}index.html" class="brand">
+        <img src="{{assetPrefix}}assets/icon.png" alt="DrionTune icon" width="28" height="28" />
+        <span>DrionTune</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="{{assetPrefix}}index.html#features"{{currentFeatures}}>Features</a>
+        <a href="{{assetPrefix}}guide.html"{{currentGuide}}>Setup Guide</a>
+        <a href="{{assetPrefix}}activate.html"{{currentActivate}}>Activator</a>
+        <a href="{{assetPrefix}}patch-notes.html"{{currentPatchNotes}}>Patch Notes</a>
+        <a href="{{assetPrefix}}index.html#pricing"{{currentPricing}}>Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="{{apkUrl}}">Download v{{version}}</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile Primary">
+          <a href="{{assetPrefix}}index.html#features"{{currentFeatures}}>Features</a>
+          <a href="{{assetPrefix}}guide.html"{{currentGuide}}>Setup Guide</a>
+          <a href="{{assetPrefix}}activate.html"{{currentActivate}}>Activator</a>
+          <a href="{{assetPrefix}}patch-notes.html"{{currentPatchNotes}}>Patch Notes</a>
+          <a href="{{assetPrefix}}index.html#pricing"{{currentPricing}}>Pricing</a>
+        </nav>
+        <a class="btn btn-primary full" href="{{apkUrl}}">Download v{{version}} APK</a>
+      </div>
+    </div>
+  </header>

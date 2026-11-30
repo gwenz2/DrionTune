@@ -1,0 +1,322 @@
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">Setup Guide · Android 8–16 &amp; Windows PC</div>
+          <h1>Set up DrionTune in 2 minutes.</h1>
+          <p class="lead">
+            Choose your connection method below—Direct Wireless ADB (built into v{{version}}), Shizuku, 1-Click USB Activator, or Windows PC Edition—or jump to phone brand fixes if binding gets stuck on <strong>Pending</strong>.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#setup-methods">Setup Methods</a>
+            <a class="btn btn-secondary" href="#brand-fixes">Fix Step 3 by Brand</a>
+            <a class="btn btn-secondary" href="{{assetPrefix}}activate.html">1-Click WebUSB Activator</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="setup-methods" class="section" data-tabs>
+      <div class="container">
+        <div class="section-head">
+          <h2>Choose your connection method</h2>
+          <p>Switch tabs for step-by-step instructions matching your device and Android version.</p>
+        </div>
+
+        <div class="tabs-bar" role="tablist" aria-label="Setup Methods">
+          <button type="button" class="tab-btn is-active" data-tab-target="tab-direct" role="tab" aria-selected="true">Direct Wireless ADB (v{{version}})</button>
+          <button type="button" class="tab-btn" data-tab-target="tab-wireless" role="tab" aria-selected="false">Shizuku (Wireless)</button>
+          <button type="button" class="tab-btn" data-tab-target="tab-activator" role="tab" aria-selected="false">1-Click USB Activator</button>
+          <button type="button" class="tab-btn" data-tab-target="tab-pc" role="tab" aria-selected="false">PC Edition (Windows)</button>
+          <button type="button" class="tab-btn" data-tab-target="tab-adb" role="tab" aria-selected="false">ADB Fallback (Android 8–10)</button>
+        </div>
+
+        <!-- Tab 1: Direct Wireless ADB -->
+        <div id="tab-direct" class="tab-pane is-active" role="tabpanel" data-tab-pane>
+          <div class="grid-3">
+            <article class="card">
+              <span class="mono-label">STEP 01</span>
+              <h3>Unlock Developer Options</h3>
+              <ol class="step-list">
+                <li>Open <strong>Settings → About Phone</strong> and tap <strong>Build Number</strong> 7 times.</li>
+                <li>Open <strong>Developer Options</strong> and turn ON <strong>USB Debugging</strong> and <strong>Wireless Debugging</strong>.</li>
+                <li><strong>Xiaomi / Redmi / POCO:</strong> also turn ON <strong>USB debugging (Security settings)</strong>.</li>
+              </ol>
+            </article>
+            <article class="card">
+              <span class="mono-label">STEP 02</span>
+              <h3>Pair Inside DrionTune</h3>
+              <ol class="step-list">
+                <li>Open <strong>DrionTune v{{version}}</strong> and tap <strong>Direct ADB</strong> in the Setup sheet.</li>
+                <li>Open Wireless Debugging in split-screen or floating window, tap <strong>Pair device with pairing code</strong>.</li>
+                <li>Enter the 6-digit code and port shown—DrionTune auto-discovers via mDNS and connects.</li>
+              </ol>
+            </article>
+            <article class="card">
+              <span class="mono-label">STEP 03</span>
+              <h3>Auto-Reconnect Ready</h3>
+              <ol class="step-list">
+                <li>DrionTune remembers your paired keys across sessions and reconnects over TCP <code>5555</code>.</li>
+                <li>Use <strong>Hide (No Reboot)</strong> in Setup if a game asks you to hide Developer Options.</li>
+                <li>If a brand skin still blocks permissions, apply your <a class="inline-link" href="#brand-fixes">phone brand fix below</a>.</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 2: Wireless Shizuku -->
+        <div id="tab-wireless" class="tab-pane" role="tabpanel" data-tab-pane>
+          <div class="grid-3">
+            <article class="card">
+              <span class="mono-label">STEP 01</span>
+              <h3>Install Shizuku</h3>
+              <ol class="step-list">
+                <li><strong>Option A — Convenience Mod (Dev Options OFF after setup):</strong> Download <a class="inline-link" href="{{shizukuModUrl}}" target="_blank" rel="noopener">Shizuku Mod (thedjchi GitHub Releases)</a>. Developer Options is only needed during initial pairing.</li>
+                <li><strong>Option B — Official:</strong> Install <strong>Shizuku</strong> from <a class="inline-link" href="{{shizukuPlayUrl}}" target="_blank" rel="noopener">Google Play Store</a> or <a class="inline-link" href="https://shizuku.rikka.app/download/" target="_blank" rel="noopener">shizuku.rikka.app</a>.</li>
+                <li>Open Shizuku once and leave it ready in the background.</li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 02</span>
+              <h3>Start Shizuku via Wireless Debugging</h3>
+              <ol class="step-list">
+                <li>Open <strong>Settings → About Phone</strong> and tap <strong>Build Number</strong> 7 times until Developer Options unlocks.</li>
+                <li>Open <strong>Developer Options</strong>, then turn ON <strong>USB Debugging</strong> and <strong>Wireless Debugging</strong>.</li>
+                <li>In Shizuku, tap <strong>Pairing → Notification</strong>, then tap <strong>Pair device with pairing code</strong> inside Wireless Debugging.</li>
+                <li>Enter the 6-digit code in the Shizuku notification, go back to Shizuku, and tap <strong>Start</strong> until it says <strong>Shizuku is running</strong>.</li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 03</span>
+              <h3>Allow DrionTune Access</h3>
+              <ol class="step-list">
+                <li>Open <strong>DrionTune</strong> and tap <strong>Allow</strong> when Shizuku asks for permission.</li>
+                <li>Wait a few seconds for Step 3 to turn green (<strong>Ready</strong>).</li>
+                <li>If Step 3 stays <strong>Pending</strong> (<em>"Shell service did not respond"</em>) or Shizuku shows <strong>"The permission of adb is limited"</strong>, apply your <a class="inline-link" href="#brand-fixes">phone brand fix below</a>.</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+
+        <!-- Tab 3: 1-Click USB Activator -->
+        <div id="tab-activator" class="tab-pane" role="tabpanel" data-tab-pane>
+          <div class="grid-3">
+            <article class="card">
+              <span class="mono-label">OPTION A · BROWSER (NO INSTALL)</span>
+              <h3>WebUSB 1-Click Activator</h3>
+              <ol class="step-list">
+                <li>Enable <strong>Developer Options → USB Debugging</strong> on your target phone.</li>
+                <li>Connect it via USB cable to a PC (Chrome/Edge) or another Android phone via OTG.</li>
+                <li>Open <a class="inline-link" href="{{assetPrefix}}activate.html">driontune.com/activate</a> and click <strong>Activate DrionTune</strong>.</li>
+              </ol>
+            </article>
+            <article class="card">
+              <span class="mono-label">OPTION B · WINDOWS .ZIP</span>
+              <h3>Windows Companion Activator</h3>
+              <ol class="step-list">
+                <li>Download <a class="inline-link" href="https://raw.githubusercontent.com/gwenz2/DrionTune/main/downloads/DrionTune-Activator-Win.zip"><code>DrionTune-Activator-Win.zip</code></a>.</li>
+                <li>Extract and run <code>DrionTune-Activator.exe</code> (reliable with Samsung/OEM Windows USB drivers).</li>
+                <li>Tap <strong>Always allow</strong> on the USB debugging prompt, then unplug once enabled.</li>
+              </ol>
+            </article>
+            <article class="card">
+              <span class="mono-label">OPTION C · ANDROID OTG APK</span>
+              <h3>Phone-to-Phone Activator</h3>
+              <ol class="step-list">
+                <li>Download <a class="inline-link" href="https://raw.githubusercontent.com/gwenz2/DrionTune/main/downloads/DrionTune-Activator.apk"><code>DrionTune-Activator.apk</code></a> onto a second Android phone.</li>
+                <li>Connect both phones with an OTG adapter and cable.</li>
+                <li>Grant USB permissions and let it enable TCP <code>5555</code> + <code>WRITE_SECURE_SETTINGS</code>.</li>
+              </ol>
+            </article>
+          </div>
+
+          <div class="card res-proof">
+            <div class="res-proof-head">
+              <span class="mono-label">VISUAL SETUP · USB / PC &amp; OTG</span>
+              <h3>How USB / PC and Phone-to-Phone OTG activation look</h3>
+            </div>
+            <div class="res-proof-grid">
+              <figure class="res-proof-item">
+                <figcaption>Option B · Windows PC Activator (USB cable)</figcaption>
+                <img src="{{assetPrefix}}assets/usb-activator-pc.jpg" alt="Phone connected via USB cable to Windows PC running DrionTune 1-Click USB Activator" loading="lazy" />
+              </figure>
+              <figure class="res-proof-item">
+                <figcaption class="is-accent">Option C · 2nd Android Phone (OTG / USB-C cable)</figcaption>
+                <img src="{{assetPrefix}}assets/usb-activator-otg.jpg" alt="Two Android phones connected via OTG cable running DrionTune OTG Activator" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: PC Edition -->
+        <div id="tab-pc" class="tab-pane" role="tabpanel" data-tab-pane>
+          <div class="grid-3">
+            <article class="card">
+              <span class="mono-label">STEP 01</span>
+              <h3>Enable USB Debugging</h3>
+              <ol class="step-list">
+                <li>Open <strong>Settings → About Phone</strong> and tap <strong>Build Number</strong> 7 times to unlock Developer Options.</li>
+                <li>Open <strong>Developer Options</strong> and toggle <strong>USB Debugging</strong> ON.</li>
+                <li>(Xiaomi / POCO: also enable <strong>USB debugging (Security settings)</strong>).</li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 02</span>
+              <h3>Connect via USB or Wi-Fi</h3>
+              <ol class="step-list">
+                <li><strong>USB Cable:</strong> Plug your phone into your PC. On your phone screen, check <strong>Always allow from this computer</strong> and tap <strong>Allow</strong>.</li>
+                <li><strong>Wireless (Wi-Fi):</strong> Or click <strong>Wireless Connect</strong> in the app to pair with Android 11+ pairing code over Wi-Fi without a cable.</li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 03</span>
+              <h3>Launch DrionTune PC</h3>
+              <ol class="step-list">
+                <li>Download and extract <strong>DrionTune-PC.zip</strong>.</li>
+                <li>Double-click <strong>DrionTune.exe</strong> (or <code>RUN HERE!!.bat</code>).</li>
+                <li>If Windows SmartScreen appears on first run, click <strong>More info → Run anyway</strong>.</li>
+                <li>Select your device from the dropdown to start live monitoring, debloating, and 1-Click Fix Lag.</li>
+              </ol>
+            </article>
+          </div>
+          <div class="actions" style="margin-top: var(--s-6);">
+            <a class="btn btn-primary" href="{{releasesUrl}}" target="_blank" rel="noopener">Download PC Portable (.zip)</a>
+            <a class="btn btn-secondary" href="{{repoUrl}}" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </div>
+
+        <!-- Tab 5: PC ADB Fallback -->
+        <div id="tab-adb" class="tab-pane" role="tabpanel" data-tab-pane>
+          <div class="grid-3">
+            <article class="card">
+              <span class="mono-label">STEP 01</span>
+              <h3>Connect Phone via ADB</h3>
+              <ol class="step-list">
+                <li>Turn ON <strong>USB Debugging</strong> in your phone's Developer Options.</li>
+                <li>Connect your phone to your PC via USB cable.</li>
+                <li>Tap <strong>Allow</strong> on the USB debugging authorization prompt on your phone.</li>
+              </ol>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 02</span>
+              <h3>Run the Startup Command</h3>
+              <p class="brand-note">Open PowerShell or Command Prompt on your PC and run:</p>
+              <div class="code-row">
+                <code>adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh</code>
+                <button type="button" class="copy-btn" data-copy="adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh">Copy</button>
+              </div>
+              <p class="brand-note" style="margin-top: var(--s-3);">For Shizuku v13.5+ on Android 11+ via ADB:</p>
+              <div class="code-row">
+                <code>adb shell rish_shizuku</code>
+                <button type="button" class="copy-btn" data-copy="adb shell rish_shizuku">Copy</button>
+              </div>
+            </article>
+
+            <article class="card">
+              <span class="mono-label">STEP 03</span>
+              <h3>Confirm on Phone</h3>
+              <ol class="step-list">
+                <li>Open <strong>Shizuku</strong> on your phone. It will immediately show <strong>Shizuku is running (authorized via ADB)</strong>.</li>
+                <li>Open <strong>DrionTune</strong> and tap <strong>Allow</strong>.</li>
+                <li>Step 3 turns green (<strong>Ready</strong>)—you can now safely unplug your USB cable until your next reboot.</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Fixes -->
+    <section id="brand-fixes" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Stuck on Step 3? Unlock your brand's ADB toggle.</h2>
+          <p>Some Android skins block Shizuku or ADB from spawning DrionTune's shell service until a hidden Developer Options toggle is turned on.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <span class="mono-label">OPPO · REALME · ONEPLUS</span>
+            <h3>ColorOS / Realme UI / OxygenOS</h3>
+            <p class="brand-note">Fixes <code>Shizuku: The permission of adb is limited</code> and Step 3 Pending.</p>
+            <ol class="step-list">
+              <li>Open <strong>Settings → Developer Options</strong>.</li>
+              <li>Scroll near the bottom and turn <strong>ON</strong> <strong>Disable permission monitoring</strong>.</li>
+              <li>Set Battery usage for <strong>Shizuku</strong> and <strong>DrionTune</strong> to <strong>Allow background activity</strong>.</li>
+              <li>Force stop <strong>Shizuku</strong>, start it again, then tap <strong>Retry Bind</strong> in DrionTune.</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <span class="mono-label">XIAOMI · REDMI · POCO</span>
+            <h3>MIUI / HyperOS</h3>
+            <p class="brand-note">Fixes silent bind timeouts and permission blocks.</p>
+            <ol class="step-list">
+              <li>Open <strong>Developer Options</strong> and turn <strong>ON</strong> <strong>USB debugging (Security settings)</strong> <em>(requires SIM card + Mi Account)</em>.</li>
+              <li>In App Info for <strong>Shizuku</strong> &amp; <strong>DrionTune</strong>: set Battery saver to <strong>No restrictions</strong> and enable <strong>Autostart</strong>.</li>
+              <li>Restart <strong>Shizuku</strong>, then tap <strong>Retry Bind</strong> in DrionTune.</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <span class="mono-label">TECNO · INFINIX · ITEL</span>
+            <h3>HiOS / XOS (e.g. Tecno POVA)</h3>
+            <p class="brand-note">Android's Battery "No restrictions" alone is often not enough on HiOS.</p>
+            <ol class="step-list">
+              <li>Keep <strong>USB debugging</strong> ON alongside <strong>Wireless debugging</strong>.</li>
+              <li>Check near the bottom of <strong>Developer Options</strong> for <strong>Disable permission monitoring</strong> and turn it <strong>ON</strong> if shown.</li>
+              <li>Open <strong>Phone Master → App Management / Auto-start</strong> and allow both <strong>Shizuku</strong> and <strong>DrionTune</strong>.</li>
+              <li>Open <strong>Shizuku → Authorized apps</strong> to confirm DrionTune is <strong>ON</strong>, restart Shizuku, then tap <strong>Retry Bind</strong>.</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <span class="mono-label">VIVO · IQOO · SAMSUNG</span>
+            <h3>Funtouch OS / OriginOS / One UI</h3>
+            <p class="brand-note">Fixes background service kills and restricted ADB.</p>
+            <ol class="step-list">
+              <li><strong>Vivo / iQOO:</strong> Turn ON <strong>USB debugging (Security settings)</strong> or <strong>Disable permission monitoring</strong> in Developer Options, and allow <strong>High background power consumption</strong>.</li>
+              <li><strong>Samsung:</strong> Set Battery to <strong>Unrestricted</strong> for Shizuku and DrionTune so One UI does not put them to sleep.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Checklist & FAQ -->
+    <section id="faq" class="section">
+      <div class="container faq-layout">
+        <div class="section-head">
+          <h2>Setup questions &amp; troubleshooting.</h2>
+          <p>Verify these checks before retrying or switching methods.</p>
+        </div>
+        <div class="accordion">
+          <details open>
+            <summary><span class="faq-title"><span class="faq-num">01</span>Did you restart Shizuku after changing Developer Options?</span></summary>
+            <p>Shizuku reads ADB permissions when its service starts. Always stop and re-start Shizuku after toggling <strong>Disable permission monitoring</strong> or <strong>USB debugging (Security settings)</strong>.</p>
+          </details>
+          <details>
+            <summary><span class="faq-title"><span class="faq-num">02</span>Is Wi-Fi still connected?</span></summary>
+            <p>Android turns off Wireless Debugging if Wi-Fi disconnects. Keep Wi-Fi on while pairing or starting Direct Wireless ADB / Shizuku.</p>
+          </details>
+          <details>
+            <summary><span class="faq-title"><span class="faq-num">03</span>Is DrionTune enabled inside Shizuku?</span></summary>
+            <p>Open <strong>Shizuku → Authorized apps</strong> and make sure <strong>DrionTune</strong> is toggled ON, then tap <strong>Retry Bind</strong> inside DrionTune.</p>
+          </details>
+          <details>
+            <summary><span class="faq-title"><span class="faq-num">04</span>Does DrionTune PC require Shizuku on my phone?</span></summary>
+            <p>No. The Windows desktop edition communicates directly via ADB (USB cable or wireless pairing code). It works completely standalone without Shizuku.</p>
+          </details>
+          <details>
+            <summary><span class="faq-title"><span class="faq-num">05</span>Do I have to reconnect after rebooting my phone?</span></summary>
+            <p>Yes. Android clears ADB process permissions on reboot. Re-run Direct Wireless ADB, 1-Click Activator, or Shizuku once after every device restart.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+{{ctaBand}}

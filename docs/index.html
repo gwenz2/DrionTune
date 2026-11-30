@@ -1,21 +1,26 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DrionTune — Stop Game Lag on Android Without Root</title>
   <meta name="description" content="Stop lag, stuttering, and background battery drain in MLBB, CODM, PUBG, and Genshin on Android 11–16. Pause background apps, remove bloatware, and boost FPS without root." />
+  <link rel="canonical" href="https://driontune.com/" />
+  <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="assets/site.js" defer></script>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="appbuildersph-verification" content="9spze9i30upgais4jgy0nlxdtaiqwlvo" />
-  <link rel="canonical" href="https://driontune.com/" />
-  <link rel="icon" href="https://driontune.com/assets/icon.png" type="image/png" sizes="192x192" />
-  <link rel="apple-touch-icon" href="https://driontune.com/assets/icon.png" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="DrionTune" />
   <meta property="og:title" content="DrionTune — Stop Game Lag on Android (No Root)" />
-  <meta property="og:description" content="Pause background apps to 0 RAM & 0 CPU, remove bloatware safely, and boost gaming FPS on Android 11–16 without rooting your phone." />
+  <meta property="og:description" content="Pause background apps to 0 RAM &amp; 0 CPU, remove bloatware safely, and boost gaming FPS on Android 11–16 without rooting your phone." />
   <meta property="og:url" content="https://driontune.com/" />
   <meta property="og:image" content="https://driontune.com/assets/dashboard.jpg" />
 
@@ -24,11 +29,6 @@
   <meta name="twitter:title" content="DrionTune — Stop Game Lag on Android (No Root)" />
   <meta name="twitter:description" content="Pause background apps, remove bloatware safely, and boost gaming FPS on Android without root." />
   <meta name="twitter:image" content="https://driontune.com/assets/dashboard.jpg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
 
   <!-- Structured Data (SEO / AEO / GEO) -->
   <script type="application/ld+json">
@@ -46,21 +46,22 @@
         "name": "DrionTune",
         "alternateName": "DrionTune Android Performance Suite",
         "url": "https://driontune.com/",
-        "downloadUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk",
+        "downloadUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Android 11+, Windows 10/11 (PC Edition)",
-        "softwareVersion": "1.2.2",
-        "description": "No-root Android performance and gaming booster powered by Shizuku. Freezes background apps to 0% CPU and 0 MB RAM, scales screen resolution up to 75% lower GPU load, removes bloatware safely, and monitors live CPU, RAM, ZRAM, and battery thermals.",
+        "softwareVersion": "1.3.0",
+        "description": "No-root Android performance and gaming booster powered by Direct Wireless ADB and Shizuku. Freezes background apps to 0% CPU and 0 MB RAM, scales screen resolution up to 75% lower GPU load, removes bloatware safely, and monitors live CPU, RAM, ZRAM, and battery thermals.",
         "featureList": [
-          "Live CPU, RAM, ZRAM, and battery thermal dashboard",
+          "Live CPU, RAM, ZRAM, Battery, and System Flags thermal dashboard",
           "1-Click Fix Lag background process cleaner",
           "Game Launcher with true 0% CPU / 0 MB RAM background app freezer",
+          "Launch Auto-Boost before game launch and Tweak Presets (Battery, Turbo, Custom)",
           "Screen Resolution Scale (90%, 80%, 70%, 50% Extreme) with 15s auto-revert",
-          "Direct Shizuku shell connection fixing Step 3 on Realme, Redmi, POCO, Tecno, Infinix, and MediaTek devices",
+          "Built-in Direct Wireless ADB (no Shizuku required) plus 1-Click WebUSB/PC Activator",
           "Auto-detected Android games in Game Launcher with + Add missing game option",
           "FPS cap/frame pacing, ART shader pre-compile, and zero-RAM Restore notification",
           "Safe System Debloater with All Apps search (reversible without root)",
-          "Pro tweaks: Prevent 60Hz display drops (on 90/120Hz panels), Soft background throttle (AppOps), Per-Game Auto Profiles, Samsung GOS disable, RAM Plus tuning, thermal override",
+          "Pro tweaks: Prevent 60Hz display drops (on 90/120Hz panels), Soft background throttle (AppOps), Per-Game Auto Profiles, Samsung GOS disable, RAM Plus tuning, thermal override, Private DNS Adblock",
           "Windows PC Edition with bundled ADB (no Shizuku needed)"
         ],
         "offers": [
@@ -107,7 +108,7 @@
             "name": "What is Shizuku and why do I need it?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Android blocks regular apps from pausing other apps or tuning system performance. Shizuku is a free, trusted helper app that gives DrionTune temporary permission without root. Setup takes under 2 minutes, or you can use DrionTune PC Edition via USB without Shizuku."
+              "text": "Android blocks regular apps from pausing other apps or tuning system performance. In v1.3.0 you can connect with built-in Direct Wireless ADB, the 1-Click USB Activator, or Shizuku—all without root. Or use DrionTune PC Edition via USB."
             }
           },
           {
@@ -141,45 +142,57 @@
   </script>
 </head>
 <body>
-  <header class="nav-wrap">
+  <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="brand">
+      <a href="index.html" class="brand">
         <img src="assets/icon.png" alt="DrionTune icon" width="28" height="28" />
         <span>DrionTune</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#whats-new">What's New</a>
-        <a href="#feedback">Reviews</a>
-        <a href="#features">Features</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#pricing">Pricing</a>
+        <a href="index.html#features">Features</a>
         <a href="guide.html">Setup Guide</a>
+        <a href="activate.html">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pricing">Pricing</a>
       </nav>
-      <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk">Download v1.2.2 APK</a>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile Primary">
+          <a href="index.html#features">Features</a>
+          <a href="guide.html">Setup Guide</a>
+          <a href="activate.html">Activator</a>
+          <a href="patch-notes.html">Patch Notes</a>
+          <a href="index.html#pricing">Pricing</a>
+        </nav>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0 APK</a>
+      </div>
     </div>
   </header>
 
   <main id="top">
+
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="status-pill">
-            <span class="live-dot" aria-hidden="true"></span>
-            <span>v1.2.2 Live · DPI Fix &amp; In-App DrionTune Pay</span>
-          </div>
+          <div class="meta-line">v1.3.0 · Android 11–16 · Direct Wireless ADB + Shizuku</div>
           <h1>Stop game lag on Android.<br />Keep your warranty.</h1>
           <p class="lead">
             Built for 3 GB to 6 GB phones that lag in MLBB, CODM, PUBG, and Genshin. Pause background apps so they use
             zero RAM and zero CPU while you play—then restore everything in one tap.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk">
-              Download APK (v1.2.2)
-            </a>
-            <a class="btn btn-secondary" href="guide.html">
-              2-Minute Setup Guide
-            </a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download APK (v1.3.0)</a>
+            <a class="btn btn-secondary" href="guide.html">2-Minute Setup Guide</a>
           </div>
           <dl class="facts-row">
             <div>
@@ -204,69 +217,43 @@
       </div>
     </section>
 
-    <!-- 01 / What's New: v1.2.2 -->
-    <section id="whats-new" class="section">
+    <!-- What's New in v1.3.0 -->
+    <section id="whats-new" class="section section-alt">
       <div class="container">
-        <div class="section-head">
-          <span class="eyebrow"><span class="live-dot" style="margin-right: 8px;" aria-hidden="true"></span>01 / WHAT'S NEW IN v1.2.2</span>
-          <h2>Selective app freezing, DPI fix, in-app DrionTune Pay, and built-in Adblock.</h2>
-          <p><strong>v1.2.2 is live</strong>—adding selective <strong>Freeze(N)</strong> / <strong>Restore(N)</strong>, fixing DPI/screen size restore, and adding in-app DrionTune Pay + Private DNS Adblock.</p>
-        </div>
-        <div class="card-deck" data-card-deck>
-          <div class="card-deck-bar">
-            <span class="mono-tag" data-deck-counter>1 / 5</span>
-            <div class="card-deck-nav">
-              <button type="button" class="deck-btn" data-deck-prev aria-label="Previous update">← Prev</button>
-              <button type="button" class="deck-btn" data-deck-next aria-label="Next update">Next →</button>
-            </div>
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2>What's new in v1.3.0</h2>
+            <p>Built-in Direct Wireless ADB, 1-click USB/PC activators, Launch Auto-Boost, Tweak Presets, and live battery/kernel flag telemetry.</p>
           </div>
-          <article class="panel-card deck-card is-active">
-            <span class="mono-tag">v1.2.2 · SELECTIVE APP FREEZING</span>
-            <h3>Selective Freeze(N) / Restore(N) &amp; Reliable App Sleep</h3>
-            <p>Keeps frozen background apps completely off during matches, protects your default SMS app, and restores only the frozen apps you select.</p>
+          <a class="btn btn-secondary" href="patch-notes.html">Full v1.3.0 Patch Notes</a>
+        </div>
+
+        <div class="grid-2">
+          <article class="card highlight-card">
+            <span class="mono-label">SETUP · NO SHIZUKU NEEDED</span>
+            <h3>Direct Wireless ADB &amp; Live Logs</h3>
+            <p>Pair and connect directly inside DrionTune using Android's Wireless Debugging with mDNS auto-discovery, auto-retry, and a real-time setup console.</p>
           </article>
-          <article class="panel-card deck-card">
-            <span class="mono-tag">v1.2.2 · DPI &amp; SCREEN SIZE FIX</span>
-            <h3>Clean DPI &amp; Screen Size Restore</h3>
-            <p>Fixes stuck zoom and screen size issues on affected devices, auto-reverts unsafe sizes in 15s, and keeps 1-tap <strong>Restore Factory</strong>.</p>
+          <article class="card highlight-card">
+            <span class="mono-label">ACTIVATOR · ANDROID 8–16</span>
+            <h3>1-Click WebUSB &amp; PC Activators</h3>
+            <p>Activate from Chrome/Edge via USB OTG on <a class="inline-link" href="activate.html">driontune.com/activate</a>, or use the companion Android/Windows activators.</p>
           </article>
-          <article class="panel-card deck-card">
-            <span class="mono-tag">v1.2.2 · IN-APP DRIONTUNE PAY (₱150)</span>
-            <h3>Pay Locally via GCash, Maya, or GoTyme</h3>
-            <p>Submit your InstaPay receipt directly inside the Pro tab, chat 1-on-1 for verification, and get a reusable <code>DT-XXXX-XXXX</code> restore code.</p>
+          <article class="card highlight-card">
+            <span class="mono-label">GAMES &amp; TWEAKS · PRESETS</span>
+            <h3>Launch Auto-Boost &amp; Battery/Turbo Presets</h3>
+            <p>Automatically runs a one-shot boost right before your game launches, plus 1-tap <code>Battery</code> / <code>Turbo</code> presets and 45m stackable rewarded ad trials.</p>
           </article>
-          <article class="panel-card deck-card">
-            <span class="mono-tag">v1.2.2 PRO · PRIVATE DNS ADBLOCK</span>
-            <h3>System-Wide Adblock &amp; Custom DNS</h3>
-            <p>New <strong>Adblock</strong> sub-tab under System with AdGuard DNS, Cloudflare <code>1.1.1.1</code>, Google DNS, and custom hostname support.</p>
-          </article>
-          <article class="panel-card deck-card">
-            <span class="mono-tag">v1.2.0 / v1.2.1 · CORE &amp; SAFETY</span>
-            <h3>Free Safe Buttons + 65 OEM Debloat Presets</h3>
-            <p>Restore All, Restore Anything, and Reset Everything stay 100% free—with 65 safe OEM presets, cold-start Shizuku protection, and reliable offline Ad/Updater handling.</p>
+          <article class="card highlight-card">
+            <span class="mono-label">TELEMETRY &amp; UI · SHARP NAVY</span>
+            <h3>Battery &amp; System Flags Cards</h3>
+            <p>Live voltage (<code>V</code>), current (<code>mA</code>), and kernel throttle flag detection inside the revamped Deep Navy sharp <code>0dp</code> interface.</p>
           </article>
         </div>
-        <script>
-          (function () {
-            var deck = document.querySelector('[data-card-deck]');
-            if (!deck) return;
-            var cards = deck.querySelectorAll('.deck-card');
-            var counter = deck.querySelector('[data-deck-counter]');
-            var i = 0;
-            function show(n) {
-              cards[i].classList.remove('is-active');
-              i = (n + cards.length) % cards.length;
-              cards[i].classList.add('is-active');
-              if (counter) counter.textContent = (i + 1) + ' / ' + cards.length;
-            }
-            deck.querySelector('[data-deck-prev]').addEventListener('click', function () { show(i - 1); });
-            deck.querySelector('[data-deck-next]').addEventListener('click', function () { show(i + 1); });
-          })();
-        </script>
 
-        <div class="res-proof panel-card">
+        <div class="card res-proof">
           <div class="res-proof-head">
-            <span class="mono-tag">VERIFIED ON DEVICE · MLBB AT 70% SCALE</span>
+            <span class="mono-label">VERIFIED ON DEVICE · MLBB AT 70% SCALE</span>
             <h3>Real GPU load drop: 2340×1080 (3MP) → 1638×756 (1MP)</h3>
             <p>Actual gallery info from Mobile Legends after applying 70% Screen Resolution Scale—51% fewer pixels rendered per frame while keeping crisp UI.</p>
           </div>
@@ -276,7 +263,7 @@
               <img src="assets/native.jpg" alt="Mobile Legends native resolution 2340x1080 3MP" loading="lazy" />
             </figure>
             <figure class="res-proof-item">
-              <figcaption class="accent">After 70% Scale · 1638×756 (1MP)</figcaption>
+              <figcaption class="is-accent">After 70% Scale · 1638×756 (1MP)</figcaption>
               <img src="assets/scaled.jpg" alt="Mobile Legends scaled resolution 1638x756 1MP" loading="lazy" />
             </figure>
           </div>
@@ -284,104 +271,86 @@
       </div>
     </section>
 
-    <!-- 02 / Real Player Feedback -->
-    <section id="feedback" class="section">
+    <!-- Features -->
+    <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">02 / PLAYER FEEDBACK</span>
-          <h2>Real feedback from budget Android gamers.</h2>
-          <p>Unedited Messenger feedback from players using DrionTune (names cropped for privacy).</p>
+          <h2>Four focused tools. Zero background battery drain.</h2>
+          <p>DrionTune stays completely off while you play so it never steals CPU or RAM from your game.</p>
         </div>
-        <div class="grid-2x2">
-          <article class="panel-card proof-card">
-            <span class="mono-tag">LOW-END PHONE · SMOOTH GAMEPLAY</span>
-            <div class="proof-shot">
-              <img src="assets/proof-lowend.png" alt="Player Messenger feedback: Smooth gameplay on low-end phone" width="255" height="160" loading="lazy" />
+
+        <div class="feature-stack">
+          <div class="feature-row">
+            <div class="feature-text">
+              <span class="mono-label">FREE · BOOST</span>
+              <h3>Live phone monitor &amp; 1-tap Boost Now.</h3>
+              <p>
+                See real-time RAM, battery temperature, CPU load, ZRAM, and system flags at a glance. Tap <strong>Boost Now</strong>
+                before a match to clear heavy background apps slowing your phone down.
+              </p>
             </div>
-            <p class="proof-quote">“Smooth gameplay on GTA V Mobile, even on my low-end phone.”</p>
-            <p class="proof-meta">Facebook Messenger Tester · Low-End Android</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">APP FREEZER · SAFE RESTORE</span>
-            <div class="proof-shot">
-              <img src="assets/proof-freeze.png" alt="Player Messenger feedback: Legit freeze, easy restore to default" width="258" height="216" loading="lazy" />
+            <div class="feature-visual">
+              <div class="device-frame compact">
+                <img src="assets/dashboard.jpg" alt="DrionTune Boost screen showing live RAM, temp, CPU load, ZRAM gauges, and Boost Now button" loading="lazy" />
+              </div>
             </div>
-            <p class="proof-quote">“The freeze is legit—frozen apps disappear from the home screen and restore right back to default.”</p>
-            <p class="proof-meta">Facebook Messenger Tester · App Freezer</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">PRO · EMULATOR GAMES</span>
-            <div class="proof-shot">
-              <img src="assets/proof-emulator.png" alt="Player feedback: Pro features sped up even emulator games" width="260" height="72" loading="lazy" />
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-text">
+              <span class="mono-label">FREE · GAME LAUNCHER</span>
+              <h3>Pause background apps to 0 RAM &amp; 0 CPU.</h3>
+              <p>
+                Pick your game and select apps like Facebook, Threads, or GCash to freeze while you play. Your accounts
+                stay logged in—tap <strong>Restore</strong> after your match and everything comes right back.
+              </p>
             </div>
-            <p class="proof-quote">“Pero ung pros oo bumilis ket sa emulator games.” <span style="color: var(--dp-color-muted);">(The Pro features really sped it up, even in emulator games.)</span></p>
-            <p class="proof-meta">Facebook Messenger User · Pro Edition</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">HELIO G85 · SMOOTH MLBB</span>
-            <div class="proof-shot">
-              <img src="assets/proof-heliog85.png" alt="Player comment: Legit smooth Mobile Legends even on Helio G85 phone" width="260" height="136" loading="lazy" />
+            <div class="feature-visual">
+              <div class="device-frame compact">
+                <img src="assets/launcher1.jpg" alt="DrionTune Game Launcher with live Display DPI readout and background app freezer" loading="lazy" />
+              </div>
             </div>
-            <p class="proof-quote">“Legit smooth na ML ko kahit naka Helio G85 lang cp ko.” <span style="color: var(--dp-color-muted);">(My Mobile Legends runs legit smooth now even on a Helio G85 phone.)</span></p>
-            <p class="proof-meta">Facebook Comment · Budget MediaTek Device</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">BLOOD STRIKE · STABLE 60 FPS</span>
-            <div class="proof-shot">
-              <img src="assets/proof-bloodstrike.png" alt="Player comment: Stable 60fps in Blood Strike and no more lag" loading="lazy" />
+          </div>
+
+          <div class="feature-row">
+            <div class="feature-text">
+              <span class="mono-label">PRO · DEBLOAT &amp; RESTORE</span>
+              <h3>Remove pre-installed bloatware safely.</h3>
+              <p>
+                Hide unwanted brand and carrier apps that run silently in the background. Everything is reversible with the
+                free <strong>Restore All</strong> button, so you never risk bricking your phone.
+              </p>
             </div>
-            <p class="proof-quote">“Stable 60fps naakin sa Blood Strike at wlang ng lag, maraming salamat.” <span style="color: var(--dp-color-muted);">(Stable 60fps in Blood Strike and no more lag.)</span></p>
-            <p class="proof-meta">Facebook Comment · Rojie C.</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">DIMENSITY 7400 ULTRA · 90 FPS MLBB</span>
-            <div class="proof-shot">
-              <img src="assets/proof-redmi.png" alt="Player Messenger feedback: Stable 90fps in MLBB on Redmi Note 15 Pro 5G" loading="lazy" />
+            <div class="feature-visual">
+              <div class="device-frame compact">
+                <img src="assets/debloat.jpg" alt="DrionTune Android Bloatware Manager with Safe tags and free Restore All button" loading="lazy" />
+              </div>
             </div>
-            <p class="proof-quote">“Nung tinry ko ngayon yung app mo, anlaki ng difference. Wala na yung fps drop, stable 90 sa MLBB.” <span style="color: var(--dp-color-muted);">(Huge difference—FPS drops gone, stable 90fps in MLBB.)</span></p>
-            <p class="proof-meta">Facebook Messenger · Redmi Note 15 Pro 5G</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">CODM · 88–90 FPS</span>
-            <div class="proof-shot">
-              <img src="assets/proof-realme.png" alt="Player Messenger feedback: 88-90fps in CODM on Realme 13 Pro Plus" loading="lazy" />
+          </div>
+
+          <div class="feature-row reverse">
+            <div class="feature-text">
+              <span class="mono-label">PRO · SYSTEM TWEAKS</span>
+              <h3>Deep tweaks for smoother frames &amp; stable ping.</h3>
+              <p>
+                Apply <code>Battery</code> or <code>Turbo</code> presets, turn off laggy window blurs, speed up animations (0.5x),
+                disable Samsung GOS throttling, or configure Private DNS Adblock. Includes a free 1-tap <strong>Reset everything</strong> button.
+              </p>
             </div>
-            <p class="proof-quote">“Nung hindi ko pa na access yung app 65–80 fps lang, nung ginamit ko yung app niyo stable 88–90 fps na.” <span style="color: var(--dp-color-muted);">(Went from 65–80fps to a stable 88–90fps in CODM.)</span></p>
-            <p class="proof-meta">Facebook Messenger · Realme 13 Pro Plus</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">TECNO POVA 5 · HELIO G99</span>
-            <div class="proof-shot">
-              <img src="assets/proof-pova5.png" alt="Player comment: Smooth gameplay on Tecno Pova 5 Helio G99" loading="lazy" />
+            <div class="feature-visual">
+              <div class="device-frame compact">
+                <img src="assets/tweaks.jpg" alt="DrionTune System Tweaks with Reset everything and 0.5x animations" loading="lazy" />
+              </div>
             </div>
-            <p class="proof-quote">“Tecno Pova 5 Helio G99 gamit ko. Gangstar Mirage City lang nilalaro ko goods naman siya.” <span style="color: var(--dp-color-muted);">(Using Tecno Pova 5 Helio G99—runs smooth.)</span></p>
-            <p class="proof-meta">Facebook Comment · Emmanuel U.</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">APP FREEZER · LESS HEAT</span>
-            <div class="proof-shot">
-              <img src="assets/proof-codm-freeze.png" alt="Player Messenger feedback: Smooth CODM and less heat after freezing background apps" loading="lazy" />
-            </div>
-            <p class="proof-quote">“Hirap na hirap ako dati sa CODM nag ffps drop tas bilis uminit ng cp ko… smooth na ng CODM ko kse pinagf-freeze ko yung mga nag rarun na apps.” <span style="color: var(--dp-color-muted);">(Used to get FPS drops and overheating in CODM; now smooth after freezing background apps.)</span></p>
-            <p class="proof-meta">Facebook Messenger · CODM Player</p>
-          </article>
-          <article class="panel-card proof-card">
-            <span class="mono-tag">3GB RAM · LOW-END</span>
-            <div class="proof-shot">
-              <img src="assets/proof-3gbram.png" alt="Player Messenger feedback: 3GB RAM device lag fixed with DrionTune" loading="lazy" />
-            </div>
-            <p class="proof-quote">“Ram ko 3 sobrang laggg nung walang driontune.” <span style="color: var(--dp-color-muted);">(Only 3GB RAM—it was super laggy without DrionTune.)</span></p>
-            <p class="proof-meta">Facebook Messenger · 3GB RAM Device</p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 03 / Why DrionTune (Comparison) -->
-    <section id="comparison" class="section">
+    <!-- Why DrionTune -->
+    <section id="comparison" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">03 / WHY DRIONTUNE</span>
           <h2>Real control, not fake booster animations.</h2>
           <p>Play Store "RAM boosters" only play a rocket animation while apps restart 5 seconds later. DrionTune actually pauses them.</p>
         </div>
@@ -391,174 +360,191 @@
       </div>
     </section>
 
-    <!-- 04 / Features (What It Does) -->
-    <section id="features" class="section">
+    <!-- Player Feedback -->
+    <section id="feedback" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">04 / FEATURES</span>
-          <h2>Four focused tools. Zero background battery drain.</h2>
-          <p>DrionTune stays completely off while you play so it never steals CPU or RAM from your game.</p>
+          <h2>Real feedback from budget Android gamers.</h2>
+          <p>Unedited Messenger and Facebook feedback from players using DrionTune (names cropped for privacy).</p>
         </div>
-
-        <div class="feature-row">
-          <div class="feature-text">
-            <span class="mono-tag">FREE · BOOST</span>
-            <h3>Live phone monitor &amp; 1-tap Boost Now.</h3>
-            <p>
-              See real-time RAM, battery temperature, CPU load, and ZRAM at a glance. Tap <strong>Boost Now</strong>
-              before a match to clear heavy background apps slowing your phone down.
-            </p>
-          </div>
-          <div class="feature-visual">
-            <div class="device-frame compact">
-              <img src="assets/dashboard.jpg" alt="DrionTune Boost screen showing live RAM, temp, CPU load, ZRAM gauges, and Boost Now button" loading="lazy" />
+        <div class="grid-2 reviews-grid" data-reviews-grid>
+          <article class="card proof-card">
+            <span class="mono-label">DIMENSITY 7400 ULTRA · 90 FPS MLBB</span>
+            <div class="proof-shot">
+              <img src="assets/proof-redmi.png" alt="Player Messenger feedback: Stable 90fps in MLBB on Redmi Note 15 Pro 5G" loading="lazy" />
             </div>
-          </div>
+            <p class="proof-quote">“Nung tinry ko ngayon yung app mo, anlaki ng difference. Wala na yung fps drop, stable 90 sa MLBB.” <span class="proof-translation">(Huge difference—FPS drops gone, stable 90fps in MLBB.)</span></p>
+            <p class="proof-meta">Facebook Messenger · Redmi Note 15 Pro 5G</p>
+          </article>
+          <article class="card proof-card">
+            <span class="mono-label">CODM · 88–90 FPS</span>
+            <div class="proof-shot">
+              <img src="assets/proof-realme.png" alt="Player Messenger feedback: 88-90fps in CODM on Realme 13 Pro Plus" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Nung hindi ko pa na access yung app 65–80 fps lang, nung ginamit ko yung app niyo stable 88–90 fps na.” <span class="proof-translation">(Went from 65–80fps to a stable 88–90fps in CODM.)</span></p>
+            <p class="proof-meta">Facebook Messenger · Realme 13 Pro Plus</p>
+          </article>
+          <article class="card proof-card">
+            <span class="mono-label">APP FREEZER · LESS HEAT</span>
+            <div class="proof-shot">
+              <img src="assets/proof-codm-freeze.png" alt="Player Messenger feedback: Smooth CODM and less heat after freezing background apps" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Hirap na hirap ako dati sa CODM nag ffps drop tas bilis uminit ng cp ko… smooth na ng CODM ko kse pinagf-freeze ko yung mga nag rarun na apps.” <span class="proof-translation">(Used to get FPS drops and overheating in CODM; now smooth after freezing background apps.)</span></p>
+            <p class="proof-meta">Facebook Messenger · CODM Player</p>
+          </article>
+          <article class="card proof-card">
+            <span class="mono-label">HELIO G85 · SMOOTH MLBB</span>
+            <div class="proof-shot">
+              <img src="assets/proof-heliog85.png" alt="Player comment: Legit smooth Mobile Legends even on Helio G85 phone" width="260" height="136" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Legit smooth na ML ko kahit naka Helio G85 lang cp ko.” <span class="proof-translation">(My Mobile Legends runs legit smooth now even on a Helio G85 phone.)</span></p>
+            <p class="proof-meta">Facebook Comment · Budget MediaTek Device</p>
+          </article>
+
+          <article class="card proof-card is-extra">
+            <span class="mono-label">BLOOD STRIKE · STABLE 60 FPS</span>
+            <div class="proof-shot">
+              <img src="assets/proof-bloodstrike.png" alt="Player comment: Stable 60fps in Blood Strike and no more lag" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Stable 60fps naakin sa Blood Strike at wlang ng lag, maraming salamat.” <span class="proof-translation">(Stable 60fps in Blood Strike and no more lag.)</span></p>
+            <p class="proof-meta">Facebook Comment · Rojie C.</p>
+          </article>
+          <article class="card proof-card is-extra">
+            <span class="mono-label">APP FREEZER · SAFE RESTORE</span>
+            <div class="proof-shot">
+              <img src="assets/proof-freeze.png" alt="Player Messenger feedback: Legit freeze, easy restore to default" width="258" height="216" loading="lazy" />
+            </div>
+            <p class="proof-quote">“The freeze is legit—frozen apps disappear from the home screen and restore right back to default.”</p>
+            <p class="proof-meta">Facebook Messenger Tester · App Freezer</p>
+          </article>
+          <article class="card proof-card is-extra">
+            <span class="mono-label">LOW-END PHONE · SMOOTH GAMEPLAY</span>
+            <div class="proof-shot">
+              <img src="assets/proof-lowend.png" alt="Player Messenger feedback: Smooth gameplay on low-end phone" width="255" height="160" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Smooth gameplay on GTA V Mobile, even on my low-end phone.”</p>
+            <p class="proof-meta">Facebook Messenger Tester · Low-End Android</p>
+          </article>
+          <article class="card proof-card is-extra">
+            <span class="mono-label">PRO · EMULATOR GAMES</span>
+            <div class="proof-shot">
+              <img src="assets/proof-emulator.png" alt="Player feedback: Pro features sped up even emulator games" width="260" height="72" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Pero ung pros oo bumilis ket sa emulator games.” <span class="proof-translation">(The Pro features really sped it up, even in emulator games.)</span></p>
+            <p class="proof-meta">Facebook Messenger User · Pro Edition</p>
+          </article>
+          <article class="card proof-card is-extra">
+            <span class="mono-label">TECNO POVA 5 · HELIO G99</span>
+            <div class="proof-shot">
+              <img src="assets/proof-pova5.png" alt="Player comment: Smooth gameplay on Tecno Pova 5 Helio G99" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Tecno Pova 5 Helio G99 gamit ko. Gangstar Mirage City lang nilalaro ko goods naman siya.” <span class="proof-translation">(Using Tecno Pova 5 Helio G99—runs smooth.)</span></p>
+            <p class="proof-meta">Facebook Comment · Emmanuel U.</p>
+          </article>
+          <article class="card proof-card is-extra">
+            <span class="mono-label">3GB RAM · LOW-END</span>
+            <div class="proof-shot">
+              <img src="assets/proof-3gbram.png" alt="Player Messenger feedback: 3GB RAM device lag fixed with DrionTune" loading="lazy" />
+            </div>
+            <p class="proof-quote">“Ram ko 3 sobrang laggg nung walang driontune.” <span class="proof-translation">(Only 3GB RAM—it was super laggy without DrionTune.)</span></p>
+            <p class="proof-meta">Facebook Messenger · 3GB RAM Device</p>
+          </article>
         </div>
-
-        <div class="feature-row reverse">
-          <div class="feature-text">
-            <span class="mono-tag">FREE · GAME LAUNCHER</span>
-            <h3>Pause background apps to 0 RAM &amp; 0 CPU.</h3>
-            <p>
-              Pick your game and select apps like Facebook, Threads, or GCash to freeze while you play. Your accounts
-              stay logged in—tap <strong>Restore</strong> after your match and everything comes right back.
-            </p>
-          </div>
-          <div class="feature-visual">
-            <div class="device-frame compact">
-              <img src="assets/launcher1.jpg" alt="DrionTune Game Launcher with live Display DPI readout and background app freezer" loading="lazy" />
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-row">
-          <div class="feature-text">
-            <span class="mono-tag">PRO · DEBLOAT &amp; RESTORE</span>
-            <h3>Remove pre-installed bloatware safely.</h3>
-            <p>
-              Hide unwanted brand and carrier apps that run silently in the background. Everything is reversible with the
-              free <strong>Restore All</strong> button, so you never risk bricking your phone.
-            </p>
-          </div>
-          <div class="feature-visual">
-            <div class="device-frame compact">
-              <img src="assets/debloat.jpg" alt="DrionTune Android Bloatware Manager with Safe tags and free Restore All button" loading="lazy" />
-            </div>
-          </div>
-        </div>
-
-        <div class="feature-row reverse">
-          <div class="feature-text">
-            <span class="mono-tag">PRO · SYSTEM TWEAKS</span>
-            <h3>Deep tweaks for smoother frames &amp; stable ping.</h3>
-            <p>
-              Turn off laggy window blurs, speed up animations (0.5x), hide pop-up notifications, disable Samsung GOS
-              throttling, or bypass thermal drops when using a phone cooler. Includes a free 1-tap
-              <strong>Reset everything</strong> button.
-            </p>
-          </div>
-          <div class="feature-visual">
-            <div class="device-frame compact">
-              <img src="assets/tweaks.jpg" alt="DrionTune System Tweaks with Reset everything and 0.5x animations" loading="lazy" />
-            </div>
-          </div>
+        <div class="reviews-toggle-wrap">
+          <button type="button" class="btn btn-secondary" aria-expanded="false" data-reviews-toggle>Show all 10 player reviews</button>
         </div>
       </div>
     </section>
 
-    <!-- 05 / How It Works (Non-Dev Friendly) -->
-    <section id="how-it-works" class="section">
+    <!-- How It Works -->
+    <section id="how-it-works" class="section section-alt">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">05 / HOW IT WORKS</span>
-          <h2>Ready in 3 simple steps. No PC needed.</h2>
-          <p>DrionTune uses the free Shizuku helper app so it can safely pause heavy apps without rooting your phone.</p>
+          <h2>Ready in 3 simple steps.</h2>
+          <p>Connect with built-in Direct Wireless ADB (v1.3.0), our 1-Click WebUSB Activator, or Shizuku—no root required.</p>
         </div>
-        <div class="steps-3">
-          <article class="panel-card">
-            <span class="mono-tag">STEP 01</span>
-            <h3>Install Shizuku &amp; DrionTune</h3>
-            <p>Install the DrionTune APK from this page, then pick either the <strong>Convenience Mod Shizuku</strong> (lets you turn Developer Options OFF after setup) or the official Google Play Store version.</p>
+        <div class="grid-3">
+          <article class="card">
+            <span class="mono-label">STEP 01</span>
+            <h3>Install DrionTune APK</h3>
+            <p>Download and install DrionTune v1.3.0. Works on Android 11–16 phones without unlocking your bootloader.</p>
           </article>
-          <article class="panel-card">
-            <span class="mono-tag">STEP 02</span>
-            <h3>Pair Once on Wi-Fi</h3>
-            <p>Turn on Wireless Debugging in phone settings, enter the 6-digit code in Shizuku, and tap Start. <strong>Xiaomi / Redmi / POCO:</strong> also enable <strong>USB debugging (Security settings)</strong> in Developer Options.</p>
+          <article class="card">
+            <span class="mono-label">STEP 02</span>
+            <h3>Connect Once</h3>
+            <p>Use built-in <strong>Direct Wireless ADB</strong> inside the app, plug into <a class="inline-link" href="activate.html">1-Click WebUSB Activator</a>, or pair via Shizuku.</p>
           </article>
-          <article class="panel-card">
-            <span class="mono-tag">STEP 03</span>
+          <article class="card">
+            <span class="mono-label">STEP 03</span>
             <h3>Tap Fix Lag &amp; Play</h3>
             <p>Pick your game, freeze noisy background apps, and play smoother. Tap Restore when you finish.</p>
           </article>
         </div>
-        <article class="panel-card" style="margin-top: 20px; border-color: rgba(56, 189, 248, 0.45);">
-          <span class="mono-tag">SHIZUKU CHOICE · DEV OPTIONS OFF</span>
-          <h3>Choose Convenience Mod or Official Play Store Shizuku</h3>
-          <p>Developer Options is still needed for initial pairing, but <strong>Shizuku 13.6.0 (thedjchi mod)</strong> lets you turn Developer Options <strong>OFF</strong> afterward. Prefer stock? Use the official Google Play version.</p>
-          <div class="actions" style="margin-top: 14px;">
-            <a class="btn btn-primary" href="https://github.com/thedjchi/Shizuku/releases" target="_blank" rel="noopener">Download Shizuku Mod (thedjchi GitHub)</a>
-            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api" target="_blank" rel="noopener">Official Shizuku (Play Store)</a>
+
+        <article class="card shizuku-note">
+          <div class="shizuku-note-copy">
+            <span class="mono-label">OPTIONAL SHIZUKU CHOICE</span>
+            <h3>Prefer Shizuku? Use Convenience Mod or Play Store</h3>
+            <p>Shizuku 13.6.0 (thedjchi mod) lets you turn Developer Options OFF after pairing. Or skip Shizuku completely with Direct Wireless ADB in v1.3.0.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="guide.html">Open Setup Guide</a>
+            <a class="btn btn-secondary" href="activate.html">1-Click WebUSB Activator</a>
           </div>
         </article>
-        <div class="actions" style="margin-top: 24px;">
-          <a class="btn btn-secondary" href="guide.html">Open Step-by-Step Guide &amp; Step 3 Fixes</a>
-          <a class="btn btn-secondary" href="#pc">Don't want Shizuku? Use Windows PC Edition</a>
-        </div>
       </div>
     </section>
 
-    <!-- 06 / Pricing & Editions (Android Free, Android Pro, Windows PC) -->
+    <!-- Pricing & Editions -->
     <section id="pricing" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">06 / PRICING &amp; EDITIONS</span>
           <h2>Free to start. One-time upgrades—no subscriptions.</h2>
           <p>Use DrionTune free on your phone, unlock Pro forever for ₱150 / $2.99, or tune from Windows PC without Shizuku.</p>
         </div>
-        <div class="pricing-grid-3">
-          <div class="panel-card pricing-card">
+        <div class="grid-3">
+          <div class="card pricing-card">
             <div class="pricing-top">
-              <span class="mono-tag">ANDROID · FREE</span>
+              <span class="mono-label">ANDROID · FREE</span>
               <div class="price">$0</div>
               <p>Everything you need for daily lag fixes and smoother gaming.</p>
             </div>
             <ul class="check-list">
-              <li>Live CPU, RAM &amp; Battery Temp Monitor</li>
-              <li>1-Click Fix Lag &amp; Background App Freezer</li>
+              <li>Live CPU, RAM, Battery &amp; System Flags monitor</li>
+              <li>1-Click Fix Lag &amp; Selective Background App Freezer</li>
               <li>Screen Resolution Scale &amp; Safe DPI Controls</li>
               <li>Free Restore All &amp; Reset Everything safety buttons</li>
             </ul>
-            <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk">Download Free APK (v1.2.2)</a>
+            <a class="btn btn-secondary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download Free APK (v1.3.0)</a>
           </div>
 
-          <div class="panel-card pricing-card featured">
+          <div class="card pricing-card is-featured">
             <div class="pricing-top">
-              <div class="pro-head">
-                <span class="mono-tag">ANDROID · PRO</span>
-                <span class="live-badge"><span class="live-dot"></span>One-Time</span>
+              <div class="pricing-head-row">
+                <span class="mono-label">ANDROID · PRO</span>
+                <span class="tag tag-new">One-Time</span>
               </div>
-              <div class="price">$2.99</div>
-              <p>Full phone control forever with zero ads.</p>
+              <div class="price">$2.99 <span class="price-sub">/ ₱150 PH</span></div>
+              <p>Up to 2 devices per key. Full phone control forever with zero ads.</p>
             </div>
             <ul class="check-list">
               <li>Everything in Free</li>
               <li>65-App Multi-OEM Safe Debloater + Custom Search</li>
-              <li>0.5x Animations, Hide Pop-Ups, Cached Apps Freezer &amp; Cache Trim</li>
+              <li>Tweak Presets (Battery / Turbo) + Private DNS Adblock</li>
               <li>Prevent 60Hz Drops, Soft Throttle &amp; Per-Game Profiles</li>
-              <li>100% Ad-Free (Gumroad $2.99 or DrionTune Pay ₱150)</li>
+              <li>100% Ad-Free (Gumroad $2.99 or in-app DrionTune Pay ₱150)</li>
             </ul>
             <a class="btn btn-primary full" href="https://gwennydev.gumroad.com/l/driontune-pro" target="_blank" rel="noopener">Get Pro on Gumroad</a>
           </div>
 
-          <div id="pc" class="panel-card pricing-card">
+          <div id="pc" class="card pricing-card">
             <div class="pricing-top">
-              <div class="pro-head">
-                <span class="mono-tag">WINDOWS PC · NO SHIZUKU</span>
-                <span class="live-badge">Portable .ZIP</span>
+              <div class="pricing-head-row">
+                <span class="mono-label">WINDOWS PC · STANDALONE</span>
+                <span class="tag tag-revamped">Portable .ZIP</span>
               </div>
               <div class="price">$2.99</div>
-              <p>Stuck on Shizuku? Tune your phone directly from Windows 10/11.</p>
+              <p>Tune your phone directly from Windows 10/11 via USB or Wi-Fi.</p>
             </div>
             <ul class="check-list">
               <li>No Shizuku, no Python, no manual ADB install</li>
@@ -566,78 +552,85 @@
               <li>All Pro tweaks, debloater &amp; resolution scale</li>
               <li>Extract ZIP &amp; open <code>DrionTune.exe</code></li>
             </ul>
-            <a class="btn btn-primary full" href="https://gwennydev.gumroad.com/l/driontunepc" target="_blank" rel="noopener">Get PC Edition ($2.99)</a>
+            <a class="btn btn-secondary full" href="https://gwennydev.gumroad.com/l/driontunepc" target="_blank" rel="noopener">Get PC Edition ($2.99)</a>
           </div>
         </div>
         <p class="pricing-footnote">
-          No credit card or PayPal? Email <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a> for GCash / Maya payment assistance. Windows SmartScreen note: on first launch of PC Edition, click <strong>More info → Run anyway</strong>.
+          Paying locally via GCash, Maya, or GoTyme? Submit your receipt directly inside the app's Pro tab (₱150) or email <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a>. Windows SmartScreen note: on first launch of PC Edition, click <strong>More info → Run anyway</strong>.
         </p>
       </div>
     </section>
 
-    <!-- 07 / Simple FAQ -->
-    <section id="faq" class="section">
+    <!-- FAQ -->
+    <section id="faq" class="section section-alt">
       <div class="container faq-layout">
-        <div class="faq-intro">
-          <span class="eyebrow">07 / FAQ</span>
+        <div class="section-head">
           <h2>Common questions, plain answers.</h2>
-          <p>Quick answers on safety, Shizuku, and upgrading to Pro.</p>
+          <p>Quick answers on safety, Direct Wireless ADB / Shizuku, and upgrading to Pro.</p>
         </div>
-        <div class="faq-list">
+        <div class="accordion">
           <details open>
-            <summary><span class="faq-num">01</span>Is DrionTune safe for banking apps and my warranty?</summary>
+            <summary><span class="faq-title"><span class="faq-num">01</span>Is DrionTune safe for banking apps and my warranty?</span></summary>
             <p>Yes. DrionTune never roots your phone or unlocks your bootloader. Banking apps, GCash, system updates, and your warranty stay completely safe.</p>
           </details>
           <details>
-            <summary><span class="faq-num">02</span>What is Shizuku and why do I need it?</summary>
-            <p>Android blocks normal apps from pausing other apps or changing performance settings. Shizuku is a free helper app that gives DrionTune safe permission without root. <a class="inline-link" href="guide.html">Read the 2-minute Setup Guide &amp; Step 3 fixes</a>, or use <a class="inline-link" href="#pc">DrionTune PC Edition</a> without Shizuku.</p>
+            <summary><span class="faq-title"><span class="faq-num">02</span>Do I still need Shizuku in v1.3.0?</span></summary>
+            <p>Not necessarily. v1.3.0 adds built-in Direct Wireless ADB and a <a class="inline-link" href="activate.html">1-Click WebUSB Activator</a>. Shizuku remains fully supported as an option—<a class="inline-link" href="guide.html">read the Setup Guide</a> or use <a class="inline-link" href="#pc">DrionTune PC Edition</a>.</p>
           </details>
           <details>
-            <summary><span class="faq-num">03</span>Will freezing apps delete my data or log me out?</summary>
+            <summary><span class="faq-title"><span class="faq-num">03</span>Will freezing apps delete my data or log me out?</span></summary>
             <p>No. Freezing only pauses apps while you game so they stop using RAM and CPU. Tap <strong>Restore All Apps</strong> afterward and your apps, logins, and notifications come right back.</p>
           </details>
           <details>
-            <summary><span class="faq-num">04</span>Can the Bloatware Remover brick my phone?</summary>
+            <summary><span class="faq-title"><span class="faq-num">04</span>Can the Bloatware Remover brick my phone?</span></summary>
             <p>No. Core Android system apps are protected, and bloatware is only hidden for your user profile—you can restore any app in one tap.</p>
           </details>
           <details>
-            <summary><span class="faq-num">05</span>How does the $2.99 / ₱150 Pro license work?</summary>
-            <p>Pay once on Gumroad ($2.99) or via DrionTune Pay in-app (₱150 GCash, Maya, or GoTyme) to receive a license key. Paste it inside DrionTune's Pro dialog to permanently unlock Bloatware Remover, Tweaks, and ad-free mode—no monthly fee.</p>
+            <summary><span class="faq-title"><span class="faq-num">05</span>How does the $2.99 / ₱150 Pro license work?</span></summary>
+            <p>Pay once on Gumroad ($2.99) or via DrionTune Pay in-app (₱150 GCash, Maya, or GoTyme) to receive a license key valid on up to 2 devices. Paste it inside DrionTune's Pro tab to unlock Bloatware Remover, Tweaks, Private DNS Adblock, and ad-free mode—no monthly fee.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- Closing CTA -->
-    <section class="closing">
-      <div class="container closing-box">
-        <h2>Ready for smoother frames?</h2>
-        <p>Download DrionTune v1.2.2 free—zero background drain, safe restore buttons, and no root required.</p>
-        <div class="actions center">
-          <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk">Download APK (v1.2.2)</a>
-          <a class="btn btn-secondary" href="guide.html">2-Minute Setup Guide</a>
+    <section class="section cta-band-section">
+      <div class="container">
+        <div class="cta-band">
+          <div class="cta-band-copy">
+            <h2>Ready for smoother frames?</h2>
+            <p>Download DrionTune v1.3.0 free—zero background drain, safe restore buttons, and no root required.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download APK (v1.3.0)</a>
+            <a class="btn btn-secondary" href="guide.html">Setup Guide</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="brand">
-        <img src="assets/icon.png" alt="DrionTune icon" width="22" height="22" />
-        <span>DrionTune</span>
+      <div class="footer-meta">
+        <a href="index.html" class="brand">
+          <img src="assets/icon.png" alt="DrionTune icon" width="24" height="24" />
+          <span>DrionTune</span>
+        </a>
+        <p class="footer-copy">© 2026 DrionTune · <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a></p>
       </div>
-      <div class="footer-links">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
         <a href="guide.html">Setup Guide</a>
-        <a href="#pc">PC Edition</a>
+        <a href="activate.html">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pc">PC Edition</a>
         <a href="https://github.com/gwenz2/DrionTune" target="_blank" rel="noopener">GitHub</a>
         <a href="https://github.com/gwenz2/DrionTune/releases" target="_blank" rel="noopener">Releases</a>
-        <a href="https://gwennydev.gumroad.com/l/driontune-pro" target="_blank" rel="noopener">Gumroad Pro</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
-        <a href="mailto:official@driontune.com">Support</a>
-      </div>
+      </nav>
     </div>
   </footer>
+
+
 </body>
 </html>

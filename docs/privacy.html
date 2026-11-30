@@ -3,52 +3,120 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>DrionTune · Privacy Policy</title>
-  <style>
-    :root { --bg:#0b0e14; --card:#141a26; --border:#252e42; --text:#eef2ff; --sub:#a8b3cf; --sky:#38bdf8; }
-    * { box-sizing: border-box; }
-    body { margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
-    main { max-width:760px; margin:0 auto; padding:36px 20px 64px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px; }
-    h1 { margin:0 0 6px; font-size:24px; }
-    .meta { color:var(--sub); font-size:13px; margin-bottom:22px; }
-    h2 { font-size:16px; margin:22px 0 8px; color:var(--sky); }
-    p, li { color:var(--sub); font-size:14px; }
-    ul { padding-left:20px; }
-    a { color:var(--sky); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-  </style>
+  <title>Privacy Policy — DrionTune</title>
+  <meta name="description" content="DrionTune Privacy Policy covering local Shizuku telemetry, Unity Ads, Gumroad Pro license verification, and DrionTune Pay." />
+  <link rel="canonical" href="https://driontune.com/privacy.html" />
+  <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script src="assets/site.js" defer></script>
+
 </head>
 <body>
-  <main>
-    <div class="card">
-      <h1>DrionTune Privacy Policy</h1>
-      <div class="meta">Last updated: November 25, 2026 · Developer: Gwen Balajediong</div>
-
-      <p>DrionTune is a utility application developed by Gwen Balajediong. We respect your privacy and collect as little data as possible.</p>
-
-      <h2>1. Data We Do Not Collect</h2>
-      <p>DrionTune does not require an account and does not operate a personal analytics or telemetry server. System telemetry (CPU, RAM, installed app list) is read locally on your device via Shizuku and never uploaded to us.</p>
-
-      <h2>2. Third-Party Services</h2>
-      <ul>
-        <li><strong>Unity Ads SDK (Free version):</strong> Used to display ads and rewarded trials. Unity Ads may collect device identifiers (such as Android Advertising ID), IP address, and ad interaction data according to <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</li>
-        <li><strong>Gumroad API (Pro license verification):</strong> When you activate a Pro license key, the key is sent to Gumroad to verify validity. See <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>.</li>
-        <li><strong>GitHub Pages:</strong> Used to check for app updates (<code>version.json</code>) and load developer announcements (<code>announcements.json</code>). Standard GitHub server logs apply.</li>
-        <li><strong>Google Forms (Optional Support / Feedback):</strong> If you submit a bug report or feedback via our Google Form, your submission is processed by Google according to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-      </ul>
-
-      <h2>3. DrionTune Pay (Local GCash / Maya / GoTyme Verification)</h2>
-      <p>If you choose to purchase a Pro license via local PH transfer, your payment ticket is processed by <code>pay.driontune.com</code> (Cloudflare Workers + D1). We store only the name/handle you enter, optional email, payment reference/message, and any uploaded receipt screenshot. Uploaded receipt screenshots are <strong>automatically deleted</strong> from the database once your payment is approved. We also store an anonymous device <code>installId</code> solely to verify and enforce Pro license activations.</p>
-
-      <h2>4. Local Storage</h2>
-      <p>DrionTune stores your app preferences, backup snapshots of modified system settings, cached announcements, active payment ticket token (<code>pay_thread_token</code>), and Pro activation status locally on your device using Android SharedPreferences.</p>
-
-      <h2>5. Contact &amp; Data Requests</h2>
-      <p>For privacy questions or to request deletion of support messages/submissions, contact: <a href="mailto:official@driontune.com">official@driontune.com</a>.</p>
-
-      <p style="margin-top:24px;"><a href="./terms.html">Terms of Use</a> · <a href="./">Back to DrionTune</a></p>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="assets/icon.png" alt="DrionTune icon" width="28" height="28" />
+        <span>DrionTune</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#features">Features</a>
+        <a href="guide.html">Setup Guide</a>
+        <a href="activate.html">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
     </div>
+    <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile Primary">
+          <a href="index.html#features">Features</a>
+          <a href="guide.html">Setup Guide</a>
+          <a href="activate.html">Activator</a>
+          <a href="patch-notes.html">Patch Notes</a>
+          <a href="index.html#pricing">Pricing</a>
+        </nav>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0 APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-copy">
+          <div class="meta-line">Last updated: November 25, 2026 · Developer: Gwen Balajediong</div>
+          <h1>DrionTune Privacy Policy</h1>
+          <p class="lead">DrionTune is a utility application developed by Gwen Balajediong. We respect your privacy and collect as little data as possible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <article class="card prose">
+          <h2>1. Data We Do Not Collect</h2>
+          <p>DrionTune does not require an account and does not operate a personal analytics or telemetry server. System telemetry (CPU, RAM, installed app list) is read locally on your device via Shizuku and never uploaded to us.</p>
+
+          <h2>2. Third-Party Services</h2>
+          <ul>
+            <li><strong>Unity Ads SDK (Free version):</strong> Used to display ads and rewarded trials. Unity Ads may collect device identifiers (such as Android Advertising ID), IP address, and ad interaction data according to <a class="inline-link" href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's Privacy Policy</a>.</li>
+            <li><strong>Gumroad API (Pro license verification):</strong> When you activate a Pro license key, the key is sent to Gumroad to verify validity. See <a class="inline-link" href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad's Privacy Policy</a>.</li>
+            <li><strong>GitHub Pages:</strong> Used to check for app updates (<code>version.json</code>) and load developer announcements (<code>announcements.json</code>). Standard GitHub server logs apply.</li>
+            <li><strong>Google Forms (Optional Support / Feedback):</strong> If you submit a bug report or feedback via our Google Form, your submission is processed by Google according to <a class="inline-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
+          </ul>
+
+          <h2>3. DrionTune Pay (Local GCash / Maya / GoTyme Verification)</h2>
+          <p>If you choose to purchase a Pro license via local PH transfer, your payment ticket is processed by <code>pay.driontune.com</code> (Cloudflare Workers + D1). We store only the name/handle you enter, optional email, payment reference/message, and any uploaded receipt screenshot. Uploaded receipt screenshots are <strong>automatically deleted</strong> from the database once your payment is approved. We also store an anonymous device <code>installId</code> solely to verify and enforce Pro license activations.</p>
+
+          <h2>4. Local Storage</h2>
+          <p>DrionTune stores your app preferences, backup snapshots of modified system settings, cached announcements, active payment ticket token (<code>pay_thread_token</code>), and Pro activation status locally on your device using Android SharedPreferences.</p>
+
+          <h2>5. Contact &amp; Data Requests</h2>
+          <p>For privacy questions or to request deletion of support messages/submissions, contact: <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a>.</p>
+
+          <div class="prose-links">
+            <a class="inline-link" href="terms.html">Terms of Use</a>
+            <a class="inline-link" href="index.html">Back to DrionTune</a>
+          </div>
+        </article>
+      </div>
+    </section>
   </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <a href="index.html" class="brand">
+          <img src="assets/icon.png" alt="DrionTune icon" width="24" height="24" />
+          <span>DrionTune</span>
+        </a>
+        <p class="footer-copy">© 2026 DrionTune · <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="guide.html">Setup Guide</a>
+        <a href="activate.html">Activator</a>
+        <a href="patch-notes.html">Patch Notes</a>
+        <a href="index.html#pc">PC Edition</a>
+        <a href="https://github.com/gwenz2/DrionTune" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/gwenz2/DrionTune/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+
 </body>
 </html>
