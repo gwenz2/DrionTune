@@ -2,6 +2,18 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261130-driontune-v1-3-0-is-live-37ym",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 1, 2026",
+      "tag": "Update",
+      "title": "DrionTune v1.3.0 Is Live",
+      "body": "DrionTune v1.3.0 is out now!\n\n• Built-in Direct Wireless ADB (Android 11–16) — run DrionTune without Shizuku.\n• Hide Developer Options (No Reboot) — use GCash, banking apps, and strict games without restarting.\n• 1-Click USB / PC & OTG Activator (Android 8–10+) with a new in-app Beginner Setup Guide.\n• Revamped Deep Navy UI, Launch Auto-Boost, Tweak Presets, and 45-minute Ad Trials.\n\nPro users: install v1.3.0 directly over your current app (don't uninstall) so your Pro stays active automatically. If you uninstalled or lost your key, each key can be used on up to 2 devices—or submit a support ticket with your old receipt to recover it.",
+      "linkLabel": "Download Here!",
+      "linkUrl": "https://driontune.com/",
+      "force": true
+    },
+    {
       "id": "20261130-finishing-the-v1-3-0-h1fi",
       "author": "Gwen Balajediong",
       "role": "DEV",
