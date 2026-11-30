@@ -2,6 +2,17 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261130-finishing-the-v1-3-0-h1fi",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Nov 30, 2026",
+      "tag": "Notice",
+      "title": "Finishing the v1.3.0",
+      "body": "It will go live in 20mins.",
+      "linkLabel": "v1.3.0 Patch Notes",
+      "linkUrl": "https://driontune.com/patch-notes.html"
+    },
+    {
       "id": "20261129-quick-tip-for-competitive-ga-ig6c",
       "author": "Sheild",
       "role": "DEV",
