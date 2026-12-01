@@ -1,6 +1,6 @@
 ﻿{
-  "version": "1.3.0",
-  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk",
-  "sha256": "d378f68d24bf2ab3b22e5fd4cc5130a1ffdab9ba7c5a527af159803cd7b02b74",
-  "notes": "v1.3.0: Built-in Direct Wireless ADB & 1-Click USB/PC Activator, in-app Beginner Setup Guide, Developer Options Hide (No Reboot), first-Start auto-retry, Bell force-popup fix, and updated About/Support email."
+  "version": "1.3.1",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk",
+  "sha256": "dc3f85e0327aa61b7211c692fdaed9743d274dbe09f19863e6428cc27035b35f",
+  "notes": "v1.3.1: Optional Anti-Cheat Safe Mode (FREE for all users), skippable Ad Blocker reminder, OEM Display/DPI reset fix, Games tab single auto-scan, and 16 KB page-size support for Android 15/16."
 }

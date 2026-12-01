@@ -26,6 +26,21 @@
     <section class="section">
       <div class="container patch-stack">
 
+        <article id="v131" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.1 Highlights</h2>
+            <span class="patch-num">Anti-Cheat &amp; Stability</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Anti-Cheat Safe Mode (Optional, FREE for all users):</strong> Toggle in the Games tab to skip TCP <code>5555</code>, close Wireless &amp; USB Debugging + background shell before launching games (keeping Developer Options on), and lock Resolution/DPI, FPS Cap, and Pre-Compile.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Silent Wi-Fi Reconnect:</strong> When Safe Mode is ON, DrionTune reconnects automatically in ~2–3 seconds on Wi-Fi next time you open it.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Skippable Ad Blocker Reminder:</strong> Replaced the hard-blocking Ad Blocker popup with a dismissible once-per-session support reminder so flaky mobile data/DNS never locks users out.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Display/DPI Preservation:</strong> Using FPS Target or Restore no longer wipes custom OEM screen sizes when DrionTune didn't modify display settings.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Games Tab Auto-Scan:</strong> Stops rescanning repeatedly when switching tabs (manual Rescan still works).</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>16 KB Page-Size Support:</strong> Aligned <code>libdriontune_guard.so</code> for Android 15/16 devices.</span></li>
+          </ul>
+        </article>
+
         <!-- I. Setup -->
         <article id="setup" class="card">
           <div class="patch-card-head">

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Patch Notes v1.3.0 (v1.2.2 → v1.3.0) — DrionTune</title>
-  <meta name="description" content="Full DrionTune v1.3.0 release patch notes from v1.2.2: Direct Wireless ADB, 1-Click Activator, Deep Navy sharp UI revamp, Battery & System Flags telemetry, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Guard." />
+  <title>Patch Notes v1.3.1 (v1.2.2 → v1.3.1) — DrionTune</title>
+  <meta name="description" content="Full DrionTune v1.3.1 release patch notes from v1.2.2: Direct Wireless ADB, 1-Click Activator, Deep Navy sharp UI revamp, Battery & System Flags telemetry, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Guard." />
   <link rel="canonical" href="https://driontune.com/patch-notes.html" />
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
@@ -29,7 +29,7 @@
         <a href="patch-notes.html" aria-current="page">Patch Notes</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0</a>
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1</a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -45,7 +45,7 @@
           <a href="activate.html">Activator</a>
           <a href="patch-notes.html" aria-current="page">Patch Notes</a>
         </nav>
-        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0 APK</a>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1 APK</a>
       </div>
     </div>
   </header>
@@ -54,13 +54,13 @@
     <section class="page-hero">
       <div class="container">
         <div class="page-hero-copy">
-      
-          <h1>DrionTune v1.3.0 Patch Notes</h1>
+          <div class="meta-line">Patch v1.3.1 · From v1.2.2 → v1.3.1 · Build 13</div>
+          <h1>DrionTune v1.3.1 Patch Notes</h1>
           <p class="lead">
-            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.0</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
+            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.1</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download v1.3.0 APK</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1 APK</a>
             <a class="btn btn-secondary" href="guide.html">Open Setup Guide</a>
           </div>
           <nav class="patch-jump" aria-label="Patch sections">
@@ -70,7 +70,7 @@
             <a href="#tweaks">IV. Tweaks Tab</a>
             <a href="#debloater">V. Debloater</a>
             <a href="#pro-ads">VI. Pro, Ads &amp; Support</a>
-
+            <a href="#security">VII. Security &amp; Engine</a>
           </nav>
         </div>
       </div>
@@ -78,6 +78,21 @@
 
     <section class="section">
       <div class="container patch-stack">
+
+        <article id="v131" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.1 Highlights</h2>
+            <span class="patch-num">Anti-Cheat &amp; Stability</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Anti-Cheat Safe Mode (Optional, FREE for all users):</strong> Toggle in the Games tab to skip TCP <code>5555</code>, close Wireless &amp; USB Debugging + background shell before launching games (keeping Developer Options on), and lock Resolution/DPI, FPS Cap, and Pre-Compile.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Silent Wi-Fi Reconnect:</strong> When Safe Mode is ON, DrionTune reconnects automatically in ~2–3 seconds on Wi-Fi next time you open it.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Skippable Ad Blocker Reminder:</strong> Replaced the hard-blocking Ad Blocker popup with a dismissible once-per-session support reminder so flaky mobile data/DNS never locks users out.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Display/DPI Preservation:</strong> Using FPS Target or Restore no longer wipes custom OEM screen sizes when DrionTune didn't modify display settings.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Games Tab Auto-Scan:</strong> Stops rescanning repeatedly when switching tabs (manual Rescan still works).</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>16 KB Page-Size Support:</strong> Aligned <code>libdriontune_guard.so</code> for Android 15/16 devices.</span></li>
+          </ul>
+        </article>
 
         <!-- I. Setup -->
         <article id="setup" class="card">
@@ -160,7 +175,7 @@
             <span class="patch-num">Fixes &amp; Updates</span>
           </div>
           <ul class="patch-list">
-            <li><span class="tag tag-changed">Changed</span><span><strong>Domain &amp; Payment Links:</strong> Updated privacy/disclaimer copy and links to <code>driontune.com</code>.</span></li>
+            <li><span class="tag tag-changed">Changed</span><span><strong>Domain &amp; Payment Links:</strong> Updated privacy/disclaimer copy and links to <code>driontune.com</code> and <code>pay.driontune.com</code>.</span></li>
             <li><span class="tag tag-new">New</span><span><strong>Pro Tagline:</strong> Clarified <code>"One-time lifetime purchase · No monthly subscription · Up to 2 devices per key"</code>.</span></li>
             <li><span class="tag tag-fixed">Fixed</span><span><strong>Interstitial Ad Cooldown:</strong> Cooldown now starts when an ad closes (<code>onUnityAdsShowComplete</code>) and is shared globally across tabs to prevent back-to-back interstitials.</span></li>
             <li><span class="tag tag-fixed">Fixed</span><span><strong>Announcements Force-Popup:</strong> Added <code>?t=</code> cache-buster to <code>announcements.json</code>, accepted both <code>force</code> and <code>forcePopup</code> keys, and fixed unread force-popup triggering.</span></li>
@@ -175,10 +190,10 @@
         <div class="cta-band">
           <div class="cta-band-copy">
             <h2>Ready for smoother frames?</h2>
-            <p>Download DrionTune v1.3.0 free—zero background drain, safe restore buttons, and no root required.</p>
+            <p>Download DrionTune v1.3.1 free—zero background drain, safe restore buttons, and no root required.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.0.apk">Download APK (v1.3.0)</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download APK (v1.3.1)</a>
             <a class="btn btn-secondary" href="guide.html">Setup Guide</a>
           </div>
         </div>
