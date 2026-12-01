@@ -8,7 +8,7 @@
       "timestamp": "Dec 1, 2026",
       "tag": "Notice",
       "title": "DrionTune v1.3.1 is coming soon.",
-      "body": "This update adds an optional Anti-Cheat Safe Mode toggle. If you play MLBB, PUBG, CODM, Free Fire, or other online games and want extra protection against false-flag bans, you can turn it on in the Games tab. It closes ADB and Developer Options before you play and locks risky display/compile tweaks. If you prefer the normal setup, leave it off.\n\nv1.3.1 also stops the Games tab from rescanning over and over.",
+      "body": "This update adds an optional Anti-Cheat Safe Mode toggle. If you play MLBB, PUBG, CODM, Free Fire, or other online games and want extra protection against false-flag bans, you can turn it on in the Games tab. It closes ADB before you play and locks risky display/compile tweaks. If you prefer the normal setup, leave it off.\n\nv1.3.1 also stops the Games tab from rescanning over and over.",
       "force": true
     },
     {
