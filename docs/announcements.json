@@ -2,6 +2,16 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261201-ff-p6k5",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 1, 2026",
+      "tag": "Notice",
+      "title": "DrionTune v1.3.1 is coming soon.",
+      "body": "This update adds an optional Anti-Cheat Safe Mode toggle. If you play MLBB, PUBG, CODM, Free Fire, or other online games and want extra protection against false-flag bans, you can turn it on in the Games tab. It closes ADB and Developer Options before you play and locks risky display/compile tweaks. If you prefer the normal setup, leave it off.\n\nv1.3.1 also stops the Games tab from rescanning over and over.",
+      "force": true
+    },
+    {
       "id": "20261130-driontune-v1-3-0-is-live-37ym",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +20,7 @@
       "title": "DrionTune v1.3.0 Is Live",
       "body": "DrionTune v1.3.0 is out now!\n\n• Built-in Direct Wireless ADB (Android 11–16) — run DrionTune without Shizuku.\n• Hide Developer Options (No Reboot) — use GCash, banking apps, and strict games without restarting.\n• 1-Click USB / PC & OTG Activator (Android 8–10+) with a new in-app Beginner Setup Guide.\n• Revamped Deep Navy UI, Launch Auto-Boost, Tweak Presets, and 45-minute Ad Trials.\n\nPro users: install v1.3.0 directly over your current app (don't uninstall) so your Pro stays active automatically. If you uninstalled or lost your key, each key can be used on up to 2 devices—or submit a support ticket with your old receipt to recover it.",
       "linkLabel": "Download Here!",
-      "linkUrl": "https://driontune.com/",
-      "force": true
+      "linkUrl": "https://driontune.com/"
     },
     {
       "id": "20261130-finishing-the-v1-3-0-h1fi",
@@ -25,18 +34,6 @@
       "linkUrl": "https://driontune.com/patch-notes.html"
     },
     {
-      "id": "20261129-quick-tip-for-competitive-ga-ig6c",
-      "author": "Sheild",
-      "role": "DEV",
-      "timestamp": "Nov 29, 2026",
-      "tag": "Notice",
-      "title": "Quick Tip for Competitive Games",
-      "body": "Playing strict online games like MLBB, CODM, or PUBG? For the safest experience, turn off Developer Options and Wireless Debugging after applying your tweaks, and avoid global Resolution/DPI changes in-match.\n\nRan into a bug, scaling glitch, or anti-cheat warning? Report it using the form below so I can fix it fast.",
-      "linkLabel": "Report an Issue",
-      "linkUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeQnsuAliWITUM72zvnC4cmkypQjkCgy9DcoabhxAV_QyL6hg/viewform?usp=publish-editor",
-      "avatar": "shield"
-    },
-    {
       "id": "20261128-thank-you-pro-users-official-06ds",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -46,44 +43,6 @@
       "body": "Huge thank you to everyone who upgraded to DrionTune Pro! Because of your support, I was finally able to secure our official domain: driontune.com.\n\nSpecial thanks to those who chose DrionTune Pay directly instead of Gumroad—since Gumroad requires a $100 minimum balance before I can cash out, paying directly helps fund updates and server costs right away.\n\nQuick heads-up: License keys from DrionTune Pay may occasionally take a little extra time to arrive since I manually verify every payment first. Thank you so much for trusting me with your ₱150 and supporting DrionTune!",
       "linkLabel": "Visit driontune.com",
       "linkUrl": "https://driontune.com"
-    },
-    {
-      "id": "20261127-driontune-without-shizuku-an-te49",
-      "author": "Gwen Balajediong",
-      "role": "DEV",
-      "timestamp": "Nov 27, 2026",
-      "tag": "Notice",
-      "title": "DrionTune without Shizuku and Developer Options?",
-      "body": "Quick update on what I'm testing right now. DrionTune now runs without the Shizuku app and with Developer Options turned off (after initial setup).\n\nThat means you can use GCash and other banking apps while DrionTune is running, and Freeze & Restore are working. Still in testing and not releasing anytime soon, just wanted to share the progress.\n\nHuge credit to Romil Grande for pointing out that working without Developer Options is possible."
-    },
-    {
-      "id": "20261126-v1-2-2-is-live-rqur",
-      "author": "Gwen Balajediong",
-      "role": "DEV",
-      "timestamp": "Nov 26, 2026",
-      "tag": "Update",
-      "title": "v1.2.2 is Live",
-      "body": "DrionTune v1.2.2 is out now. It fixes DPI and screen size restore on affected phones, adds in-app DrionTune Pay (GCash, Maya, and GoTyme ₱150) receipt verification, polishes DNS/Adblock and Freeze/Restore dialogs, and verifies APK update downloads with SHA-256.\n\nOnce v1.2.2 settles, I plan to build Shizuku directly into the app so you can run it with Developer Options turned off.",
-      "linkLabel": "Download page",
-      "linkUrl": "https://driontune.com/"
-    },
-    {
-      "id": "20261126-freeze-method-reverted-for-u-rwrg",
-      "author": "Gwen Balajediong",
-      "role": "DEV",
-      "timestamp": "Nov 26, 2026",
-      "tag": "Notice",
-      "title": "Freeze Method Reverted for Upcoming 1.2.2 Later",
-      "body": "I tried a new freeze method to keep your home screen icons in place after unfreezing. In testing, frozen apps kept restarting in the background, which defeats the point of freezing.\n\nSo I reverted to the old method. Apps stay fully off while frozen, but their icons disappear and may move around when restored. I'd rather have frozen apps actually stay frozen."
-    },
-    {
-      "id": "v1.2.1-live",
-      "author": "Gwen Balajediong",
-      "role": "DEV",
-      "timestamp": "Nov 24, 2026",
-      "tag": "Update",
-      "title": "DrionTune v1.2.1 Is Live!",
-      "body": "v1.2.1 hotfix is out:\n• Defers cold-start trial reset & \"Restore Now\" notification taps until Shizuku connects (protects stock snapshots)\n• Fixes \"Watch Ad\" button hanging if ad init fails\n• Moves QR save to background thread, disables update cache, & adds unknown-apps install prompt\n• Live 30s trial countdown + safer external link handling"
     }
   ]
 }
