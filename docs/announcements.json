@@ -2,14 +2,25 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261204-quick-15-second-check-in-how-5xdv",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 4, 2026",
+      "tag": "Notice",
+      "title": "How's DrionTune 1.3.1?",
+      "body": "Got 15 seconds? I'd love to know if DrionTune is already running great on your phone or if there's a bug or tweak you want in the next update.\n\nAnonymous, no login needed - just 1 tap and you're done. Your feedback directly decides what I build next.",
+      "linkLabel": "Give Quick Feedback",
+      "linkUrl": "https://driontune.com/feedback",
+      "force": true
+    },
+    {
       "id": "20261201-ff-p6k5",
       "author": "Gwen Balajediong",
       "role": "DEV",
       "timestamp": "Dec 1, 2026",
       "tag": "Notice",
       "title": "DrionTune v1.3.1 is coming soon.",
-      "body": "This update adds an optional Anti-Cheat Safe Mode toggle. If you play MLBB, PUBG, CODM, Free Fire, or other online games and want extra protection against false-flag bans, you can turn it on in the Games tab. It closes ADB before you play and locks risky display/compile tweaks. If you prefer the normal setup, leave it off.\n\nv1.3.1 also stops the Games tab from rescanning over and over.",
-      "force": true
+      "body": "This update adds an optional Anti-Cheat Safe Mode toggle. If you play MLBB, PUBG, CODM, Free Fire, or other online games and want extra protection against false-flag bans, you can turn it on in the Games tab. It closes ADB before you play and locks risky display/compile tweaks. If you prefer the normal setup, leave it off.\n\nv1.3.1 also stops the Games tab from rescanning over and over."
     },
     {
       "id": "20261130-driontune-v1-3-0-is-live-37ym",
