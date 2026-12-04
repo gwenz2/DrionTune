@@ -120,6 +120,25 @@ const routes = [
     canonical: `${siteData.siteUrl}/terms.html`,
     sitemap: { loc: `${siteData.siteUrl}/terms.html`, priority: '0.3', changefreq: 'yearly' },
   },
+  {
+    src: 'feedback.html',
+    out: 'feedback.html',
+    assetPrefix: '',
+    activeNav: '',
+    title: 'Quick Feedback — DrionTune',
+    description: 'Tell us if DrionTune is already good or needs another update. Takes 15 seconds—no login required.',
+    canonical: `${siteData.siteUrl}/feedback`,
+    sitemap: { loc: `${siteData.siteUrl}/feedback`, priority: '0.5', changefreq: 'monthly' },
+  },
+  {
+    src: 'feedback.html',
+    out: 'feedback/index.html',
+    assetPrefix: '../',
+    activeNav: '',
+    title: 'Quick Feedback — DrionTune',
+    description: 'Tell us if DrionTune is already good or needs another update. Takes 15 seconds—no login required.',
+    canonical: `${siteData.siteUrl}/feedback`,
+  },
 ];
 
 // 4. Render all routes

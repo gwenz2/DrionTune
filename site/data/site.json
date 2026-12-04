@@ -11,5 +11,6 @@
   "gumroadPcUrl": "https://gwennydev.gumroad.com/l/driontunepc",
   "shizukuModUrl": "https://github.com/thedjchi/Shizuku/releases",
   "shizukuPlayUrl": "https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api",
-  "supportEmail": "official@driontune.com"
+  "supportEmail": "official@driontune.com",
+  "feedbackEndpoint": "https://script.google.com/macros/s/AKfycbx1VerxUCntCf_2cERCxTDYkJC_AQXlQqecayH19KgUyFZ-KAuJ3tSFyXd_EHuPcnRODg/exec"
 }

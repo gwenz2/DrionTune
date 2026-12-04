@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quick Feedback — DrionTune</title>
+  <meta name="description" content="Tell us if DrionTune is already good or needs another update. Takes 15 seconds—no login required." />
+  <link rel="canonical" href="https://driontune.com/feedback" />
+  <link rel="icon" href="../assets/icon.png" type="image/png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="../assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/site.css" />
+  <script src="../assets/site.js" defer></script>
+  <meta name="robots" content="noindex, follow" />
+  <style>
+    .feedback-wrap {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .feedback-head {
+      margin-bottom: var(--s-6);
+    }
+    .feedback-head h1 {
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      line-height: 1.15;
+      margin: var(--s-2) 0 var(--s-3);
+    }
+    .feedback-head p {
+      color: var(--text-read);
+      margin: 0;
+    }
+    .feedback-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: var(--s-6);
+    }
+    .fb-field {
+      margin-bottom: var(--s-5);
+    }
+    .fb-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--text);
+      margin-bottom: var(--s-2);
+    }
+    .fb-opt {
+      font-weight: 400;
+      color: var(--text-meta);
+      font-size: 0.85rem;
+      margin-left: 6px;
+    }
+    .fb-choices {
+      display: grid;
+      gap: var(--s-2);
+    }
+    .fb-choice {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: var(--s-3);
+      padding: 13px 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: border-color var(--motion), background var(--motion);
+      user-select: none;
+    }
+    .fb-choice:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-2);
+    }
+    .fb-choice input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .fb-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 2px solid var(--border-strong);
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      transition: border-color var(--motion);
+    }
+    .fb-dot::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-sky);
+      transform: scale(0);
+      transition: transform var(--motion);
+    }
+    .fb-choice:has(input:checked) {
+      border-color: var(--accent);
+      background: var(--accent-tint);
+    }
+    .fb-choice:has(input:checked) .fb-dot {
+      border-color: var(--accent-sky);
+    }
+    .fb-choice:has(input:checked) .fb-dot::after {
+      transform: scale(1);
+    }
+    .fb-choice-text {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text);
+    }
+    .fb-input,
+    .fb-textarea {
+      width: 100%;
+      box-sizing: border-box;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 11px 13px;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      transition: border-color var(--motion);
+    }
+    .fb-input::placeholder,
+    .fb-textarea::placeholder {
+      color: var(--text-meta);
+    }
+    .fb-input:focus,
+    .fb-textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .fb-textarea {
+      min-height: 96px;
+      resize: vertical;
+      line-height: 1.5;
+    }
+    .fb-hp {
+      position: absolute;
+      left: -9999px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .fb-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--s-3);
+      flex-wrap: wrap;
+      margin-top: var(--s-6);
+    }
+    .fb-hint {
+      font-size: 0.82rem;
+      color: var(--text-meta);
+    }
+    .fb-status {
+      margin-top: var(--s-4);
+      padding: 12px 14px;
+      border-radius: var(--radius);
+      font-size: 0.9rem;
+      display: none;
+    }
+    .fb-status.is-error {
+      display: block;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+    }
+    .fb-status.is-warn {
+      display: block;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      color: #fcd34d;
+    }
+    .fb-done {
+      display: none;
+      text-align: center;
+      padding: var(--s-8) var(--s-4);
+    }
+    .fb-done.is-visible {
+      display: block;
+    }
+    .fb-done-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.06em;
+      color: var(--ok);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      background: rgba(34, 197, 94, 0.1);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      margin-bottom: var(--s-3);
+    }
+    .fb-done h2 {
+      margin: 0 0 var(--s-2);
+      font-size: 1.45rem;
+    }
+    .fb-done p {
+      color: var(--text-read);
+      margin: 0 0 var(--s-5);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" class="brand">
+        <img src="../assets/icon.png" alt="DrionTune icon" width="28" height="28" />
+        <span>DrionTune</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../index.html#features">Features</a>
+        <a href="../guide.html">Setup Guide</a>
+        <a href="../activate.html">Activator</a>
+        <a href="../patch-notes.html">Patch Notes</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1</a>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden data-mobile-nav>
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile Primary">
+          <a href="../index.html#features">Features</a>
+          <a href="../guide.html">Setup Guide</a>
+          <a href="../activate.html">Activator</a>
+          <a href="../patch-notes.html">Patch Notes</a>
+        </nav>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1 APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+﻿
+
+<section class="section">
+  <div class="container">
+    <div class="feedback-wrap">
+      <div class="feedback-head">
+        <h1>Quick Feedback for DT-1.3.1 only</h1>
+        <p>Tell me if DrionTune is already good or needs another update. Anonymous, no login required.</p>
+      </div>
+
+      <div class="feedback-card">
+        <form id="feedback-form" novalidate>
+          <!-- Honeypot -->
+          <input type="text" name="website" class="fb-hp" tabindex="-1" autocomplete="off" />
+
+          <div class="fb-field">
+            <label class="fb-label">1. Does DrionTune need another update?</label>
+            <div class="fb-choices" role="radiogroup" aria-label="Does DrionTune need another update?">
+              <label class="fb-choice">
+                <input type="radio" name="verdict" value="Already good — no update needed" required />
+                <span class="fb-dot" aria-hidden="true"></span>
+                <span class="fb-choice-text">Already good — no update needed</span>
+              </label>
+              <label class="fb-choice">
+                <input type="radio" name="verdict" value="Good, but can be better" />
+                <span class="fb-dot" aria-hidden="true"></span>
+                <span class="fb-choice-text">Good, but can be better</span>
+              </label>
+              <label class="fb-choice">
+                <input type="radio" name="verdict" value="Needs bug fixes" />
+                <span class="fb-dot" aria-hidden="true"></span>
+                <span class="fb-choice-text">Needs bug fixes</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="fb-field">
+            <label class="fb-label" for="fb-device">
+              2. Phone model + main game <span class="fb-opt">(optional)</span>
+            </label>
+            <input
+              id="fb-device"
+              name="device"
+              type="text"
+              maxlength="120"
+              class="fb-input"
+              placeholder="e.g. Helio G85 / Tecno Pova 5 — MLBB, CODM"
+            />
+          </div>
+
+          <div class="fb-field">
+            <label class="fb-label" for="fb-notes">
+              3. Bug report or suggestion? <span class="fb-opt">(optional)</span>
+            </label>
+            <textarea
+              id="fb-notes"
+              name="notes"
+              maxlength="1000"
+              class="fb-textarea"
+              placeholder="Any bug, tweak idea, or app/game to add..."
+            ></textarea>
+          </div>
+
+          <div class="fb-actions">
+            <span class="fb-hint">No email or account collected.</span>
+            <button type="submit" id="fb-submit" class="btn btn-primary">Send Feedback</button>
+          </div>
+
+          <div id="fb-status" class="fb-status" role="alert"></div>
+        </form>
+
+        <div id="fb-done" class="fb-done" aria-live="polite">
+          <span class="fb-done-badge">SENT</span>
+          <h2>Thanks for the feedback!</h2>
+          <p id="fb-done-msg">Your response helps decide what goes into the next DrionTune update.</p>
+          <a class="btn btn-secondary" href="../index.html">Back to DrionTune</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <a href="../index.html" class="brand">
+          <img src="../assets/icon.png" alt="DrionTune icon" width="24" height="24" />
+          <span>DrionTune</span>
+        </a>
+        <p class="footer-copy">© 2026 DrionTune · <a class="inline-link" href="mailto:official@driontune.com">official@driontune.com</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../index.html">Home</a>
+        <a href="../guide.html">Setup Guide</a>
+        <a href="../activate.html">Activator</a>
+        <a href="../patch-notes.html">Patch Notes</a>
+        <a href="../index.html#pc">PC Edition</a>
+        <a href="https://github.com/gwenz2/DrionTune" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/gwenz2/DrionTune/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+<script>
+  (function () {
+    const ENDPOINT = 'https://script.google.com/macros/s/AKfycbx1VerxUCntCf_2cERCxTDYkJC_AQXlQqecayH19KgUyFZ-KAuJ3tSFyXd_EHuPcnRODg/exec';
+    const APP_VERSION = '1.3.1';
+    const form = document.getElementById('feedback-form');
+    const submitBtn = document.getElementById('fb-submit');
+    const statusEl = document.getElementById('fb-status');
+    const doneEl = document.getElementById('fb-done');
+    const doneMsgEl = document.getElementById('fb-done-msg');
+    const deviceInput = document.getElementById('fb-device');
+
+    // Optional URL prefill: ?dev=Tecno+Pova+5&ver=1.3.1
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('dev') && !deviceInput.value) {
+      deviceInput.value = params.get('dev').slice(0, 120);
+    }
+    const reportedVersion = (params.get('ver') || APP_VERSION).slice(0, 32);
+
+    function showStatus(msg, type) {
+      statusEl.textContent = msg;
+      statusEl.className = 'fb-status ' + (type === 'warn' ? 'is-warn' : 'is-error');
+    }
+
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      statusEl.className = 'fb-status';
+      statusEl.textContent = '';
+
+      // Honeypot check
+      if (form.website && form.website.value.trim() !== '') {
+        form.style.display = 'none';
+        doneEl.classList.add('is-visible');
+        return;
+      }
+
+      const selected = form.querySelector('input[name="verdict"]:checked');
+      if (!selected) {
+        showStatus('Please pick an option for question 1.', 'error');
+        return;
+      }
+
+      const payload = new URLSearchParams({
+        verdict: selected.value,
+        device: (form.device.value || '').trim(),
+        notes: (form.notes.value || '').trim(),
+        version: reportedVersion,
+      });
+
+      if (!ENDPOINT) {
+        form.style.display = 'none';
+        doneMsgEl.textContent = 'Local preview mode: set feedbackEndpoint in site/data/site.json to send responses to your Google Sheet.';
+        doneEl.classList.add('is-visible');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      try {
+        await fetch(ENDPOINT, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: payload.toString(),
+        });
+        form.style.display = 'none';
+        doneEl.classList.add('is-visible');
+      } catch (err) {
+        showStatus('Could not send right now. Check your connection and try again.', 'error');
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Feedback';
+      }
+    });
+  })();
+</script>
+</body>
+</html>
