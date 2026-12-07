@@ -2,6 +2,16 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261207-investigating-v1-3-slowdown--fp14",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 7, 2026",
+      "tag": "Fix",
+      "title": "Investigating v1.3 Slowdown & Freeze Issues",
+      "body": "I'm aware that v1.3 is noticeably slower than v1.2 on some devices including slow app scanning, delayed tweak updates, and freeze/restore timing out or failing.\n\nA fix is already in progress for the next update (v1.3.2) to restore v1.2 speeds.\n\nTemporary workaround:\nIf you are using Direct Wireless ADB and experiencing heavy lag, try connecting through Shizuku in the Setup menu until v1.3.2 drops.\n\nThanks for your patience and reports. I'm working on getting this patched ASAP.",
+      "force": true
+    },
+    {
       "id": "20261204-quick-15-second-check-in-how-5xdv",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +20,7 @@
       "title": "How's DrionTune 1.3.1?",
       "body": "Got 15 seconds? I'd love to know if DrionTune is already running great on your phone or if there's a bug or tweak you want in the next update.\n\nAnonymous, no login needed - just 1 tap and you're done. Your feedback directly decides what I build next.",
       "linkLabel": "Give Quick Feedback",
-      "linkUrl": "https://driontune.com/feedback",
-      "force": true
+      "linkUrl": "https://driontune.com/feedback"
     },
     {
       "id": "20261201-ff-p6k5",
