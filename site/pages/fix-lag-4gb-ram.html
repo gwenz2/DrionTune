@@ -1,0 +1,81 @@
+<!-- EXTRA_HEAD -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="DrionTune" />
+  <meta property="og:title" content="Fix MLBB &amp; CODM Lag on 4GB RAM Android (No Root) — DrionTune" />
+  <meta property="og:description" content="Practical no-root checklist to stop frame drops, stutter, and RAM kills in Mobile Legends, CODM, and PUBG on 4GB RAM Android phones using DrionTune." />
+  <meta property="og:url" content="https://driontune.com/fix-lag-4gb-ram.html" />
+  <meta property="og:image" content="https://driontune.com/assets/dashboard.jpg" />
+  <meta property="og:image:width" content="472" />
+  <meta property="og:image:height" content="1024" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Fix MLBB & CODM Lag on 4GB RAM Android (No Root)",
+        "description": "Step-by-step no-root guide to free RAM, cut GPU load with resolution scaling, and stabilize FPS on 4GB RAM Android phones.",
+        "author": { "@type": "Person", "name": "Gwen", "url": "https://github.com/gwenz2" },
+        "publisher": { "@type": "Organization", "name": "DrionTune", "url": "https://driontune.com/" },
+        "mainEntityOfPage": "https://driontune.com/fix-lag-4gb-ram.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can you fix MLBB and CODM lag on a 4GB RAM Android phone without root?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Using Direct Wireless ADB or Shizuku in DrionTune, you can freeze background apps to 0 MB RAM, lower render resolution to 80% or 70% to cut GPU load, and disable OEM thermal or Game Optimizing throttling without rooting."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DrionTune safe for Mobile Legends and CODM anti-cheat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DrionTune uses standard Android system ADB commands and never injects into or modifies game binaries. You can also turn on Anti-Cheat Safe Mode in Games to lock overlays and keep only safe system tweaks active."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+<!-- /EXTRA_HEAD -->
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">Performance Guide · 4GB RAM Android</p>
+      <h1>Fix MLBB &amp; CODM Lag on 4GB RAM Android (No Root)</h1>
+      <p class="lead">On 4GB RAM phones, lag comes from two bottlenecks: background apps restarting into RAM mid-match, and a budget GPU pushing full 1080p pixels. Here is how to fix both in 3 minutes without rooting.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>1. Freeze Heavy Background Apps to 0 MB RAM</h2>
+      <p>Normal "RAM booster" apps only ask Android to close apps—social and shopping apps restart seconds later. In DrionTune, open <strong>Boost</strong> and run <strong>1-Click Fix Lag</strong>, or freeze heavy apps (Facebook, TikTok, Shopee, Messenger) before launching your game. Frozen apps stay at <strong>0% CPU and 0 MB RAM</strong> until you tap Restore.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>2. Cut GPU Load with Resolution Scale (80% or 70%)</h2>
+      <p>Lowering display resolution from 1080p to <strong>80%</strong> reduces rendered pixels by ~36%; <strong>70%</strong> cuts GPU pixel load by ~51%. In DrionTune <strong>Tweaks</strong>, pick 80% or 70%—every change has a 15-second auto-revert safety timer in case anything looks off.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>3. Use Anti-Cheat Safe Mode &amp; Real-Time FPS Overlay</h2>
+      <p>In <strong>Games → Configure</strong>, you can enable the <strong>Real-Time FPS Overlay</strong> (Free: live FPS; Pro: FPS, Temp &amp; RAM) to verify your frame rate in training mode. For ranked matches in games with strict anti-cheat, turn <strong>Anti-Cheat Safe Mode</strong> ON—it automatically locks the overlay and keeps only safe system-level tweaks.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>4. Remove Bloatware Safely (Reversible)</h2>
+      <p>Pre-installed OEM bloatware eats 400–800 MB of RAM on boot. Open <strong>Debloat</strong> in DrionTune to disable unused carrier and OEM packages for your user profile. Nothing is permanently deleted—you can restore any package in one tap.</p>
+    </div>
+
+    <p>Need help activating ADB first? Read the <a class="inline-link" href="{{assetPrefix}}guide.html">Setup Guide</a> or the <a class="inline-link" href="{{assetPrefix}}android-10-usb-adb.html">Android 8–10 USB/PC ADB Guide</a>.</p>
+  </div>
+</section>
+
+{{ctaBand}}

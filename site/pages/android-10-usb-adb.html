@@ -1,0 +1,78 @@
+<!-- EXTRA_HEAD -->
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="DrionTune" />
+  <meta property="og:title" content="Android 8–10 USB &amp; PC ADB Setup Guide (No Wireless Debugging) — DrionTune" />
+  <meta property="og:description" content="How to activate DrionTune on Android 8, 9, and 10 phones that do not have Wireless Debugging, using the 1-Click WebUSB Activator, OTG phone-to-phone, or DrionTune PC Edition." />
+  <meta property="og:url" content="https://driontune.com/android-10-usb-adb.html" />
+  <meta property="og:image" content="https://driontune.com/assets/dashboard.jpg" />
+  <meta property="og:image:width" content="472" />
+  <meta property="og:image:height" content="1024" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HowTo",
+        "name": "How to Activate DrionTune on Android 8–10 via USB/PC",
+        "description": "Activate ADB on Android 8, 9, and 10 devices without Wireless Debugging using WebUSB, OTG, or DrionTune PC Edition.",
+        "step": [
+          { "@type": "HowToStep", "name": "Enable USB Debugging", "text": "Open Settings → About Phone, tap Build Number 7 times, then enable USB Debugging in Developer Options." },
+          { "@type": "HowToStep", "name": "Connect via USB", "text": "Plug your Android 8–10 phone into a PC (Chrome/Edge) or another Android phone via OTG cable." },
+          { "@type": "HowToStep", "name": "Run 1-Click Activator or DrionTune PC", "text": "Open driontune.com/activate.html and click Connect & Activate, or launch DrionTune PC Edition on Windows." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why doesn't my Android 10 phone have Wireless Debugging?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Google introduced built-in Wireless Debugging in Android 11. Android 8, 9, and 10 phones require a one-time USB ADB activation after each reboot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to install Android SDK or ADB drivers manually?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The DrionTune 1-Click WebUSB Activator runs directly in Chrome or Edge with no download, and DrionTune Windows PC Edition bundles ADB automatically."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+<!-- /EXTRA_HEAD -->
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">Setup Guide · Android 8, 9 &amp; 10</p>
+      <h1>Android 8–10 USB &amp; PC ADB Setup Guide</h1>
+      <p class="lead">Built-in Wireless Debugging was added in Android 11. If your phone runs Android 8, 9, or 10, you can still use DrionTune without root in under 60 seconds using USB.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>Option 1: 1-Click WebUSB Activator (Free, No Download)</h2>
+      <ol>
+        <li>Enable <strong>Developer Options</strong> and turn on <strong>USB Debugging</strong> on your Android 8–10 phone.</li>
+        <li>Plug the phone into a Windows/Mac/Linux PC (or a second Android phone using an OTG cable).</li>
+        <li>Open <a class="inline-link" href="{{assetPrefix}}activate.html">driontune.com/activate.html</a> in Chrome or Edge, tap <strong>Connect &amp; Activate</strong>, and accept the RSA prompt on your phone.</li>
+      </ol>
+      <p>Once activated, you can unplug the cable—DrionTune stays active until you reboot your phone.</p>
+    </div>
+
+    <div class="card" style="padding: var(--s-5); margin-bottom: var(--s-4);">
+      <h2>Option 2: DrionTune PC Edition (Windows 10/11)</h2>
+      <p>If you want full control from your desktop without installing Shizuku or running ADB commands, use <strong>DrionTune PC Edition</strong>. It bundles ADB, supports Android 8–16 over USB, and lets you freeze apps, debloat, and apply tweaks straight from Windows.</p>
+    </div>
+
+    <p>Looking for Android 11+ Direct Wireless ADB or OPPO/Xiaomi Step 3 fixes? See the <a class="inline-link" href="{{assetPrefix}}guide.html">main Setup Guide</a> or our <a class="inline-link" href="{{assetPrefix}}fix-lag-4gb-ram.html">4GB RAM Lag Fix Guide</a>.</p>
+  </div>
+</section>
+
+{{ctaBand}}
