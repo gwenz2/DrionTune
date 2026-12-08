@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Patch Notes v1.3.1 (v1.2.2 → v1.3.1) — DrionTune</title>
-  <meta name="description" content="Full DrionTune v1.3.1 release patch notes from v1.2.2: Direct Wireless ADB, 1-Click Activator, Deep Navy sharp UI revamp, Battery & System Flags telemetry, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Guard." />
+  <title>Patch Notes v1.3.2 (v1.2.2 → v1.3.2) — DrionTune</title>
+  <meta name="description" content="Full DrionTune v1.3.2 release patch notes from v1.2.2: Direct Wireless ADB, 1-Click Activator, Deep Navy sharp UI revamp, Battery & System Flags telemetry, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Guard." />
   <link rel="canonical" href="https://driontune.com/patch-notes.html" />
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="assets/icon.png" />
@@ -29,7 +29,7 @@
         <a href="patch-notes.html" aria-current="page">Patch Notes</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1</a>
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2</a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -45,7 +45,7 @@
           <a href="activate.html">Activator</a>
           <a href="patch-notes.html" aria-current="page">Patch Notes</a>
         </nav>
-        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1 APK</a>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2 APK</a>
       </div>
     </div>
   </header>
@@ -55,12 +55,12 @@
       <div class="container">
         <div class="page-hero-copy">
       
-          <h1>DrionTune v1.3.1 Patch Notes</h1>
+          <h1>DrionTune v1.3.2 Patch Notes</h1>
           <p class="lead">
-            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.1</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
+            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.2</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download v1.3.1 APK</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2 APK</a>
             <a class="btn btn-secondary" href="guide.html">Open Setup Guide</a>
           </div>
           <nav class="patch-jump" aria-label="Patch sections">
@@ -78,6 +78,20 @@
 
     <section class="section">
       <div class="container patch-stack">
+
+        <article id="v132" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.2 Highlights</h2>
+            <span class="patch-num">Speed, Pairing &amp; Real-Time HUD</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Major Speed &amp; Reliability Restoration:</strong> Fixed Direct ADB shell daemon launch (<code>app_process</code> + JNI-safe PID/UID) and smart routing, slashing app scan times, making tweak toggles instant, and fixing slow/incomplete freeze &amp; restore (including Android 10 USB/PC).</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Lower Battery &amp; CPU Usage:</strong> Batched Boost telemetry into a single shell call with 2.5s cadence and moved startup crypto/signature checks off the UI thread.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>OPPO / ColorOS Pairing Notification:</strong> Fixed missing inline pairing code bar on ColorOS/OPPO and added manual <code>Port Code</code> input directly in the searching notification.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Real-Time HUD Overlay (Configure):</strong> Live FPS overlay via <code>SurfaceFlinger --timestats</code> (Free: FPS · Pro: FPS, Temp &amp; RAM; locked when Anti-Cheat Safe Mode is ON).</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Tweaks &amp; Launch Polish:</strong> Reorganized System Tools into clean action rows, removed auto-freeze on game launch (shows a non-blocking running-apps notice instead), and added DrionDrop in the menu.</span></li>
+          </ul>
+        </article>
 
         <article id="v131" class="card">
           <div class="patch-card-head">
@@ -190,10 +204,10 @@
         <div class="cta-band">
           <div class="cta-band-copy">
             <h2>Ready for smoother frames?</h2>
-            <p>Download DrionTune v1.3.1 free—zero background drain, safe restore buttons, and no root required.</p>
+            <p>Download DrionTune v1.3.2 free—zero background drain, safe restore buttons, and no root required.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.1.apk">Download APK (v1.3.1)</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download APK (v1.3.2)</a>
             <a class="btn btn-secondary" href="guide.html">Setup Guide</a>
           </div>
         </div>

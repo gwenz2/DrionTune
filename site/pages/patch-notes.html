@@ -26,6 +26,20 @@
     <section class="section">
       <div class="container patch-stack">
 
+        <article id="v132" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.2 Highlights</h2>
+            <span class="patch-num">Speed, Pairing &amp; Real-Time HUD</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Major Speed &amp; Reliability Restoration:</strong> Fixed Direct ADB shell daemon launch (<code>app_process</code> + JNI-safe PID/UID) and smart routing, slashing app scan times, making tweak toggles instant, and fixing slow/incomplete freeze &amp; restore (including Android 10 USB/PC).</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Lower Battery &amp; CPU Usage:</strong> Batched Boost telemetry into a single shell call with 2.5s cadence and moved startup crypto/signature checks off the UI thread.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>OPPO / ColorOS Pairing Notification:</strong> Fixed missing inline pairing code bar on ColorOS/OPPO and added manual <code>Port Code</code> input directly in the searching notification.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Real-Time HUD Overlay (Configure):</strong> Live FPS overlay via <code>SurfaceFlinger --timestats</code> (Free: FPS · Pro: FPS, Temp &amp; RAM; locked when Anti-Cheat Safe Mode is ON).</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Tweaks &amp; Launch Polish:</strong> Reorganized System Tools into clean action rows, removed auto-freeze on game launch (shows a non-blocking running-apps notice instead), and added DrionDrop in the menu.</span></li>
+          </ul>
+        </article>
+
         <article id="v131" class="card">
           <div class="patch-card-head">
             <h2>v1.3.1 Highlights</h2>
