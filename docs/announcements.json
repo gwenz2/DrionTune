@@ -2,14 +2,25 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261208-v1-3-2-live-major-speed-fix--4780",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 8, 2026",
+      "tag": "Update",
+      "title": "v1.3.2 Live - Major Speed Fix & Real-Time FPS Overlay",
+      "body": "DrionTune v1.3.2 is out now.\n\n• Scanning, tweak toggles, and app freeze/restore are much faster again, including on Direct ADB and Android 10 USB/PC.\n• Lower battery and CPU usage during Boost telemetry.\n• Fixed OPPO / ColorOS pairing notifications missing the code input bar, and added manual Port & Code input if auto-detect stalls.\n• Added a real-time HUD overlay in Games -> Configure (Free: live FPS; Pro: FPS, Temp, and RAM; locked when Anti-Cheat Safe Mode is on).\n• Launching a game no longer auto-freezes apps.\n• Reorganized System Tools in Tweaks.\n\nDrionTune for PC (the Windows app for tweaking your Android phone over USB/ADB, no Shizuku needed) is also updated to v1.3.2.\n\nTap Check for Updates in the menu or download v1.3.2 from driontune.com.",
+      "linkLabel": "View Patch Notes",
+      "linkUrl": "https://driontune.com/patch-notes.html",
+      "force": true
+    },
+    {
       "id": "20261207-investigating-v1-3-slowdown--fp14",
       "author": "Gwen Balajediong",
       "role": "DEV",
       "timestamp": "Dec 7, 2026",
       "tag": "Fix",
       "title": "Investigating v1.3 Slowdown & Freeze Issues",
-      "body": "I'm aware that v1.3 is noticeably slower than v1.2 on some devices including slow app scanning, delayed tweak updates, and freeze/restore timing out or failing.\n\nA fix is already in progress for the next update (v1.3.2) to restore v1.2 speeds.\n\nTemporary workaround:\nIf you are using Direct Wireless ADB and experiencing heavy lag, try connecting through Shizuku in the Setup menu until v1.3.2 drops.\n\nThanks for your patience and reports. I'm working on getting this patched ASAP.",
-      "force": true
+      "body": "I'm aware that v1.3 is noticeably slower than v1.2 on some devices including slow app scanning, delayed tweak updates, and freeze/restore timing out or failing.\n\nA fix is already in progress for the next update (v1.3.2) to restore v1.2 speeds.\n\nTemporary workaround:\nIf you are using Direct Wireless ADB and experiencing heavy lag, try connecting through Shizuku in the Setup menu until v1.3.2 drops.\n\nThanks for your patience and reports. I'm working on getting this patched ASAP."
     },
     {
       "id": "20261204-quick-15-second-check-in-how-5xdv",
