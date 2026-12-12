@@ -8,7 +8,9 @@
       "timestamp": "Dec 12, 2026",
       "tag": "Notice",
       "title": "Thank You & What’s Next: Google Play & DrionDrop!",
-      "body": "Thank you to everyone who supported DrionTune. Because of you, I finally had enough budget to pay for a Google Play Console account. Once it gets approved, I can start publishing apps and games on the Play Store.\n\nSadly, DrionTune probably won't pass Play Store review because of what it does. To get it approved, I'd have to strip out the main features until it becomes like every other generic game booster on the Play Store, and neither of us wants that. I'm thinking about making a Lite version that only has the Games tab and the 3 setup types, though even that might be hard to get approved since it still uses ADB commands to boost FPS.\n\nI'm also currently developing a new game called DrionDrop. It's a fast-paced, free-to-play multiplayer game made to run well on low-end phones.",
+      "body": "Thank you to everyone who supported DrionTune. Because of you, I finally had enough budget to pay for a Google Play Console account. Once it gets approved, I can start publishing apps and games on the Play Store.\n\nSadly, DrionTune probably won't pass Play Store review because of what it does. To get it approved, I'd have to strip out the main features until it becomes like every other generic game booster on the Play Store, and neither of us wants that. I'm thinking about making a Lite version that only has the Games tab and the 3 setup types, though even that might be hard to get approved since it still uses ADB commands to boost FPS.\n\nI'm also currently developing a new game called DrionDrop. It's a fast-paced, free-to-play multiplayer game made to run well on low-end phones.\n\nAlso, if you haven't yet, make sure to update your DrionTune app to v1.3.2 or the latest version.",
+      "linkLabel": "Update to v1.3.2",
+      "linkUrl": "https://driontune.com/",
       "force": true
     },
     {
