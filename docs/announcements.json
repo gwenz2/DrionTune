@@ -2,6 +2,16 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261212-thank-you-what-s-next-google-x11m",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 12, 2026",
+      "tag": "Notice",
+      "title": "Thank You & What’s Next: Google Play & DrionDrop!",
+      "body": "Thank you to everyone who supported DrionTune. Because of you, I finally had enough budget to pay for a Google Play Console account. Once it gets approved, I can start publishing apps and games on the Play Store.\n\nSadly, DrionTune probably won't pass Play Store review because of what it does. To get it approved, I'd have to strip out the main features until it becomes like every other generic game booster on the Play Store, and neither of us wants that. I'm thinking about making a Lite version that only has the Games tab and the 3 setup types, though even that might be hard to get approved since it still uses ADB commands to boost FPS.\n\nI'm also currently developing a new game called DrionDrop. It's a fast-paced, free-to-play multiplayer game made to run well on low-end phones.",
+      "force": true
+    },
+    {
       "id": "20261208-v1-3-2-live-major-speed-fix--4780",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +20,7 @@
       "title": "v1.3.2 Live - Major Speed Fix & Real-Time FPS Overlay",
       "body": "DrionTune v1.3.2 is out now.\n\n• Scanning, tweak toggles, and app freeze/restore are much faster again, including on Direct ADB and Android 10 USB/PC.\n• Lower battery and CPU usage during Boost telemetry.\n• Fixed OPPO / ColorOS pairing notifications missing the code input bar, and added manual Port & Code input if auto-detect stalls.\n• Added a real-time HUD overlay in Games -> Configure (Free: live FPS; Pro: FPS, Temp, and RAM; locked when Anti-Cheat Safe Mode is on).\n• Launching a game no longer auto-freezes apps.\n• Reorganized System Tools in Tweaks.\n\nDrionTune for PC (the Windows app for tweaking your Android phone over USB/ADB, no Shizuku needed) is also updated to v1.3.2.\n\nTap Check for Updates in the menu or download v1.3.2 from driontune.com.",
       "linkLabel": "View Patch Notes",
-      "linkUrl": "https://driontune.com/patch-notes.html",
-      "force": true
+      "linkUrl": "https://driontune.com/patch-notes.html"
     },
     {
       "id": "20261207-investigating-v1-3-slowdown--fp14",
@@ -32,17 +41,6 @@
       "body": "Got 15 seconds? I'd love to know if DrionTune is already running great on your phone or if there's a bug or tweak you want in the next update.\n\nAnonymous, no login needed - just 1 tap and you're done. Your feedback directly decides what I build next.",
       "linkLabel": "Give Quick Feedback",
       "linkUrl": "https://driontune.com/feedback"
-    },
-    {
-      "id": "20261130-driontune-v1-3-0-is-live-37ym",
-      "author": "Gwen Balajediong",
-      "role": "DEV",
-      "timestamp": "Dec 1, 2026",
-      "tag": "Update",
-      "title": "DrionTune v1.3.0 Is Live",
-      "body": "DrionTune v1.3.0 is out now!\n\n• Built-in Direct Wireless ADB (Android 11–16) — run DrionTune without Shizuku.\n• Hide Developer Options (No Reboot) — use GCash, banking apps, and strict games without restarting.\n• 1-Click USB / PC & OTG Activator (Android 8–10+) with a new in-app Beginner Setup Guide.\n• Revamped Deep Navy UI, Launch Auto-Boost, Tweak Presets, and 45-minute Ad Trials.\n\nPro users: install v1.3.0 directly over your current app (don't uninstall) so your Pro stays active automatically. If you uninstalled or lost your key, each key can be used on up to 2 devices—or submit a support ticket with your old receipt to recover it.",
-      "linkLabel": "Download Here!",
-      "linkUrl": "https://driontune.com/"
     },
     {
       "id": "20261128-thank-you-pro-users-official-06ds",
