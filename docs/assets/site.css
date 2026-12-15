@@ -857,6 +857,70 @@ code {
   height: auto;
 }
 
+.comparison-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.9375rem;
+  min-width: 640px;
+}
+
+.comparison-table th,
+.comparison-table td {
+  padding: var(--s-4) var(--s-5);
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.comparison-table thead th {
+  background: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-meta);
+  border-bottom: 1px solid var(--border-strong);
+}
+
+.comparison-table thead th.col-driontune {
+  color: var(--accent-sky);
+}
+
+.comparison-table tbody th {
+  font-weight: 600;
+  color: var(--text);
+  width: 24%;
+}
+
+.comparison-table tbody td.col-driontune {
+  color: var(--text);
+  background: rgba(37, 99, 235, 0.06);
+  width: 40%;
+}
+
+.comparison-table tbody td.col-standard {
+  color: var(--text-read);
+  width: 36%;
+}
+
+.comparison-table tbody tr:last-child th,
+.comparison-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.comparison-table code {
+  font-size: 0.8125rem;
+}
+
 /* Player Reviews */
 .proof-card {
   display: grid;
