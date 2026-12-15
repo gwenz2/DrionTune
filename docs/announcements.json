@@ -2,6 +2,18 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261215-free-driontune-pro-key-15-an-fxc9",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 15, 2026",
+      "tag": "Alert",
+      "title": "Free DrionTune Pro Key — 15 Android Testers Needed",
+      "body": "Want a FREE DrionTune Pro Key? Help test my new Android game DrionDrop on Google Play for 15 continuous days!\n\n• Only 15 testers will be chosen — please apply only if you really need a free Pro Key.\n• Android phone with Google Play Store required.\n• Must keep DrionDrop installed for 15 continuous days (uninstalling or leaving early resets progress to Day 0).\n• Everyone is welcome to join our Discord too!\n\nTap the button below to read the full details, join Discord, and submit your Play Store Gmail.",
+      "linkLabel": "Apply as Tester",
+      "linkUrl": "https://drop.driontune.com/test",
+      "force": true
+    },
+    {
       "id": "20261212-thank-you-what-s-next-google-x11m",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +22,7 @@
       "title": "Thank You & What’s Next: Google Play & DrionDrop!",
       "body": "Thank you to everyone who supported DrionTune. Because of you, I finally had enough budget to pay for a Google Play Console account. Once it gets approved, I can start publishing apps and games on the Play Store.\n\nSadly, DrionTune probably won't pass Play Store review because of what it does. To get it approved, I'd have to strip out the main features until it becomes like every other generic game booster on the Play Store, and neither of us wants that. I'm thinking about making a Lite version that only has the Games tab and the 3 setup types, though even that might be hard to get approved since it still uses ADB commands to boost FPS.\n\nI'm also currently developing a new game called DrionDrop. It's a fast-paced, free-to-play multiplayer game made to run well on low-end phones.\n\nAlso, if you haven't yet, make sure to update your DrionTune app to v1.3.2 or the latest version.",
       "linkLabel": "Update to v1.3.2",
-      "linkUrl": "https://driontune.com/",
-      "force": true
+      "linkUrl": "https://driontune.com/"
     },
     {
       "id": "20261208-v1-3-2-live-major-speed-fix--4780",
