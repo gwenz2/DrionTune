@@ -57,7 +57,7 @@ const routes = [
     assetPrefix: '',
     activeNav: '',
     title: 'DrionTune — Non-Root ADB & Shizuku Game Booster for Android',
-    description: 'Non-root Wireless ADB and Shizuku performance utility for 3GB–6GB RAM Android phones. Freeze background apps to 0% CPU/RAM, downscale GPU resolution via wm size, and auto-close ADB ports for MLBB and CODM.',
+    description: 'Non-root Wireless ADB & Shizuku game booster for 3GB–6GB RAM Android. Freeze background apps to 0% CPU/RAM, scale GPU via wm size, and auto-close ADB.',
     canonical: `${siteData.siteUrl}/`,
     sitemap: { loc: `${siteData.siteUrl}/`, priority: '1.0', changefreq: 'weekly' },
   },
