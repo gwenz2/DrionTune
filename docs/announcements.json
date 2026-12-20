@@ -2,6 +2,18 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261220-next-update-freeze-presets-b-dsqh",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 20, 2026",
+      "tag": "Notice",
+      "title": "Next update: Freeze Presets & better app restore",
+      "body": "I'm planning an update soon with a few changes.\n\nYou'll be able to save up to 3 Freeze Presets so you don't have to reselect apps every time you open DrionTune. I'm also adding a restore option for disabled apps that DrionTune lost track of, plus a few more features from your Discord suggestions.",
+      "linkLabel": "Join Discord",
+      "linkUrl": "https://discord.gg/hTHCvGMTB",
+      "force": true
+    },
+    {
       "id": "20261215-free-driontune-pro-key-15-an-fxc9",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +22,7 @@
       "title": "Free DrionTune Pro Key — 15 Android Testers Needed",
       "body": "Want a FREE DrionTune Pro Key? Help test my new Android game DrionDrop on Google Play for 15 continuous days!\n\n• Only 15 testers will be chosen — please apply only if you really need a free Pro Key.\n• Android phone with Google Play Store required.\n• Must keep DrionDrop installed for 15 continuous days (uninstalling or leaving early resets progress to Day 0).\n• Everyone is welcome to join our Discord too!\n\nTap the button below to read the full details, join Discord, and submit your Play Store Gmail.",
       "linkLabel": "Apply as Tester",
-      "linkUrl": "https://drop.driontune.com/test",
-      "force": true
+      "linkUrl": "https://drop.driontune.com/test"
     },
     {
       "id": "20261212-thank-you-what-s-next-google-x11m",
