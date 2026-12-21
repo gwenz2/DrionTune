@@ -1,52 +1,45 @@
 <div align="center">
   <img src="assets/icon.png" alt="DrionTune Icon" width="88" height="88" />
   <h1>DrionTune</h1>
-  <p><strong>Stop background apps from stealing RAM and overheating your phone while gaming. No root needed.</strong></p>
-  <p>Built for 3 GB to 6 GB Android phones that stutter mid-match when Facebook, shopping apps, and system services wake up in the background.</p>
+  <p><strong>Non-root ADB &amp; Shizuku game booster for Android. Stop background apps from stealing RAM and causing frame drops.</strong></p>
+  <p>Built for 3 GB to 6 GB Android phones that stutter mid-match when social, shopping, and background services wake up.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-10b981?style=flat-square&logo=android&logoColor=white" alt="Android 8.0+" />
+    <img src="https://img.shields.io/badge/Android-8.0%E2%80%9316-10b981?style=flat-square&logo=android&logoColor=white" alt="Android 8.0–16" />
     <img src="https://img.shields.io/badge/Root-Not%20Required-38bdf8?style=flat-square" alt="No Root Required" />
-    <img src="https://img.shields.io/badge/Requires-Shizuku-6366f1?style=flat-square" alt="Requires Shizuku" />
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk">
-      <img src="https://img.shields.io/badge/Download-APK%20v1.2.2-0ea5e9?style=flat-square" alt="Download APK" />
+    <img src="https://img.shields.io/badge/Mode-Direct%20ADB%20%2F%20Shizuku-6366f1?style=flat-square" alt="Direct ADB or Shizuku" />
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">
+      <img src="https://img.shields.io/badge/Download-APK%20v1.3.3-0ea5e9?style=flat-square" alt="Download APK v1.3.3" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.2.2.apk"><strong>Download DrionTune v1.2.2 (APK)</strong></a>
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk"><strong>Download DrionTune v1.3.3 (APK)</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://gwenz2.github.io/DrionTune/guide.html"><strong>Setup Guide &amp; Step 3 Fix</strong></a>
+    <a href="https://driontune.com/guide.html"><strong>Setup Guide &amp; Step 3 Fix</strong></a>
     &nbsp;|&nbsp;
-    <a href="https://gwennydev.gumroad.com/l/driontunepc"><strong>Windows PC Edition ($2.99)</strong></a>
+    <a href="https://driontune.com/activate.html"><strong>1-Click WebUSB Activator</strong></a>
+    &nbsp;|&nbsp;
+    <a href="https://driontune.com/patch-notes.html"><strong>Patch Notes</strong></a>
   </p>
 </div>
 
 ---
 
-## What's New in v1.2.0
+## What's New in v1.3.3
 
-- **DPI & Screen Size Fix:** Saves original Screen Zoom first, auto-reverts unsafe sizes in 15s, and adds **Make it default** + 1-tap **Restore Factory**.
-- **Free Safe Recovery:** **Restore All**, **Restore Anything**, and **Reset Everything** are now 100% free.
-- **Debloater Fix + 65 Safe OEM Presets:** Fixes false "Frozen" tags from Deep Sleep, adds anti-bootloop lock for VoLTE/biometrics/core OS, and expands safe presets to 65 across major OEMs.
-- **More Pro Tweaks & UI:** 0.5x Animations, Hide Pop-Up Notifications, Cached Apps Freezer, Clear App Caches, direct GCash/GoTyme InstaPay QR, and built-in `#announcements`.
+- **Freeze Presets (3 Slots):** Save and reuse custom background-app freeze lists in one tap.
+- **Disabled & Suspended App Restore:** Dedicated restore view with Samsung Deep Sleep detection and lazy scanning.
+- **Per-App Downscale (Beta):** Test per-game render downscaling on Android 12+ (falls back cleanly if ignored by the ROM).
+- **Real-Time HUD Overlay:** Floating FPS / Temp / RAM overlay picker with opacity slider and thermal warnings (no Compose overhead).
+- **Shader Compile Fallback:** Automatically falls back across `speed-profile` → `speed` → `quicken` when a ROM blocks default ART compilation.
 
-## What's New in v1.1.4
+## Earlier in v1.3.x
 
-Our biggest performance & compatibility update is now live:
-
-**New in Free:**
-- **Shizuku Step 3 Direct Shell Fix:** Uses Shizuku's direct shell process by default (no extra JVM / `UserService` bind) — fixes Step 3 timeouts and crashes on Realme, Redmi, POCO, Tecno, Infinix, Wiko, 32-bit/3GB RAM, MediaTek, and Android 11–16 phones, with built-in **Copy Debug Info** diagnostics.
-- **Screen Resolution Downscale (`90%` / `80%` / `70%` / `50% Extreme`):** Cuts GPU pixel load up to 75% across all games (MLBB, CODM, PUBG, Genshin) with proportional DPI, a 15-second game-style auto-revert confirmation, and a 1-tap Reset Resolution banner.
-- **Full Game Auto-Detection (`+ Add missing game`):** Auto-detects all Android `CATEGORY_GAME` apps (Android 8–16) in the Game Launcher dropdown, plus an option to add any missing/sideloaded game.
-- **FPS Cap / Frame Pacing & ART Shader Pre-Compile:** Set frame-pacing/FPS caps (Android 12+, does not bypass in-game 60 FPS caps) and pre-compile game bytecode/shaders to reduce mid-match stutters (with 1-tap reset).
-- **Zero-RAM Restore Notification & Auto-Update Alerts:** 1-tap "Restore Now" notification while apps are frozen or screen is scaled (no background service), plus automatic in-app update notifications.
-
-**New in Pro (`$1.99` one-time):**
-- **Prevent 60Hz Display Drops (90/120Hz Panels):** Hardware-verified display refresh lock (reads real panel Hz from `dumpsys display` so Android doesn't drop screen Hz to 60Hz; does not bypass in-game 60 FPS caps; cleanly reversible).
-- **Soft Background Throttle (AppOps):** Stops background hog apps from waking CPU/network without freezing or hiding their icons.
-- **Custom Debloater (`All Apps` Search):** Search and safely disable/restore any non-core package (critical Android OS packages are protected).
-- **Per-Game Auto Profiles:** Save resolution scale, FPS target, and freeze lists per game — auto-loads and applies on launch.
+- **Direct Wireless ADB (Built-In):** Pair inside DrionTune via Android 11+ Wireless Debugging with mDNS auto-discovery and auto-reconnect — no separate Shizuku app required (Shizuku remains supported).
+- **1-Click WebUSB Activator:** Activate Android 8–16 over USB from Chrome/Edge or another phone via OTG at [driontune.com/activate.html](https://driontune.com/activate.html).
+- **Anti-Cheat Safe Mode:** Optional safe mode that disconnects ADB before launching games and locks risky overlays/display tweaks for competitive titles.
+- **Tweak Presets & Speed Fixes:** Parallelized package scans, `ContentResolver` fast paths when `WRITE_SECURE_SETTINGS` is granted, `Battery` / `Turbo` / `Custom` tweak presets, and OPPO pairing fixes.
 
 ---
 
@@ -54,8 +47,8 @@ Our biggest performance & compatibility update is now live:
 
 <table>
   <tr>
-    <td align="center"><strong>Live CPU, RAM, ZRAM & 1-Click Fix</strong></td>
-    <td align="center"><strong>Real App Freezer & Game Launcher</strong></td>
+    <td align="center"><strong>Live CPU, RAM, ZRAM &amp; 1-Click Fix</strong></td>
+    <td align="center"><strong>Real App Freezer &amp; Game Launcher</strong></td>
     <td align="center"><strong>Safe System Debloater</strong></td>
     <td align="center"><strong>Deep System Tweaks</strong></td>
   </tr>
@@ -75,48 +68,44 @@ Our biggest performance & compatibility update is now live:
   <img src="assets/comparison.svg" alt="Play Store Boosters vs Root Tweaks vs DrionTune" width="100%" />
 </p>
 
-Play Store booster apps play a rocket animation and close apps that Android restarts 5 seconds later, burning more battery and RAM.
+Normal Play Store booster apps play an animation and kill tasks that Android restarts seconds later, burning more battery and RAM.
 
-DrionTune uses Android's own system commands through Shizuku to actually **suspend** selected background apps (`0%` CPU, `0 MB` RAM) until you tap **Restore All Apps**. When you switch into your game, DrionTune stops polling telemetry so it does not eat CPU either.
+DrionTune uses standard Android system commands via Direct Wireless ADB or Shizuku to **suspend/disable** selected background apps (`0%` CPU, `0 MB` RAM) until you tap **Restore All Apps**, downscale GPU render load via `wm size`, and pre-compile game shaders without root.
 
 ---
 
-## <img src="assets/icons/check.svg" width="18" height="18" align="absmiddle" /> What It Does
+## <img src="assets/icons/check.svg" width="18" height="18" align="absmiddle" /> Core Features
 
-1. **1-Click Fix Lag:** Clears cache bloat, trims memory, and stops heavy background processes while showing live CPU, RAM, ZRAM swap, and battery temperature.
-2. **Game Launcher:** Freezes noisy apps (social media, shopping, banking) before launching your game and keeps battery saver from throttling it.
-3. **Restore All Apps:** One tap brings every paused app and its notifications right back after gaming.
+1. **1-Click Fix Lag:** Clears cache bloat, trims memory, and stops heavy background processes with live CPU, RAM, ZRAM, and battery temperature telemetry.
+2. **Game Launcher & App Freezer:** Save Freeze Presets, freeze heavy apps before gaming, and restore everything cleanly in one tap.
+3. **Resolution Downscale & DPI Control:** Scale GPU render load (`90%` / `80%` / `70%` / `50%`) with 15-second auto-revert safety and factory display restore.
+4. **Safe System Debloater:** 65+ safe OEM presets plus custom search with anti-bootloop protection for core Android packages.
+5. **System Tweaks & HUD:** 0.5x animations, blur toggle, cached apps freezer, 90/120Hz display refresh lock, and floating FPS/Temp/RAM HUD.
+
+---
+
+## <img src="assets/icons/shield.svg" width="18" height="18" align="absmiddle" /> Setup
+
+- **Android 11+ (No PC):** Use **Direct Wireless ADB** built into DrionTune, or pair **Shizuku**.
+- **Android 8–10 (No Wireless Debugging):** Use the [1-Click WebUSB Activator](https://driontune.com/activate.html) (PC Chrome/Edge or OTG phone-to-phone) or the Windows PC Edition.
+- Full troubleshooting & brand fixes (Xiaomi, Realme, OPPO, Samsung, Tecno, Infinix): [driontune.com/guide.html](https://driontune.com/guide.html)
 
 ---
 
 ## <img src="assets/icons/warning.svg" width="18" height="18" align="absmiddle" /> Downsides & Use at Your Own Risk
 
-- **Needs Shizuku:** Android blocks normal apps from freezing other apps, so you must start Shizuku via Wireless Debugging once (and again after a reboot).
-- **Frozen apps stay silent:** While an app is frozen for gaming, it will not send notifications until you tap Restore All Apps.
-- **Hardware limits:** Freeing RAM and cooling thermals reduces stutter, though it cannot turn an old processor into a flagship chip.
-- **Use at your own risk:** Tested on 3 phones. Because DrionTune uses Shizuku system privileges, disabling critical system apps or applying unsafe tweaks can break apps or cause missed notifications. The developer is not responsible for issues from misuse.
-- **Free vs Pro:** Dashboard, 1-Click Fix Lag, and Game Launcher are free with ads, plus a 30-minute System Tweaks trial via rewarded ad. Pro ($1.99 one-time on [Gumroad](https://gwennydev.gumroad.com/l/driontune-pro)) unlocks Debloater, permanent System Tweaks, and removes all ads.
+- **Requires ADB / Shizuku access:** Android blocks normal apps from suspending other apps without Wireless Debugging or USB activation.
+- **Frozen apps stay silent:** Frozen apps will not send notifications until you restore them.
+- **Hardware limits:** Freeing RAM and reducing GPU load stabilizes frame pacing, though it cannot turn an older chip into a flagship.
+- **Use at your own risk:** System-level tweaks can affect app behavior if misused. Keep critical packages untouched and use Restore / Reset Everything if needed.
 
 ---
 
-## <img src="assets/icons/shield.svg" width="18" height="18" align="absmiddle" /> Setup & In-App Updates
+## Links
 
-1. Install **Shizuku** from Google Play and start it via Wireless Debugging in Developer Options.
-2. Install **DrionTune** (`app-release.apk`) and tap Allow when Shizuku asks for permission.
-3. Open the menu and tap **Check for Updates** whenever a new version drops to download and install in place.
-
----
-
-## FAQ
-
-**Does DrionTune require root?**
-No. DrionTune uses Shizuku over Wireless Debugging, so your bootloader stays locked and your warranty stays intact.
-
-**Why does DrionTune need Shizuku?**
-Android blocks normal apps from suspending other apps or running system tuning commands. Shizuku grants that access safely without root.
-
-**Will it break banking apps?**
-No. DrionTune does not root your phone. If you freeze a banking app before gaming, tap Restore All Apps afterward to unfreeze it and receive notifications again.
-
-**How do I update DrionTune?**
-Open the side menu and tap Check for Updates. It downloads the latest signed APK from GitHub Releases and opens Android's installer without wiping your settings or Pro key.
+- Website: [driontune.com](https://driontune.com/)
+- Setup Guide: [driontune.com/guide.html](https://driontune.com/guide.html)
+- 1-Click USB Activator: [driontune.com/activate.html](https://driontune.com/activate.html)
+- Patch Notes: [driontune.com/patch-notes.html](https://driontune.com/patch-notes.html)
+- Releases: [GitHub Releases](https://github.com/gwenz2/DrionTune/releases)
+- Support: `official@driontune.com`
