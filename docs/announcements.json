@@ -2,6 +2,18 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261221-driontune-v1-3-3-is-out-now-rlzl",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 21, 2026",
+      "tag": "Update",
+      "title": "DrionTune v1.3.3 is out now.",
+      "body": "DrionTune v1.3.3 is out now.\n\n• Save up to 3 Freeze Presets in the Games tab dropdown so you don't have to re-tick apps every time. \n• Disabled apps now live behind a separate Disabled button. Scanning only runs when you open it (faster Games tab), and Samsung Deep Sleep apps stay unchecked by default so you don't wake them by accident. \n• FPS, Temp, and RAM are now all free to toggle on the overlay. Turning FPS off stops FPS polling to save overhead. You can also change overlay opacity, and it warns at 42°C and 45°C. \n• Per-App Downscale is now labeled Beta and separated from Global Screen. Heads up: Samsung One UI ignores cmd game set --downscale, so use Global Screen there. \n• Pre-Compile Shaders falls back from speed-profile to speed (and quicken on Android 11 and older) if your ROM blocks the first method. \n• You can no longer accidentally hit X on a still-frozen app in the Freeze list. Also fixed an Android 8–10 pairing crash risk.\n\nTap Check for Updates in the menu or download v1.3.3 from driontune.com.",
+      "linkLabel": "Update here",
+      "linkUrl": "https://driontune.com/patch-notes.html",
+      "force": true
+    },
+    {
       "id": "20261220-next-update-freeze-presets-b-dsqh",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +22,7 @@
       "title": "Next update: Freeze Presets & better app restore",
       "body": "I'm planning an update soon with a few changes.\n\nYou'll be able to save up to 3 Freeze Presets so you don't have to reselect apps every time you open DrionTune. I'm also adding a restore option for disabled apps that DrionTune lost track of, plus a few more features from your Discord suggestions.",
       "linkLabel": "Join Discord",
-      "linkUrl": "https://discord.gg/hTHCvGMTB",
-      "force": true
+      "linkUrl": "https://discord.gg/hTHCvGMTB"
     },
     {
       "id": "20261215-free-driontune-pro-key-15-an-fxc9",
