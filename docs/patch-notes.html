@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Patch Notes v1.3.2 (v1.2.2 → v1.3.2) — DrionTune</title>
-  <meta name="description" content="Full DrionTune v1.3.2 release patch notes: Direct Wireless ADB, 1-Click Activator, Real-Time FPS Overlay, Anti-Cheat Safe Mode, and major v1.3.2 speed fixes." />
+  <title>Patch Notes v1.3.3 (v1.2.2 → v1.3.3) — DrionTune</title>
+  <meta name="description" content="Full DrionTune v1.3.3 release patch notes: Direct Wireless ADB, 1-Click Activator, Real-Time FPS Overlay, Anti-Cheat Safe Mode, and major v1.3.2 speed fixes." />
   <link rel="canonical" href="https://driontune.com/patch-notes.html" />
   <link rel="alternate" type="text/plain" href="llms.txt" title="LLMs.txt" />
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
@@ -30,7 +30,7 @@
         <a href="patch-notes.html" aria-current="page">Patch Notes</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2</a>
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">Download v1.3.2</a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -46,7 +46,7 @@
           <a href="activate.html">Activator</a>
           <a href="patch-notes.html" aria-current="page">Patch Notes</a>
         </nav>
-        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2 APK</a>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">Download v1.3.2 APK</a>
       </div>
     </div>
   </header>
@@ -56,12 +56,12 @@
       <div class="container">
         <div class="page-hero-copy">
       
-          <h1>DrionTune v1.3.2 Patch Notes</h1>
+          <h1>DrionTune v1.3.3 Patch Notes</h1>
           <p class="lead">
-            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.2</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
+            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.3</strong> — Freeze Presets, Disabled/Deep Sleep Restore, Free HUD Metric Picker, Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Launch Auto-Boost, Tweak Presets, and Native C++ Anti-Tamper Guard.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download v1.3.2 APK</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">Download v1.3.3 APK</a>
             <a class="btn btn-secondary" href="guide.html">Open Setup Guide</a>
           </div>
           <nav class="patch-jump" aria-label="Patch sections">
@@ -79,6 +79,20 @@
 
     <section class="section">
       <div class="container patch-stack">
+
+        <article id="v133" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.3 Highlights</h2>
+            <span class="patch-num">Presets, Restore &amp; HUD Controls</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-new">New</span><span><strong>Freeze Presets (3 Slots):</strong> Save, load, and delete up to 3 custom background-app freeze sets directly from the Games tab dropdown.</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Disabled &amp; Suspended App Restore:</strong> Dedicated <code>Disabled</code> dialog with lazy scanning (faster Games tab open), optimistic row updates, and Samsung <strong>Deep Sleep</strong> detection (<code>enabled=4</code> / <code>auto_disabler</code>, unchecked by default).</span></li>
+            <li><span class="tag tag-new">New</span><span><strong>Free Overlay Metric Picker &amp; Opacity:</strong> Choose any mix of <code>FPS</code> · <code>Temp</code> · <code>RAM</code> (skips <code>SurfaceFlinger</code> polling when FPS is off), adjust HUD opacity, and see thermal warnings at 42°C / 45°C.</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Per-App Downscale (Beta):</strong> Clear split between <strong>Global Screen</strong> and <strong>Per-App (Beta)</strong> with ROM-support notes (Samsung One UI ignores <code>cmd game set --downscale</code>).</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Shader Compile Fallback &amp; Guardrails:</strong> Falls back from <code>speed-profile</code> to <code>speed</code> (and <code>quicken</code> on Android &lt; 12), blocks removing still-frozen apps from the list, and fixes Android lint checks.</span></li>
+          </ul>
+        </article>
 
         <article id="v132" class="card">
           <div class="patch-card-head">
@@ -205,10 +219,10 @@
         <div class="cta-band">
           <div class="cta-band-copy">
             <h2>Ready for smoother frames?</h2>
-            <p>Download DrionTune v1.3.2 free—zero background drain, safe restore buttons, and no root required.</p>
+            <p>Download DrionTune v1.3.3 free—zero background drain, safe restore buttons, and no root required.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk">Download APK (v1.3.2)</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">Download APK (v1.3.2)</a>
             <a class="btn btn-secondary" href="guide.html">Setup Guide</a>
           </div>
         </div>

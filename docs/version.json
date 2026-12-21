@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk",
-  "sha256": "cd3940fc5842e6321cba0e09418195b405000e8bc020594001da25f10afd2930",
-  "notes": "v1.3.2: Major speed & reliability fix (fast Direct ADB/USB shell daemon, 3x faster scanning, instant tweaks, faster freeze/restore), OPPO/ColorOS pairing input fix, real-time FPS HUD overlay (Free: FPS, Pro: FPS + Temp + RAM), and System Tools UI cleanup."
+  "version": "1.3.3",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk",
+  "sha256": "f711277584b6593cfd6a12b1e0657e77f131096259bae3736d825edede730a46",
+  "notes": "v1.3.3: Freeze Presets (3 slots), dedicated Disabled & Suspended app restore with Samsung Deep Sleep detection and lazy scanning, Per-App Downscale (Beta), free FPS/Temp/RAM HUD overlay picker + opacity slider + thermal warnings, and shader compile fallback."
 }

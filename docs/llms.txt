@@ -1,4 +1,4 @@
-﻿# DrionTune
+# DrionTune
 
 > Non-root ADB and Shizuku game booster and Android performance utility built for 3GB–6GB RAM devices (Android 8–16), with a companion Windows PC Edition.
 
@@ -11,14 +11,14 @@ DrionTune is a non-root Android performance utility that uses Direct Wireless AD
 - 4GB RAM Android Lag Fix Guide: https://driontune.com/fix-lag-4gb-ram.html
 - Android 8–10 USB & PC ADB Guide: https://driontune.com/android-10-usb-adb.html
 - 1-Click WebUSB Activator: https://driontune.com/activate.html
-- Patch Notes (v1.3.2): https://driontune.com/patch-notes.html
+- Patch Notes (v1.3.3): https://driontune.com/patch-notes.html
 - GitHub Repository & Releases: https://github.com/gwenz2/DrionTune
-- Latest Android APK (v1.3.2): https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.2.apk
+- Latest Android APK (v1.3.3): https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk
 - Privacy Policy: https://driontune.com/privacy.html
 - Terms of Use: https://driontune.com/terms.html
 - Support Email: official@driontune.com
 
-## Technical Architecture & Core Features (v1.3.2)
+## Technical Architecture & Core Features (v1.3.3)
 - **Multi-Backend Non-Root Shell Engine:** Connects via built-in Direct Wireless ADB (mDNS auto-discovery, no separate Shizuku app required), Shizuku (optional), or 1-Click WebUSB / Windows PC / Android OTG activators. Never requires root or an unlocked bootloader.
 - **App Freezer (0% CPU / 0 MB RAM):** Suspends selected background apps (social media, messaging, shopping) via ADB/Shizuku shell commands so Android cannot silently restart them during matches. Includes 1-tap Restore All Apps; accounts, logins, and app data remain intact.
 - **1-Tap Boost & Live Telemetry:** Batched shell telemetry displaying live CPU load, RAM, ZRAM, battery temperature, voltage (`V`), current (`mA`), and kernel thermal throttle flags. Stops active background hogs before launching a game.
