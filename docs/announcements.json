@@ -2,6 +2,18 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261229-next-update-direct-adb-fixes-d7op",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 29, 2026",
+      "tag": "Update",
+      "title": "Next update: Direct ADB fixes & Debug Console",
+      "body": "I'm preparing DrionTune v1.3.4 soon with a few fixes and tools.\n\nDirect ADB setup won't force Developer Options back on anymore, and Hide (No Reboot) will properly verify if your phone actually hid it. I'm also adding a built-in Debug Console (with Copy All) so bug reports are easier to trace, plus a cleaner Anti-Cheat Safe Mode toggle.\n\nIf you have any bugs to report or feature ideas before I ship it, drop them at driontune.com/feedback.",
+      "linkLabel": "Give Quick Feedback",
+      "linkUrl": "https://driontune.com/feedback",
+      "force": true
+    },
+    {
       "id": "20261221-driontune-v1-3-3-is-out-now-rlzl",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +22,7 @@
       "title": "DrionTune v1.3.3 is out now.",
       "body": "DrionTune v1.3.3 is out now.\n\n• Save up to 3 Freeze Presets in the Games tab dropdown so you don't have to re-tick apps every time. \n• Disabled apps now live behind a separate Disabled button. Scanning only runs when you open it (faster Games tab), and Samsung Deep Sleep apps stay unchecked by default so you don't wake them by accident. \n• FPS, Temp, and RAM are now all free to toggle on the overlay. Turning FPS off stops FPS polling to save overhead. You can also change overlay opacity, and it warns at 42°C and 45°C. \n• Per-App Downscale is now labeled Beta and separated from Global Screen. Heads up: Samsung One UI ignores cmd game set --downscale, so use Global Screen there. \n• Pre-Compile Shaders falls back from speed-profile to speed (and quicken on Android 11 and older) if your ROM blocks the first method. \n• You can no longer accidentally hit X on a still-frozen app in the Freeze list. Also fixed an Android 8–10 pairing crash risk.\n\nTap Check for Updates in the menu or download v1.3.3 from driontune.com.",
       "linkLabel": "Update here",
-      "linkUrl": "https://driontune.com/patch-notes.html",
-      "force": true
+      "linkUrl": "https://driontune.com/patch-notes.html"
     },
     {
       "id": "20261220-next-update-freeze-presets-b-dsqh",
