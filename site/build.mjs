@@ -131,6 +131,16 @@ const routes = [
     sitemap: { loc: `${siteData.siteUrl}/privacy.html`, priority: '0.3', changefreq: 'yearly' },
   },
   {
+    src: 'privacy-play.html',
+    out: 'privacy-play.html',
+    assetPrefix: '',
+    activeNav: '',
+    title: 'Privacy Policy (Google Play) — DrionTune',
+    description: 'Privacy Policy for DrionTune on Google Play (com.balajedrion.driontune): local Shizuku/ADB processing and Unity Ads SDK disclosures.',
+    canonical: `${siteData.siteUrl}/privacy-play.html`,
+    sitemap: { loc: `${siteData.siteUrl}/privacy-play.html`, priority: '0.3', changefreq: 'yearly' },
+  },
+  {
     src: 'terms.html',
     out: 'terms.html',
     assetPrefix: '',
