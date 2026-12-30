@@ -8,7 +8,7 @@
       "timestamp": "Dec 30, 2026",
       "tag": "Update",
       "title": "DrionTune v1.3.4 is out now — Better Boosting & Free Pro Trial",
-      "body": "DrionTune v1.3.4 is live.\n\n• Improved Direct ADB & boosting flow: Direct Wireless ADB no longer forces Developer Options back on after pairing, and turns off Wireless Debugging once the shell is ready for cleaner, more reliable boosting.\n• New Year Free Pro Trial for all: During the promo window, every user gets full Pro features automatically with a live countdown banner at the top of the app (no key needed).\n• Verified Hide Developer Options (No Reboot): Checks all 3 debug flags and tells you honestly if your ROM blocked it.\n• Built-in Debug Console (3 dots > Debug Console > Copy All) so bug reports are quick to trace.\n• Cleaner setup sheet (removed duplicate Anti-Cheat Safe Mode switch) and proportional-only display scaling.\n\nHeads up on Freeze: Some Android updates block full disable, so DrionTune falls back to suspend (icon stays visible).\n\nTap Check for Updates in the menu or download v1.3.4 from driontune.com.",
+      "body": "DrionTune v1.3.4 is live.\n\n• Improved Direct ADB & boosting flow: Direct Wireless ADB no longer forces Developer Options back on after pairing, and turns off Wireless Debugging once the shell is ready for cleaner, more reliable boosting.\n• New Year Free Pro Trial for all: During the promo window, every user gets full Pro features automatically with a live countdown banner at the top of the app (no key needed).\n• Verified Hide Developer Options (No Reboot): Checks all 3 debug flags and tells you honestly if your ROM blocked it.\n• Built-in Debug Console (3 dots > Debug Console > Copy All) so bug reports are quick to trace.\n• Cleaner setup sheet (removed duplicate Anti-Cheat Safe Mode switch) and proportional-only display scaling.\n\nTap Check for Updates in the menu or download v1.3.4 from driontune.com.",
       "linkLabel": "Update to v1.3.4",
       "linkUrl": "https://github.com/gwenz2/DrionTune/releases/latest",
       "force": true
@@ -22,8 +22,7 @@
       "title": "Next update: Direct ADB fixes & Debug Console",
       "body": "I'm preparing DrionTune v1.3.4 soon with a few fixes and tools.\n\nDirect ADB setup won't force Developer Options back on anymore, and Hide (No Reboot) will properly verify if your phone actually hid it. I'm also adding a built-in Debug Console (with Copy All) so bug reports are easier to trace, plus a cleaner Anti-Cheat Safe Mode toggle.\n\nIf you have any bugs to report or feature ideas before I ship it, drop them at driontune.com/feedback.",
       "linkLabel": "Give Quick Feedback",
-      "linkUrl": "https://driontune.com/feedback",
-      "force": true
+      "linkUrl": "https://driontune.com/feedback"
     },
     {
       "id": "20261221-driontune-v1-3-3-is-out-now-rlzl",
