@@ -1,6 +1,6 @@
 {
-  "version": "1.3.3",
-  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk",
-  "sha256": "f711277584b6593cfd6a12b1e0657e77f131096259bae3736d825edede730a46",
-  "notes": "v1.3.3: Freeze Presets (3 slots), dedicated Disabled & Suspended app restore with Samsung Deep Sleep detection and lazy scanning, Per-App Downscale (Beta), free FPS/Temp/RAM HUD overlay picker + opacity slider + thermal warnings, and shader compile fallback."
+  "version": "1.3.4",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk",
+  "sha256": "df1be82f32ee3813dda7d91d6dc1890d725ccf811d3ba97cd8007488d1f1e673",
+  "notes": "v1.3.4: Improved Direct ADB & boosting reliability (no longer forces Developer Options back ON), verified Hide (No Reboot), built-in Debug Console with Copy All, cleaner Anti-Cheat Safe Mode setup, proportional-only display scaling, and New Year Free Pro trial support for all users."
 }

@@ -8,13 +8,13 @@
     <img src="https://img.shields.io/badge/Android-8.0%E2%80%9316-10b981?style=flat-square&logo=android&logoColor=white" alt="Android 8.0–16" />
     <img src="https://img.shields.io/badge/Root-Not%20Required-38bdf8?style=flat-square" alt="No Root Required" />
     <img src="https://img.shields.io/badge/Mode-Direct%20ADB%20%2F%20Shizuku-6366f1?style=flat-square" alt="Direct ADB or Shizuku" />
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk">
-      <img src="https://img.shields.io/badge/Download-APK%20v1.3.3-0ea5e9?style=flat-square" alt="Download APK v1.3.3" />
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">
+      <img src="https://img.shields.io/badge/Download-APK%20v1.3.4-0ea5e9?style=flat-square" alt="Download APK v1.3.4" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.3.apk"><strong>Download DrionTune v1.3.3 (APK)</strong></a>
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk"><strong>Download DrionTune v1.3.4 (APK)</strong></a>
     &nbsp;|&nbsp;
     <a href="https://driontune.com/guide.html"><strong>Setup Guide &amp; Step 3 Fix</strong></a>
     &nbsp;|&nbsp;
@@ -26,7 +26,15 @@
 
 ---
 
-## What's New in v1.3.3
+## What's New in v1.3.4
+
+- **Improved Direct ADB & Boosting Flow:** Direct Wireless ADB no longer forces Developer Options back ON after pairing, and turns off Wireless Debugging automatically once the local shell is ready.
+- **Verified Hide Developer Options (No Reboot):** Reads back all 3 debug flags and reports honest status if your ROM blocks silent hide.
+- **New Year Free Pro Trial Support:** Server-time promo access unlocks Pro features for all users during the New Year event with a slim live countdown banner at the top of the app.
+- **Built-in Debug Console:** Open **3 dots → Debug Console → Copy All** to share exact logs for bug reports.
+- **Cleaner Setup & Proportional Display Scaling:** Removed duplicate Anti-Cheat Safe Mode switch from setup sheet and kept display scaling strictly proportional.
+
+## Earlier in v1.3.3
 
 - **Freeze Presets (3 Slots):** Save and reuse custom background-app freeze lists in one tap.
 - **Disabled & Suspended App Restore:** Dedicated restore view with Samsung Deep Sleep detection and lazy scanning.
