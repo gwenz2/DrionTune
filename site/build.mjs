@@ -141,6 +141,16 @@ const routes = [
     sitemap: { loc: `${siteData.siteUrl}/privacy-play.html`, priority: '0.3', changefreq: 'yearly' },
   },
   {
+    src: 'play.html',
+    out: 'play.html',
+    assetPrefix: '',
+    activeNav: '',
+    title: 'DrionTune (Google Play) — Android System & Game Utility',
+    description: 'Official information and support page for DrionTune on Google Play (com.balajedrion.driontune).',
+    canonical: `${siteData.siteUrl}/play.html`,
+    sitemap: { loc: `${siteData.siteUrl}/play.html`, priority: '0.5', changefreq: 'monthly' },
+  },
+  {
     src: 'terms.html',
     out: 'terms.html',
     assetPrefix: '',
