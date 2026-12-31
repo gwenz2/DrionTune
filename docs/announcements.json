@@ -2,6 +2,16 @@
   "channel": "announcements",
   "announcements": [
     {
+      "id": "20261231-driontune-v1-3-5-is-out-now--3b7m",
+      "author": "Gwen Balajediong",
+      "role": "DEV",
+      "timestamp": "Dec 31, 2026",
+      "tag": "Alert",
+      "title": "DrionTune v1.3.5 is out now — DNS Reset, Promo Safety & Sui Fix",
+      "body": "DrionTune v1.3.5 is live. Recommended update for everyone on v1.3.4 before the New Year Free Pro trial ends.\n\n• Free Reset DNS (System Auto): Turning off or resetting Private DNS in the DNS tab is now free for all users and always resets cleanly back to Android System Auto.\n• Clean Promo Auto-Restore: Tweaks and DNS applied during the Free Pro trial now cleanly revert to default when the promo ends, so your phone won't be left with locked settings. Debloated apps stay untouched, and Restore All remains free.\n• Paid Pro Unchanged: Existing Pro users and anyone upgrading to Pro keep all active tweaks and DNS without any reset.\n• Sui / KernelSU Next / ReZygisk Fix: DrionTune now detects Sui directly without requiring the standalone Shizuku app.\n\nTap Check for Updates in the menu or download v1.3.5 below.",
+      "force": true
+    },
+    {
       "id": "20261230-driontune-v1-3-4-is-out-now-ny27",
       "author": "Gwen Balajediong",
       "role": "DEV",
@@ -10,8 +20,7 @@
       "title": "DrionTune v1.3.4 is out now — Better Boosting & Free Pro Trial",
       "body": "DrionTune v1.3.4 is live.\n\n• Improved Direct ADB & boosting flow: Direct Wireless ADB no longer forces Developer Options back on after pairing, and turns off Wireless Debugging once the shell is ready for cleaner, more reliable boosting.\n• New Year Free Pro Trial for all: During the promo window, every user gets full Pro features automatically with a live countdown banner at the top of the app (no key needed).\n• Verified Hide Developer Options (No Reboot): Checks all 3 debug flags and tells you honestly if your ROM blocked it.\n• Built-in Debug Console (3 dots > Debug Console > Copy All) so bug reports are quick to trace.\n• Cleaner setup sheet (removed duplicate Anti-Cheat Safe Mode switch) and proportional-only display scaling.\n\nTap Check for Updates in the menu or download v1.3.4 from driontune.com.",
       "linkLabel": "Update to v1.3.4",
-      "linkUrl": "https://github.com/gwenz2/DrionTune/releases/latest",
-      "force": true
+      "linkUrl": "https://github.com/gwenz2/DrionTune/releases/latest"
     },
     {
       "id": "20261229-next-update-direct-adb-fixes-d7op",
