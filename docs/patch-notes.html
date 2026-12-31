@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Patch Notes v1.3.4 (v1.2.2 → v1.3.4) — DrionTune</title>
-  <meta name="description" content="Full DrionTune v1.3.4 release patch notes: Direct Wireless ADB, 1-Click Activator, Real-Time FPS Overlay, Anti-Cheat Safe Mode, and major v1.3.4 speed fixes." />
+  <title>Patch Notes v1.3.5 (v1.2.2 → v1.3.5) — DrionTune</title>
+  <meta name="description" content="Full DrionTune v1.3.5 release patch notes: Direct Wireless ADB, 1-Click Activator, Real-Time FPS Overlay, Anti-Cheat Safe Mode, and major v1.3.5 speed fixes." />
   <link rel="canonical" href="https://driontune.com/patch-notes.html" />
   <link rel="alternate" type="text/plain" href="llms.txt" title="LLMs.txt" />
   <link rel="icon" href="assets/icon.png" type="image/png" sizes="192x192" />
@@ -30,7 +30,7 @@
         <a href="patch-notes.html" aria-current="page">Patch Notes</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">Download v1.3.4</a>
+        <a class="btn btn-primary nav-cta" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk">Download v1.3.5</a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu" data-nav-toggle>
           <span class="nav-toggle-bar"></span>
           <span class="nav-toggle-bar"></span>
@@ -46,7 +46,7 @@
           <a href="activate.html">Activator</a>
           <a href="patch-notes.html" aria-current="page">Patch Notes</a>
         </nav>
-        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">Download v1.3.4 APK</a>
+        <a class="btn btn-primary full" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk">Download v1.3.5 APK</a>
       </div>
     </div>
   </header>
@@ -56,12 +56,12 @@
       <div class="container">
         <div class="page-hero-copy">
       
-          <h1>DrionTune v1.3.4 Patch Notes</h1>
+          <h1>DrionTune v1.3.5 Patch Notes</h1>
           <p class="lead">
-            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.4</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
+            Full changelog from <strong>v1.2.2</strong> to <strong>v1.3.5</strong> — Direct Wireless ADB, 1-Click USB/PC Activator, Deep Navy sharp UI revamp, Battery &amp; System Flags widgets, Launch Auto-Boost, Tweak Presets, 45m Ad Trials, and Native C++ Anti-Tamper Guard.
           </p>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">Download v1.3.4 APK</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk">Download v1.3.5 APK</a>
             <a class="btn btn-secondary" href="guide.html">Open Setup Guide</a>
           </div>
           <nav class="patch-jump" aria-label="Patch sections">
@@ -79,6 +79,19 @@
 
     <section class="section">
       <div class="container patch-stack">
+
+        <article id="v135" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.5 Highlights</h2>
+            <span class="patch-num">Promo Safety, Sui Support &amp; DNS Reset</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Free Reset DNS (Always Resets to System Auto):</strong> Turning off or resetting Private DNS in the DNS tab is now free for all users and always sets Android Private DNS to <strong>System Auto</strong> (<code>opportunistic</code>) and clears <code>private_dns_specifier</code>.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Clean Promo Expiry Auto-Restore:</strong> Temporary tweaks and Private DNS applied during a promo window now automatically revert to default when the promo ends (in-app or next launch with shell connected). Debloated apps remain untouched, and <strong>Restore All</strong> stays free.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Sui / KernelSU Next / ReZygisk Detection:</strong> Initializes <code>rikka.sui.Sui</code> and checks binder availability before checking for the standalone Shizuku APK (<code>moe.shizuku.privileged.api</code>).</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Anti-Cheat Safe Mode Defaults ON:</strong> New installs now start with Anti-Cheat Safe Mode enabled by default to help prevent game anti-cheat force-closes (e.g. MLBB).</span></li>
+          </ul>
+        </article>
 
         <article id="v132" class="card">
           <div class="patch-card-head">
@@ -205,10 +218,10 @@
         <div class="cta-band">
           <div class="cta-band-copy">
             <h2>Ready for smoother frames?</h2>
-            <p>Download DrionTune v1.3.4 free—zero background drain, safe restore buttons, and no root required.</p>
+            <p>Download DrionTune v1.3.5 free—zero background drain, safe restore buttons, and no root required.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">Download APK (v1.3.4)</a>
+            <a class="btn btn-primary" href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk">Download APK (v1.3.5)</a>
             <a class="btn btn-secondary" href="guide.html">Setup Guide</a>
           </div>
         </div>

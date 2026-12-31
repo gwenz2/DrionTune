@@ -8,13 +8,13 @@
     <img src="https://img.shields.io/badge/Android-8.0%E2%80%9316-10b981?style=flat-square&logo=android&logoColor=white" alt="Android 8.0–16" />
     <img src="https://img.shields.io/badge/Root-Not%20Required-38bdf8?style=flat-square" alt="No Root Required" />
     <img src="https://img.shields.io/badge/Mode-Direct%20ADB%20%2F%20Shizuku-6366f1?style=flat-square" alt="Direct ADB or Shizuku" />
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk">
-      <img src="https://img.shields.io/badge/Download-APK%20v1.3.4-0ea5e9?style=flat-square" alt="Download APK v1.3.4" />
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk">
+      <img src="https://img.shields.io/badge/Download-APK%20v1.3.5-0ea5e9?style=flat-square" alt="Download APK v1.3.5" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk"><strong>Download DrionTune v1.3.4 (APK)</strong></a>
+    <a href="https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk"><strong>Download DrionTune v1.3.5 (APK)</strong></a>
     &nbsp;|&nbsp;
     <a href="https://driontune.com/guide.html"><strong>Setup Guide &amp; Step 3 Fix</strong></a>
     &nbsp;|&nbsp;
@@ -26,7 +26,14 @@
 
 ---
 
-## What's New in v1.3.4
+## What's New in v1.3.5
+
+- **Free Reset DNS (System Auto):** Resetting Private DNS in the DNS tab is now free and always resets cleanly to Android **System Auto** (`opportunistic`).
+- **Clean Promo Expiry Auto-Restore:** Temporary tweaks and Private DNS revert to default when a promo ends (in-app or next launch with shell connected). Debloated apps stay untouched, and **Restore All** remains free.
+- **Sui / KernelSU Next / ReZygisk Support:** Initializes `rikka.sui.Sui` and checks binder availability before checking for the standalone Shizuku APK.
+- **Anti-Cheat Safe Mode Defaults ON:** New installs start with Anti-Cheat Safe Mode enabled by default to help prevent game anti-cheat force-closes.
+
+## Earlier in v1.3.4
 
 - **Improved Direct ADB & Boosting Flow:** Direct Wireless ADB no longer forces Developer Options back ON after pairing, and turns off Wireless Debugging automatically once the local shell is ready.
 - **Verified Hide Developer Options (No Reboot):** Reads back all 3 debug flags and reports honest status if your ROM blocks silent hide.

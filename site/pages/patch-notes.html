@@ -26,6 +26,19 @@
     <section class="section">
       <div class="container patch-stack">
 
+        <article id="v135" class="card">
+          <div class="patch-card-head">
+            <h2>v1.3.5 Highlights</h2>
+            <span class="patch-num">Promo Safety, Sui Support &amp; DNS Reset</span>
+          </div>
+          <ul class="patch-list">
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Free Reset DNS (Always Resets to System Auto):</strong> Turning off or resetting Private DNS in the DNS tab is now free for all users and always sets Android Private DNS to <strong>System Auto</strong> (<code>opportunistic</code>) and clears <code>private_dns_specifier</code>.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Clean Promo Expiry Auto-Restore:</strong> Temporary tweaks and Private DNS applied during a promo window now automatically revert to default when the promo ends (in-app or next launch with shell connected). Debloated apps remain untouched, and <strong>Restore All</strong> stays free.</span></li>
+            <li><span class="tag tag-optimized">Fixed</span><span><strong>Sui / KernelSU Next / ReZygisk Detection:</strong> Initializes <code>rikka.sui.Sui</code> and checks binder availability before checking for the standalone Shizuku APK (<code>moe.shizuku.privileged.api</code>).</span></li>
+            <li><span class="tag tag-adjusted">Adjusted</span><span><strong>Anti-Cheat Safe Mode Defaults ON:</strong> New installs now start with Anti-Cheat Safe Mode enabled by default to help prevent game anti-cheat force-closes (e.g. MLBB).</span></li>
+          </ul>
+        </article>
+
         <article id="v132" class="card">
           <div class="patch-card-head">
             <h2>v1.3.2 Highlights</h2>

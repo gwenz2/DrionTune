@@ -1,6 +1,6 @@
 {
-  "version": "1.3.4",
-  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.4.apk",
-  "sha256": "df1be82f32ee3813dda7d91d6dc1890d725ccf811d3ba97cd8007488d1f1e673",
-  "notes": "v1.3.4: Improved Direct ADB & boosting reliability (no longer forces Developer Options back ON), verified Hide (No Reboot), built-in Debug Console with Copy All, cleaner Anti-Cheat Safe Mode setup, proportional-only display scaling, and New Year Free Pro trial support for all users."
+  "version": "1.3.5",
+  "apkUrl": "https://github.com/gwenz2/DrionTune/releases/latest/download/DrionTune-v1.3.5.apk",
+  "sha256": "dd425c8b34bd77dbf196e31d614d07e98e441d4616c6a2d9ab16c8f5da91db65",
+  "notes": "v1.3.5: Free Reset DNS (always resets cleanly to System Auto), clean promo expiry auto-restore, Sui / KernelSU Next / ReZygisk detection fix, and Anti-Cheat Safe Mode enabled by default."
 }
