@@ -31,7 +31,6 @@
 - **Free Reset DNS (System Auto):** Resetting Private DNS in the DNS tab is now free and always resets cleanly to Android **System Auto** (`opportunistic`).
 - **Clean Promo Expiry Auto-Restore:** Temporary tweaks and Private DNS revert to default when a promo ends (in-app or next launch with shell connected). Debloated apps stay untouched, and **Restore All** remains free.
 - **Sui / KernelSU Next / ReZygisk Support:** Initializes `rikka.sui.Sui` and checks binder availability before checking for the standalone Shizuku APK.
-- **Anti-Cheat Safe Mode Defaults ON:** New installs start with Anti-Cheat Safe Mode enabled by default to help prevent game anti-cheat force-closes.
 
 ## Earlier in v1.3.4
 
